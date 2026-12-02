@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+
+# Plugin runtime state and build outputs
+.ios-adlc/
+*.zip
+*.sqlite3
+*.db
+.build/
+DerivedData/
+*.xcodeproj/
+*.xcresult/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

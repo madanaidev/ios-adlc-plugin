@@ -1,0 +1,30 @@
+{
+  "reviewer": "welcome-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "7aa04abd78362ec7472349f0f1fc2d80454573d5c65010589faf1fb880325057",
+    "story.md": "30a12b8104386ef2b52b9c5b2c6c7614df971c2bd71642de8bd94bef9247018a"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "WELCOME-2-3859 through WELCOME-2-3886 account for all 34 source nodes. Source boxes and text match design.json; WELCOME-2-3878 retains headline newline, Lora43/400, 47.30000102519989 line height. WELCOME-2-3860/3861 distinguish screenshot observations from unavailable crop/scrim tokens; local boxes explicitly derive from (-195,-450). No invented routes or executed tests."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "Separate photo/scrim/status/brand/message/CTA/login/footer/home components retain raw layout and appearance. WELCOME-2-4525 has34x34 brand sprout; WELCOME-2-3870 has180x35 brand row and gap8; WELCOME-2-3880 has334x54/radius12/gap14. Accessibility proposals identify decoration and single CTA semantics; UI-WELCOME-011 supplies reading order."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "UI-WELCOME-001..009 contain region-specific rendering assertions covering entire anatomy; UI-WELCOME-010 asserts zero intents for decoration/outside CTA and one corresponding intent inside. UT-WELCOME-003..007 supply spy counts, repeated-tap suppression, failure/cancel and retry assertions. UI-WELCOME-011/012 cover semantic order,44x44 targets and no clipping. Runtime proposals require approval; UI-WELCOME-013 withholds actual routing assertions. No execution claims."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Both node2:3880 and node2:3883 have explicit unknown destination/guard/backBehavior flows with source evidence. Questions batch routes, login substring hit area, assets/scrim, devices/accessibility, asynchronous/error/lifecycle and fonts; they do not infer launch precedence or routing from examples."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md repeats all34 components with source IDs, exact copy/resources and layout; AC-WELCOME-01..10 and named test subtasks align with JSON. Draft scope, unresolved implementation approval and access limitations separate decisions from observations. No material JSON/story contradiction found."
+    }
+  },
+  "blockers": []
+}

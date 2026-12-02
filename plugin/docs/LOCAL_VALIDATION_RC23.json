@@ -1,0 +1,25 @@
+{
+  "version": "0.5.0-rc.23",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "visualAcceptance": false,
+  "scope": "plugin-only unresolved current-runtime mapping and scroll-reference plan preparation",
+  "pythonRegressionTests": 516,
+  "newOfflineProtocolTests": 22,
+  "realPlanningScreenCount": 8,
+  "criterionRows": 31,
+  "exactHistoricalTextCandidateRows": 0,
+  "undeclaredSrsCaseReferences": 26,
+  "referenceStateDrafts": 13,
+  "referenceContractGaps": 62,
+  "newNativeExecution": false,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC22.json",
+  "limitations": [
+    "Draft and complete reference-contract states both require review and return exit 2",
+    "Historical text/case associations do not prove runtime compatibility or verified criteria",
+    "Reference contracts do not verify actual native scroll/fixed-region state or image derivation",
+    "Previous long-frame visual gaps remain open; no production or full workflow enablement"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "version": "0.5.0-rc.8",
+  "productionReady": false,
+  "checks": [
+    {
+      "check": "plugin-and-schemas",
+      "status": "passed",
+      "exitCode": 0,
+      "evidence": "PASS: plugin structure, agent/skill frontmatter and schemas"
+    },
+    {
+      "check": "example-contracts",
+      "status": "passed",
+      "exitCode": 0,
+      "evidence": "PASS: schema validation and requirement coverage"
+    },
+    {
+      "check": "offline-regressions",
+      "status": "passed",
+      "exitCode": 0,
+      "evidence": "........................................................................................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 248 tests in 11.863s\n\nOK"
+    },
+    {
+      "check": "historical-rc2-agent-output-evaluations",
+      "status": "passed",
+      "evidence": {
+        "scope": "offline-agent-output-quality",
+        "productionReady": false,
+        "hostAcceptance": "not-run",
+        "tasks": [
+          {
+            "id": "welcome",
+            "passedTrials": 3,
+            "totalTrials": 3,
+            "firstPassPassedTrials": 2,
+            "passAllObservedTrials": true,
+            "trials": [
+              {
+                "trial": "welcome-v2-1",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "7aa04abd78362ec7472349f0f1fc2d80454573d5c65010589faf1fb880325057",
+                  "story.md": "30a12b8104386ef2b52b9c5b2c6c7614df971c2bd71642de8bd94bef9247018a"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              },
+              {
+                "trial": "welcome-v2-2",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "32c603ef2d54d6dc46c08a42af11d0ef6b745b4e0c2128431752ba651a4646d5",
+                  "story.md": "ee9be0bea877a45495193d4ae56dc09796dddbfd4bd30449081f1918fe16bf3c"
+                },
+                "firstPassStatus": "failed",
+                "repairIterations": 1
+              },
+              {
+                "trial": "welcome-v2-3",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "6d3f0118f956f9e65f77513af143193949d15ca83ac45feb2d08034f5f3653fc",
+                  "story.md": "8474a6a6f3091c8dac0ebdcbbf8484da06c2138755d764e1552c85b49e121bf6"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              }
+            ]
+          },
+          {
+            "id": "email-login",
+            "passedTrials": 3,
+            "totalTrials": 3,
+            "firstPassPassedTrials": 3,
+            "passAllObservedTrials": true,
+            "trials": [
+              {
+                "trial": "email-login-v2-1",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "8f025cb47949841ba942c09917db4eeb8c332fbf4e206b525be464e84b207ad6",
+                  "story.md": "7b71bffac22ee82cbb7808623d1e206da8c997a6cbd61c921179a1b5ca39c0ed"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              },
+              {
+                "trial": "email-login-v2-2",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "e1ffe7a5581d6e10630f149426afa40b630057a206fd0178a9606b972654dee1",
+                  "story.md": "d300b9747961d068331838930cf3a7bae861def300f6b5cd114083a83a52dfb0"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              },
+              {
+                "trial": "email-login-v2-3",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "0540e1d654fa60b53f65017fcda0c20492527608edb8a5d137cd7eea91dbb6e7",
+                  "story.md": "0800e5a769885551bad812c47bcf99124062f040333b1af93c0d313269477c38"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              }
+            ]
+          },
+          {
+            "id": "product-details",
+            "passedTrials": 3,
+            "totalTrials": 3,
+            "firstPassPassedTrials": 1,
+            "passAllObservedTrials": true,
+            "trials": [
+              {
+                "trial": "product-details-v2-1",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "3490a7e4b8dfa8de2ddc033289b5ccee52c44b94a841aefd072a0ec5a7c5e3c9",
+                  "story.md": "cdf4ef8420671a287b93704a3c03f086b85b3226dcee685cb176135da07e88f5"
+                },
+                "firstPassStatus": "failed",
+                "repairIterations": 1
+              },
+              {
+                "trial": "product-details-v2-2",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "0b3f747ea0842fe516311810db5c5cfcf8c29d6439d6a0f48ac87cfbe71857e0",
+                  "story.md": "964e071dc90ce150388f35454d4b91acac917189a67cb46a1ba8ce3d3891dac1"
+                },
+                "firstPassStatus": "passed",
+                "repairIterations": 0
+              },
+              {
+                "trial": "product-details-v2-3",
+                "status": "passed",
+                "errors": [],
+                "artifactHashes": {
+                  "result.json": "dc5e5c17e3f34009823b2c8973eb92f94cfda6e3ba0a3ab7d404453a7d9f1fc7",
+                  "story.md": "0f293f85e80198f2e96b1e471452b04ac17e044956392f92e2c16d1a5f3b60f7"
+                },
+                "firstPassStatus": "failed",
+                "repairIterations": 1
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "No executable app/UI, authenticated MCP or Mac/Xcode acceptance in this suite",
+          "Reviewer judgments need periodic calibration with the product owner",
+          "Small known-task sample cannot establish universal reliability"
+        ],
+        "offlineQualityPassed": true
+      }
+    },
+    {
+      "check": "current-native-render-agent-evaluation",
+      "status": "blocked",
+      "evidence": "Current revision has source-contract and failing-image regressions; no successful real native repair/capture trial supplied. Historical draft-output trials do not certify current rendering."
+    },
+    {
+      "check": "live-end-to-end",
+      "status": "blocked",
+      "evidence": "No authenticated host/Figma/Jira/GitHub and real Mac/Xcode lifecycle supplied"
+    }
+  ]
+}

@@ -1,0 +1,1825 @@
+{
+  "screenName": "Welcome (source frame: Splash)",
+  "nodeId": "2:3859",
+  "components": [
+    {
+      "id": "welcome.screen",
+      "nodeIds": [
+        "2:3859"
+      ],
+      "name": "Screen canvas",
+      "role": "screen",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3859": {
+            "box": {
+              "x": -195,
+              "y": -450,
+              "w": 390,
+              "h": 900
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3859": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 900
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3859": {
+            "fills": [
+              {
+                "hex": "#203b2a",
+                "opacity": 1
+              }
+            ]
+          }
+        }
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.hero",
+      "nodeIds": [
+        "2:3860"
+      ],
+      "name": "Farm harvest photograph",
+      "role": "image",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3860": {
+            "box": {
+              "x": -195,
+              "y": -450,
+              "w": 390,
+              "h": 900
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3860": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 900
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3860": {
+            "assets": {
+              "2x": "assets/farm-harvest@2x.png",
+              "3x": "assets/farm-harvest@3x.png"
+            }
+          }
+        },
+        "screenshotObservation": "Full-viewport smiling grower holding harvested vegetables in garden; crop shown by supplied 390x900 screenshot. Content-fill mode is proposed; not exported."
+      },
+      "copy": {},
+      "resourceRefs": [
+        "assets/farm-harvest@2x.png",
+        "assets/farm-harvest@3x.png"
+      ],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Hide decorative artwork from focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.scrim",
+      "nodeIds": [
+        "2:3861"
+      ],
+      "name": "Photo scrim",
+      "role": "overlay",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3861": {
+            "box": {
+              "x": -195,
+              "y": -450,
+              "w": 390,
+              "h": 900
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3861": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 900
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3861": {}
+        },
+        "screenshotObservation": "Dark green treatment becomes strongest toward bottom; upper photograph remains visible.",
+        "unknown": "No fill, opacity, gradient stops or blend mode exported; #203b2a is canvas fill, not a proven gradient endpoint."
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Hide decorative artwork from focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.status",
+      "nodeIds": [
+        "2:3862",
+        "2:3863",
+        "2:3864",
+        "2:4516",
+        "2:4517",
+        "2:4519",
+        "2:4520",
+        "2:4522",
+        "2:4523"
+      ],
+      "name": "Status bar",
+      "role": "system chrome",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3862": {
+            "box": {
+              "x": -195,
+              "y": -450,
+              "w": 390,
+              "h": 50
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:3863": {
+            "box": {
+              "x": -171,
+              "y": -433.5,
+              "w": 30,
+              "h": 17
+            }
+          },
+          "2:3864": {
+            "box": {
+              "x": 102,
+              "y": -433.5,
+              "w": 69,
+              "h": 17
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          "2:4516": {
+            "box": {
+              "x": 102,
+              "y": -433.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4517": {
+            "box": {
+              "x": 102,
+              "y": -429.77191162109375,
+              "w": 16.31999969482422,
+              "h": 10.393799781799316
+            }
+          },
+          "2:4519": {
+            "box": {
+              "x": 124,
+              "y": -433.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4520": {
+            "box": {
+              "x": 124.8499984741211,
+              "y": -430.6643981933594,
+              "w": 14.570448875427246,
+              "h": 10.479022979736328
+            }
+          },
+          "2:4522": {
+            "box": {
+              "x": 146,
+              "y": -433.5,
+              "w": 25,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4523": {
+            "box": {
+              "x": 146,
+              "y": -430.1000061035156,
+              "w": 24.400089263916016,
+              "h": 11.050000190734863
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3862": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 50
+          },
+          "2:3863": {
+            "x": 24,
+            "y": 16.5,
+            "w": 30,
+            "h": 17
+          },
+          "2:3864": {
+            "x": 297,
+            "y": 16.5,
+            "w": 69,
+            "h": 17
+          },
+          "2:4516": {
+            "x": 297,
+            "y": 16.5,
+            "w": 17,
+            "h": 17
+          },
+          "2:4517": {
+            "x": 297,
+            "y": 20.22808837890625,
+            "w": 16.31999969482422,
+            "h": 10.393799781799316
+          },
+          "2:4519": {
+            "x": 319,
+            "y": 16.5,
+            "w": 17,
+            "h": 17
+          },
+          "2:4520": {
+            "x": 319.8499984741211,
+            "y": 19.335601806640625,
+            "w": 14.570448875427246,
+            "h": 10.479022979736328
+          },
+          "2:4522": {
+            "x": 341,
+            "y": 16.5,
+            "w": 25,
+            "h": 17
+          },
+          "2:4523": {
+            "x": 341,
+            "y": 19.899993896484375,
+            "w": 24.400089263916016,
+            "h": 11.050000190734863
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3862": {},
+          "2:3863": {
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          },
+          "2:3864": {},
+          "2:4516": {},
+          "2:4517": {},
+          "2:4519": {},
+          "2:4520": {},
+          "2:4522": {},
+          "2:4523": {}
+        }
+      },
+      "copy": {
+        "2:3863": "9:41"
+      },
+      "resourceRefs": [
+        "assets/vector-238.svg",
+        "assets/vector-240.svg",
+        "assets/vector-242.svg"
+      ],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Use native system chrome; do not hardcode sample time or battery.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.content",
+      "nodeIds": [
+        "2:3868"
+      ],
+      "name": "Welcome layout",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3868": {
+            "box": {
+              "x": -195,
+              "y": -400,
+              "w": 390,
+              "h": 820
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 26,
+                "r": 28,
+                "b": 14,
+                "l": 28
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "FILL"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3868": {
+            "x": 0,
+            "y": 50,
+            "w": 390,
+            "h": 820
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3868": {}
+        }
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.brand-group",
+      "nodeIds": [
+        "2:3869",
+        "2:3870"
+      ],
+      "name": "Brand lockup",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3869": {
+            "box": {
+              "x": -167,
+              "y": -374,
+              "w": 334,
+              "h": 57
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          "2:3870": {
+            "box": {
+              "x": -90,
+              "y": -374,
+              "w": 180,
+              "h": 35
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3869": {
+            "x": 28,
+            "y": 76,
+            "w": 334,
+            "h": 57
+          },
+          "2:3870": {
+            "x": 105,
+            "y": 76,
+            "w": 180,
+            "h": 35
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3869": {},
+          "2:3870": {}
+        }
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.brand-icon",
+      "nodeIds": [
+        "2:4525",
+        "2:4526"
+      ],
+      "name": "Brand sprout",
+      "role": "decorative icon",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:4525": {
+            "box": {
+              "x": -90,
+              "y": -373.5,
+              "w": 34,
+              "h": 34
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4526": {
+            "box": {
+              "x": -84.33219909667969,
+              "y": -369.25,
+              "w": 22.664400100708008,
+              "h": 25.5
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:4525": {
+            "x": 105,
+            "y": 76.5,
+            "w": 34,
+            "h": 34
+          },
+          "2:4526": {
+            "x": 110.66780090332031,
+            "y": 80.75,
+            "w": 22.664400100708008,
+            "h": 25.5
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:4525": {},
+          "2:4526": {}
+        }
+      },
+      "copy": {},
+      "resourceRefs": [
+        "assets/vector-244.svg"
+      ],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Hide decorative artwork from focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.wordmark",
+      "nodeIds": [
+        "2:3872"
+      ],
+      "name": "Wordmark",
+      "role": "brand text",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3872": {
+            "box": {
+              "x": -48,
+              "y": -374,
+              "w": 138,
+              "h": 35
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3872": {
+            "x": 147,
+            "y": 76,
+            "w": 138,
+            "h": 35
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3872": {
+            "font": {
+              "family": "Lora",
+              "style": "SemiBold",
+              "size": 27,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": -0.699999988079071,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3872": "field & folk"
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.tagline",
+      "nodeIds": [
+        "2:3873"
+      ],
+      "name": "Brand promise",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3873": {
+            "box": {
+              "x": -83,
+              "y": -329,
+              "w": 166,
+              "h": 12
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3873": {
+            "x": 112,
+            "y": 121,
+            "w": 166,
+            "h": 12
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3873": {
+            "font": {
+              "family": "Inter",
+              "style": "Medium",
+              "size": 10,
+              "weight": 500,
+              "lineHeight": "auto",
+              "letterSpacing": 2.5,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3873": "GOOD FOOD. ROOTED IN NATURE."
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.message",
+      "nodeIds": [
+        "2:3874"
+      ],
+      "name": "Welcome message layout",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3874": {
+            "box": {
+              "x": -167,
+              "y": 61,
+              "w": 334,
+              "h": 345
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 22,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3874": {
+            "x": 28,
+            "y": 511,
+            "w": 334,
+            "h": 345
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3874": {}
+        }
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.badge",
+      "nodeIds": [
+        "2:3875",
+        "2:4528",
+        "2:4529",
+        "2:3877"
+      ],
+      "name": "Harvest badge",
+      "role": "overline with decorative icon",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3875": {
+            "box": {
+              "x": -167,
+              "y": 61,
+              "w": 211,
+              "h": 16
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 7,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          "2:4528": {
+            "box": {
+              "x": -167,
+              "y": 61,
+              "w": 16,
+              "h": 16
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4529": {
+            "box": {
+              "x": -164.33279418945312,
+              "y": 63,
+              "w": 10.665599822998047,
+              "h": 12
+            }
+          },
+          "2:3877": {
+            "box": {
+              "x": -144,
+              "y": 62.5,
+              "w": 188,
+              "h": 13
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3875": {
+            "x": 28,
+            "y": 511,
+            "w": 211,
+            "h": 16
+          },
+          "2:4528": {
+            "x": 28,
+            "y": 511,
+            "w": 16,
+            "h": 16
+          },
+          "2:4529": {
+            "x": 30.667205810546875,
+            "y": 513,
+            "w": 10.665599822998047,
+            "h": 12
+          },
+          "2:3877": {
+            "x": 51,
+            "y": 512.5,
+            "w": 188,
+            "h": 13
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3875": {},
+          "2:4528": {},
+          "2:4529": {},
+          "2:3877": {
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 11,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 1.5,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#e2e9dc",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3877": "FROM OUR FARMS TO YOUR TABLE"
+      },
+      "resourceRefs": [
+        "assets/vector-246.svg"
+      ],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.headline",
+      "nodeIds": [
+        "2:3878"
+      ],
+      "name": "Headline",
+      "role": "heading",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3878": {
+            "box": {
+              "x": -167,
+              "y": 99,
+              "w": 334,
+              "h": 94
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3878": {
+            "x": 28,
+            "y": 549,
+            "w": 334,
+            "h": 94
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3878": {
+            "font": {
+              "family": "Lora",
+              "style": "Regular",
+              "size": 43,
+              "weight": 400,
+              "lineHeight": 47.30000102519989,
+              "letterSpacing": -1.2999999523162842,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3878": "A little closer\nto the earth."
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.description",
+      "nodeIds": [
+        "2:3879"
+      ],
+      "name": "Description",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3879": {
+            "box": {
+              "x": -167,
+              "y": 215,
+              "w": 334,
+              "h": 44
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3879": {
+            "x": 28,
+            "y": 665,
+            "w": 334,
+            "h": 44
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3879": {
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 14,
+              "weight": 400,
+              "lineHeight": 22.40000033378601,
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#e2e9dc",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3879": "Seasonal produce, honest growers, and a fresh start for your everyday."
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.primary",
+      "nodeIds": [
+        "2:3880",
+        "2:3881",
+        "2:4531",
+        "2:4532"
+      ],
+      "name": "Get started",
+      "role": "primary action",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3880": {
+            "box": {
+              "x": -167,
+              "y": 281,
+              "w": 334,
+              "h": 54
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 14,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:3881": {
+            "box": {
+              "x": -108,
+              "y": 299.5,
+              "w": 183,
+              "h": 17
+            }
+          },
+          "2:4531": {
+            "box": {
+              "x": 89,
+              "y": 298.5,
+              "w": 19,
+              "h": 19
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:4532": {
+            "box": {
+              "x": 92.95770263671875,
+              "y": 302.45770263671875,
+              "w": 11.084600448608398,
+              "h": 11.084600448608398
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3880": {
+            "x": 28,
+            "y": 731,
+            "w": 334,
+            "h": 54
+          },
+          "2:3881": {
+            "x": 87,
+            "y": 749.5,
+            "w": 183,
+            "h": 17
+          },
+          "2:4531": {
+            "x": 284,
+            "y": 748.5,
+            "w": 19,
+            "h": 19
+          },
+          "2:4532": {
+            "x": 287.95770263671875,
+            "y": 752.4577026367188,
+            "w": 11.084600448608398,
+            "h": 11.084600448608398
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3880": {
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 12
+          },
+          "2:3881": {
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          "2:4531": {},
+          "2:4532": {}
+        }
+      },
+      "copy": {
+        "2:3881": "Let’s grow something good"
+      },
+      "resourceRefs": [
+        "assets/vector-248.svg"
+      ],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Expose a single button labeled Let’s grow something good; hide arrow from focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": true
+    },
+    {
+      "id": "welcome.login",
+      "nodeIds": [
+        "2:3883"
+      ],
+      "name": "Login prompt",
+      "role": "text entry action",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3883": {
+            "box": {
+              "x": -167,
+              "y": 357,
+              "w": 334,
+              "h": 15
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3883": {
+            "x": 28,
+            "y": 807,
+            "w": 334,
+            "h": 15
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3883": {
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 12,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "CENTER"
+            },
+            "color": {
+              "hex": "#e2e9dc",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3883": "Already part of the family?  Log in"
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Expose Log in as a separate accessible action; non-action sentence must not activate it. Hit area requires decision.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": true
+    },
+    {
+      "id": "welcome.footer",
+      "nodeIds": [
+        "2:3884"
+      ],
+      "name": "Organic assurance",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3884": {
+            "box": {
+              "x": -167,
+              "y": 394,
+              "w": 334,
+              "h": 12
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3884": {
+            "x": 28,
+            "y": 844,
+            "w": 334,
+            "h": 12
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3884": {
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 1,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "CENTER"
+            },
+            "color": {
+              "hex": "#e2e9dc",
+              "opacity": 1
+            }
+          }
+        }
+      },
+      "copy": {
+        "2:3884": "100% ORGANIC  ·  ALWAYS SEASONAL"
+      },
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Read meaningful text in visual order; heading trait for headline; avoid duplicate container focus.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    },
+    {
+      "id": "welcome.home",
+      "nodeIds": [
+        "2:3885",
+        "2:3886"
+      ],
+      "name": "Home indicator",
+      "role": "system chrome",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3885": {
+            "box": {
+              "x": -195,
+              "y": 420,
+              "w": 390,
+              "h": 30
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 8,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MAX",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          "2:3886": {
+            "box": {
+              "x": -63,
+              "y": 438,
+              "w": 126,
+              "h": 4
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        },
+        "derivedScreenRelativeBoxes": {
+          "2:3885": {
+            "x": 0,
+            "y": 870,
+            "w": 390,
+            "h": 30
+          },
+          "2:3886": {
+            "x": 132,
+            "y": 888,
+            "w": 126,
+            "h": 4
+          }
+        },
+        "derivation": "Derived coordinates subtract screen origin (-195,-450); not independent measurements."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": {
+          "2:3885": {},
+          "2:3886": {
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100
+          }
+        }
+      },
+      "copy": {},
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "proposed",
+        "recommendation": "Use native system chrome; do not hardcode sample time or battery.",
+        "unknown": "Accessibility labels, traits, identifiers, Dynamic Type and contrast compliance are not exported."
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Tap primary CTA “Let’s grow something good” (2:3880)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "design.json node 2:3880 establishes control appearance only; no prototype connection or user routing decision supplied."
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Activate “Log in” in login prompt (2:3883)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "design.json node 2:3883 and screenshot show login affordance; text substring hit region and navigation not exported."
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    }
+  ],
+  "questions": [
+    "What destination, prerequisites, dismissal/back policy and duplicate-action policy apply to each entry action?",
+    "Is only “Log in” tappable, and how should its accessible 44pt hit target avoid activating the surrounding prompt?",
+    "What is the approved hero crop/content mode and exact scrim gradient, opacity and blend mode? Can the referenced 2x/3x PNGs and SVGs be supplied?",
+    "Which iPhones, safe areas, orientations, Dynamic Type sizes and Display Zoom modes are supported, and what reflow/scroll rules apply?",
+    "Which locales and themes are required? No alternative design references are supplied.",
+    "What are the font registration/licensing and accessibility label/trait/contrast requirements?",
+    "Does entry require networking, authentication gating or persistent state? What loading, cancellation, failure, retry and lifecycle rules apply? No API contract is supplied.",
+    "Is this the app launch destination? The frame name Splash does not establish launch precedence."
+  ],
+  "unitCases": [
+    {
+      "caseId": "UT-WEL-001",
+      "title": "Exact static copy and source mapping",
+      "preconditions": "Load supplied design fixture.",
+      "steps": [
+        "Build the presentation specification from node 2:3859.",
+        "Read all text entries and node IDs."
+      ],
+      "expectedResults": [
+        "All text matches component copy including headline newline, curly apostrophe, two spaces before Log in, and two spaces surrounding ·.",
+        "Each source node ID remains unchanged; coordinates derived from origin are labeled derived."
+      ],
+      "componentIds": [
+        "welcome.wordmark",
+        "welcome.tagline",
+        "welcome.badge",
+        "welcome.headline",
+        "welcome.description",
+        "welcome.primary",
+        "welcome.login",
+        "welcome.footer"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UT-WEL-002",
+      "title": "No fabricated destination",
+      "preconditions": "No routing decisions or prototype connections supplied.",
+      "steps": [
+        "Read both entry action flow records."
+      ],
+      "expectedResults": [
+        "Exactly two observed entry affordances have flow records.",
+        "Both destinations, guards and back policies remain unknown; onboarding/login/home routes and analytics are not asserted as approved."
+      ],
+      "componentIds": [
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-WEL-003",
+      "title": "primary single and repeated action dispatch",
+      "preconditions": "Proposed oracle pending action/coordinator and repeat-action approval; inject spy, transition initially idle.",
+      "steps": [
+        "Activate action once.",
+        "While transition is pending, activate same action 10 times within 100ms."
+      ],
+      "expectedResults": [
+        "Proposed: spy records exactly one action-specific intent and at most one pending transition; no destination is named until approved.",
+        "Proposed: repeated actions while pending create zero additional transitions."
+      ],
+      "componentIds": [
+        "welcome.primary"
+      ],
+      "categories": [
+        "navigation",
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WEL-004",
+      "title": "login single and repeated action dispatch",
+      "preconditions": "Proposed oracle pending action/coordinator and repeat-action approval; inject spy, transition initially idle.",
+      "steps": [
+        "Activate action once.",
+        "While transition is pending, activate same action 10 times within 100ms."
+      ],
+      "expectedResults": [
+        "Proposed: spy records exactly one action-specific intent and at most one pending transition; no destination is named until approved.",
+        "Proposed: repeated actions while pending create zero additional transitions."
+      ],
+      "componentIds": [
+        "welcome.login"
+      ],
+      "categories": [
+        "navigation",
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WEL-005",
+      "title": "Cross-action race",
+      "preconditions": "Proposed transition exclusion contract pending; injected spy with unresolved destination.",
+      "steps": [
+        "Activate primary, then login while first transition is pending."
+      ],
+      "expectedResults": [
+        "Proposed: total pending transitions = 1; second action is rejected without changing first intent."
+      ],
+      "componentIds": [
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WEL-006",
+      "title": "Cancellation and failure recover entry state",
+      "preconditions": "Proposed asynchronous transition model pending; spy can fail/cancel.",
+      "steps": [
+        "Dispatch primary; return cancellation.",
+        "Dispatch login; return failure.",
+        "Retry the failed action once."
+      ],
+      "expectedResults": [
+        "Proposed: after cancellation and failure, pending count = 0 and both actions enabled.",
+        "Proposed: failed action produces zero successful destination commits; retry emits exactly one new intent.",
+        "Error copy/visibility remain unknown pending contract."
+      ],
+      "componentIds": [
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WEL-007",
+      "title": "Return and reappearance",
+      "preconditions": "Lifecycle/back policy unresolved; proposed state model.",
+      "steps": [
+        "Present, leave, and restore welcome twice."
+      ],
+      "expectedResults": [
+        "Proposed: visible copy remains identical, pending count = 0, no automatic navigation intent occurs during restoration.",
+        "No analytics events are required or invented."
+      ],
+      "componentIds": [
+        "welcome.screen",
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "UI-WEL-001",
+      "title": "Complete reference rendering",
+      "preconditions": "Render welcome directly in test host at 390x900, reference locale/text size; not an app launch assertion.",
+      "steps": [
+        "Capture screenshot.",
+        "Compare each major region to source screenshot and node data."
+      ],
+      "expectedResults": [
+        "Canvas and photograph span 390x900; dark green lower scrim remains visible.",
+        "Brand at relative y76, message at y511, CTA at (28,731) size334x54 radius12, footer at y844, home handle at (132,888) size126x4.",
+        "Status region occupies y0–50; welcome region y50–870; home region y870–900.",
+        "Every component listed in specification is present; branding, overline, two-line headline, description, both actions and footer match exact copy and exported fonts/colors.",
+        "Gradient exact token equality cannot be asserted because tokens are absent."
+      ],
+      "componentIds": [
+        "welcome.screen",
+        "welcome.hero",
+        "welcome.scrim",
+        "welcome.status",
+        "welcome.content",
+        "welcome.brand-group",
+        "welcome.brand-icon",
+        "welcome.wordmark",
+        "welcome.tagline",
+        "welcome.message",
+        "welcome.badge",
+        "welcome.headline",
+        "welcome.description",
+        "welcome.primary",
+        "welcome.login",
+        "welcome.footer",
+        "welcome.home"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WEL-002",
+      "title": "Primary anatomy and geometry",
+      "preconditions": "Reference viewport rendered directly.",
+      "steps": [
+        "Inspect CTA label, arrow, bounds and fill."
+      ],
+      "expectedResults": [
+        "CTA cream #faf8f1, text #315d3d Inter14 weight600; 334x54 with radius12.",
+        "Arrow frame19x19 uses vector-248.svg; centered horizontal arrangement gap14."
+      ],
+      "componentIds": [
+        "welcome.primary"
+      ],
+      "categories": [
+        "visual",
+        "presence"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WEL-003",
+      "title": "Negative hit regions",
+      "preconditions": "Proposed hit-region policy pending; intent counter reset to zero.",
+      "steps": [
+        "Tap headline center, footer center, photograph at (195,300), and non-action login sentence.",
+        "Tap Log in action center once."
+      ],
+      "expectedResults": [
+        "Proposed: first four taps leave intent count0 and welcome visible.",
+        "Proposed: Log in produces exactly one action intent; its destination remains unknown."
+      ],
+      "componentIds": [
+        "welcome.hero",
+        "welcome.headline",
+        "welcome.footer",
+        "welcome.login"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WEL-004",
+      "title": "Accessible action and reading order",
+      "preconditions": "VoiceOver enabled; proposed accessibility contract pending.",
+      "steps": [
+        "Traverse meaningful elements in visual order.",
+        "Activate each entry action once in isolated runs."
+      ],
+      "expectedResults": [
+        "Proposed: brand, tagline, badge, headline, description, primary, login and footer occur in that order with no decorative photograph/icon/arrow stops.",
+        "Proposed: both entry actions have button traits and meaningful labels; primary label exactly Let’s grow something good and login label Log in.",
+        "Proposed: each activation dispatches one corresponding intent, with no asserted destination."
+      ],
+      "componentIds": [
+        "welcome.hero",
+        "welcome.scrim",
+        "welcome.brand-icon",
+        "welcome.wordmark",
+        "welcome.tagline",
+        "welcome.badge",
+        "welcome.headline",
+        "welcome.description",
+        "welcome.primary",
+        "welcome.login",
+        "welcome.footer"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WEL-005",
+      "title": "Compact/large safe areas and text size",
+      "preconditions": "Device matrix not approved; proposed test data 320x568 and430x932, standard and largest accessibility text sizes.",
+      "steps": [
+        "Render each size/text combination.",
+        "Inspect clipping, safe area separation, scroll access and hit targets."
+      ],
+      "expectedResults": [
+        "Proposed: zero text/control overlaps or truncations; both actions reachable with at least44x44pt targets.",
+        "Proposed: meaningful foreground does not overlap system chrome; hero covers viewport without empty strips.",
+        "Reflow/scroll decisions and exact adaptive positions require approval; only390x900 is an observed geometry oracle."
+      ],
+      "componentIds": [
+        "welcome.screen",
+        "welcome.hero",
+        "welcome.scrim",
+        "welcome.status",
+        "welcome.content",
+        "welcome.brand-group",
+        "welcome.brand-icon",
+        "welcome.wordmark",
+        "welcome.tagline",
+        "welcome.message",
+        "welcome.badge",
+        "welcome.headline",
+        "welcome.description",
+        "welcome.primary",
+        "welcome.login",
+        "welcome.footer",
+        "welcome.home"
+      ],
+      "categories": [
+        "responsive",
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WEL-006",
+      "title": "Tap repetition at UI level",
+      "preconditions": "Proposed duplicate-action policy pending; transition spy remains pending.",
+      "steps": [
+        "Tap primary10 times in100ms; reset host.",
+        "Tap Log in10 times in100ms."
+      ],
+      "expectedResults": [
+        "Proposed: each isolated run produces one pending transition and zero duplicate destination presentations; destinations remain unknown."
+      ],
+      "componentIds": [
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "navigation",
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WEL-007",
+      "title": "Back, cancel and failure recovery",
+      "preconditions": "Destinations/back/error contracts unknown; proposed spy-based host.",
+      "steps": [
+        "Trigger action and simulate cancel.",
+        "Trigger action and simulate transition error.",
+        "After route selection is approved, navigate and exercise agreed back action."
+      ],
+      "expectedResults": [
+        "Proposed: cancel/error retain welcome with both controls usable; one retry generates one intent.",
+        "Proposed: return shows original copy, no stale loading indicator and zero automatic transition.",
+        "Actual destination, back mechanism and error text cannot be tested until selected."
+      ],
+      "componentIds": [
+        "welcome.screen",
+        "welcome.primary",
+        "welcome.login"
+      ],
+      "categories": [
+        "navigation",
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "sourceEvidence": {
+    "tree": "evaluations/tasks/welcome/design.json",
+    "screenshot": "evaluations/tasks/welcome/design.png",
+    "sha256": {
+      "evaluations/tasks/welcome/design.json": "d6b4c5789ce0d151e332e13a2b6a059d3ba5d3e91e9997fecc92e99b5c62ba4e",
+      "evaluations/tasks/welcome/design.png": "028781d140910aec89b417c7f619950c9910b9f5209ffe21f09568085be7a0f3"
+    },
+    "viewport": {
+      "width": 390,
+      "height": 900
+    }
+  },
+  "limits": [
+    "Offline supplied tree and screenshot inspected; no authenticated Figma/Jira calls performed.",
+    "Referenced resource files not included in supplied task folder; their paths are preserved but binaries, variants and licensing were not verified.",
+    "No application, simulator capture or execution receipts supplied; tests are specifications, not executed results.",
+    "No workflow run or scoped manifest supplied; no phase status, shared state or approvals modified.",
+    "No app source changes or remote writes performed."
+  ],
+  "approvalStatus": "Draft only; unresolved behavior prevents production/Jira gate approval."
+}

@@ -1,0 +1,31 @@
+{
+  "version": "0.5.0-rc.27",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "plugin-only Dart source and exact source/host receipt gates; authenticated backlog and repository qualification",
+  "pythonRegressionTests": 632,
+  "newRegressionTests": 26,
+  "newActualFlutterHostCases": 2,
+  "newNativeExecutions": 0,
+  "newProductAcceptance": false,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC26.json",
+  "remainingInternalWork": [
+    "Versioned Flutter lifecycle/source/test/build/QA/story integration",
+    "Authored current criterion/case/source/effect mappings",
+    "Current product execution, viewport/state references and independent semantic/visual reviews",
+    "Cross-design and per-host qualification"
+  ],
+  "remainingExternalRequirements": [
+    "Figma integration or sufficient structured export evidence for actual visual review",
+    "Actual PR/CI and host/runtime/effects qualification; authenticated Jira/GitHub reads are now verified"
+  ],
+  "executionCleanupBoundary": "Owned POSIX process group on timeout/interruption; detached processes, simulator apps and external build services excluded; Windows tree cleanup unqualified",
+  "providerReadPreflight": {
+    "jiraProjectVerified": true,
+    "githubRepositoryVerified": true,
+    "actualJiraBacklogCreated": true,
+    "productionReady": false
+  }
+}

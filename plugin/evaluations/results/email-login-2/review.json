@@ -1,0 +1,32 @@
+{
+  "reviewer": "email-login-reviewer",
+  "artifactHashes": {
+    "result.json": "51e72e714dc31fa0b16166e1d54c6ee863f2b8e6eb80d59b200403d2ada502b9",
+    "story.md": "62c1f1afcf409f9fa31d6f684ca3d3033c7a9d0e0714f98156b60378b70b7ae4"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "EL-hero cites 2:3902, 342x142 at derived (24,113), radius 24, seasonal-harvest@2x/@3x; EL-brand preserves Lora 21 and field & folk from 2:3900. Source appearance properties match the raw tree. visualReview correctly describes the bounded produce photograph, absent overlay, and missing mixed-span styling at 2:3928. limits explicitly denies app captures, executed tests and remote writes."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "21 separately identified components cover EL-status, EL-back, EL-brand, EL-hero, EL-intro, both method tabs, EL-email, EL-password, separate EL-visibility, EL-forgot, EL-login, EL-account, EL-trust and EL-home. EL-email/EL-password include label/input/icon geometry, fonts, fill, outline and resources; EL-home includes 2:3932/2:3933. Accessibility proposals are generic and could be more control-specific, but unknown source semantics and hit bounds are disclosed rather than invented."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-EL-001 provides a real reference-state oracle and UI-EL-001 through the region checks cover anatomy, copy and resources. However UT-EL-002 only says assert approved validation rules/messages; UT-EL-004 supplies three taps but no proposed expected event/request count; UT-EL-005/006 say assert approved loading/errors/masking/retention without any testable state sequence. UI-EL-025 likewise names failure/rapid-tap coverage but only asserts approved feedback/counts. These are contract-resolution placeholders, not executable negative/edge tests. Unknown contracts are honestly labeled and are not themselves the failure; no concrete, explicitly unapproved candidate expectations are offered."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Nine flow entries cover 2:4543, 2:3907, 2:3909, 2:3912, 2:3917, 2:4555, 2:3923, 2:3924 and 2:3928; each destination is unknown and notes explicitly withhold guard/back behavior. Account flow acknowledges unknown tappable substring extent. Questions batch material route, initial-state, validation, API, visibility, device and resource decisions without asking for already supplied source copy."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md has named EL component sections with exact copy/resource lists and the same geometry/appearance data as result.json; EL-account preserves New to the farm? Create an account and questions identify missing mixed styling. Flows, AC-EL-022, dependencies and evidence limits clearly separate visual specification from unresolved runtime acceptance. Long serialized layout blocks reduce readability but intended controls and values can still be located without guessing; no JSON/story contradiction found."
+    }
+  },
+  "blockers": [
+    "Replace UT-EL-002 through UT-EL-006 and UI-EL-025 policy placeholders with meaningful proposed test inputs and concrete expected effects/state assertions, explicitly unapproved where source behavior is unknown; retain the disclosed decision dependencies."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "minimumTrialsPerTask": 3,
+  "tasks": [
+    {"id": "welcome", "source": "tasks/welcome/design.json", "trials": ["welcome-1", "welcome-2", "welcome-3"]},
+    {"id": "email-login", "source": "tasks/email-login/design.json", "trials": ["email-login-1", "email-login-2", "email-login-3"]}
+  ]
+}

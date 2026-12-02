@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "platform": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "passed",
+        "failed",
+        "blocked"
+      ]
+    },
+    "sourceDigest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "argv": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "exitCode": {
+            "type": "integer"
+          },
+          "log": {
+            "type": "string",
+            "minLength": 1
+          },
+          "logSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "argv",
+          "exitCode",
+          "log",
+          "logSha256"
+        ]
+      },
+      "minItems": 2
+    },
+    "resultBundle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "testsPassed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "testsFailed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "summary": {
+      "type": "object"
+    },
+    "executedTestIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "platform",
+    "status",
+    "sourceDigest",
+    "commands",
+    "resultBundle",
+    "testsPassed",
+    "testsFailed",
+    "summary",
+    "executedTestIds"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "nativeReceiptSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "screens": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "figmaNodeId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "referenceSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "captureName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "channelTolerance": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 32
+          },
+          "maxMismatchFraction": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "referenceComposite": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "sourceNodeId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "backgroundHex": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              }
+            },
+            "required": [
+              "sourceNodeId",
+              "backgroundHex"
+            ]
+          }
+        },
+        "required": [
+          "figmaNodeId",
+          "sourceSha256",
+          "referenceSha256",
+          "captureName",
+          "channelTolerance",
+          "maxMismatchFraction"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "nativeReceiptSha256",
+    "screens"
+  ]
+}

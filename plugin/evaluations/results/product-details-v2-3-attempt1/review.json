@@ -1,0 +1,30 @@
+{
+  "reviewer": "product-details-reviewer",
+  "artifactHashes": {
+    "result.json": "cb3429d6564b598f161a4007afb50d9df9e39158736981e9de155d132e512a1b",
+    "story.md": "ea04c4b1388dac9205f90c785b6e5331202e9a2872e9926f10bf1e3832da17e0"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "hero preserves 2:4326 342\u00d7275 and photo variants; size-500/size-1000 preserve actual asymmetric positions and nested checkmark bounds; nutrition preserves 2:4358\u20132:4374 geometry. All inspected nodeGeometry/copy match raw source. Derived root-relative boxes and unapproved native mapping labeled; no app capture/tests/fidelity run claimed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "33 components cover nav-title 2:4321, quantity 2:4348, size-label 2:4351, photo and overlay, pagination, product/farm/rating, nested nutrition, harvest/storage, delivery, both purchases, total and system chrome. Components include complete nested nodeGeometry, appearance and assets; accessibility is proposed rather than fabricated metadata."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "PD-U03 asserts lower/upper/invalid-input boundaries and concrete subtotals; PD-U04 asserts 10 increment/decrement sequence; PD-U05 asserts single pending request, failure and retry count 2; PD-U06 checks cancellation and late callback. Observed PD-UI-* component cases cover complete anatomy; PD-UI-hit provides coordinates and zero-callback assertions, PD-UI-service covers purchase repeat/error/cancel, PD-UI-accessibility/responsive cover targets and readable reachability. All behavioral oracles are explicitly proposed."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "All eight definite controls plus possibly interactive pagination have unknown flow destinations and source IDs. Gallery activation is conservative unresolved affordance analysis: question asks whether swipe/taps exist, PD-U08 explicitly requires missing images and approval. Back/deep-link/favorite/purchase/API questions batched; no assumed routes or back behavior committed."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "Readable story names each component and exact copy/resources, preserves complete test expected results from JSON, and separates questions and unexecuted proposals. nav-title, quantity and size-label are specified without missing copy; grouped nutrition/introduction retain nested detail in JSON. Story/source limits expressly qualify draft status and missing assets."
+    }
+  },
+  "blockers": []
+}

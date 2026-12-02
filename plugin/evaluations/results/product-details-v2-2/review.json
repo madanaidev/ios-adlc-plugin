@@ -1,0 +1,30 @@
+{
+  "reviewer": "product-details-reviewer",
+  "artifactHashes": {
+    "result.json": "0b3f747ea0842fe516311810db5c5cfcf8c29d6439d6a0f48ac87cfbe71857e0",
+    "story.md": "964e071dc90ce150388f35454d4b91acac917189a67cb46a1ba8ce3d3891dac1"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "PD-photo preserves 2:4326 342\u00d7275 image and 2x/3x references; PD-nutrition contains matching nested geometry 2:4358\u20132:4374; all inspected boxes/copy equal raw source. Derived local coordinates labeled. UT-PD-003\u2013014 recommended behaviors remain proposed, with no executed app fidelity or tests claimed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "34 components include full title PD-nav-title (2:4321), quantity PD-quantity (2:4348), size label PD-size-label (2:4351), photo/badge/pagination, nested nutrition, harvest/storage, delivery, purchase and system chrome. Per-node typography, geometry and resource IDs are useful; accessibility recommendations explicitly proposed."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "UT-PD-004/005 assert decrement minimum and upper-bound rejection; UT-PD-007/008 assert single request on repeated taps and failure/retry counts; UT-PD-013 rejects invalid quantity/product with zero requests. UI-PD-001\u2013034 cover all anatomy; UI-PD-035 activates all eight controls and asserts one action, UI-PD-036 asserts zero purchase/navigation from negative regions, UI-PD-037 covers text/device reachability. All runtime proposals remain unapproved."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "PD-back/favorite/decrease/increase/size-500/size-1000/add-cart/buy-now each have unknown flow destination with exact source IDs; questions batch routes, back restoration, APIs, guards, gallery/link possibilities and product policies. UT-PD-009/011 use explicitly future approved D/B, not invented routes."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "Story AC-PD-005 specifies Fresh from the farm and 2:4321 geometry/font; all inspected copy and every test expected result agree with JSON. Component acceptance criteria, source-linked resources and separate runtime questions let developers/QA use the draft without guessing visible copy. Long inline layout objects reduce scanability but retain usable detail."
+    }
+  },
+  "blockers": []
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "requirements": [
+    {
+      "id": "FR-HOME-001",
+      "type": "functional",
+      "statement": "The user shall be able to view the Home screen.",
+      "source": {
+        "kind": "derived",
+        "figmaNodeId": "1:2"
+      },
+      "screens": [
+        "SCR-HOME-001"
+      ],
+      "acceptanceCriteria": [
+        "Given an authenticated user, when Home opens, then the Home content is visible."
+      ]
+    }
+  ],
+  "openQuestions": []
+}

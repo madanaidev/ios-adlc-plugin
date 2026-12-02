@@ -1,0 +1,5660 @@
+{
+  "screenName": "Heirloom tomato details",
+  "nodeId": "2:4311",
+  "components": [
+    {
+      "id": "screen",
+      "nodeIds": [
+        "2:4311"
+      ],
+      "name": "Screen canvas",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 650,
+          "w": 390,
+          "h": 1181
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FIXED",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 1181
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4311",
+            "box": {
+              "x": 745,
+              "y": 650,
+              "w": 390,
+              "h": 1181
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FIXED",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4311",
+          "fills": [
+            {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "status",
+      "nodeIds": [
+        "2:4312",
+        "2:4313",
+        "2:4314",
+        "2:4777",
+        "2:4778",
+        "2:4780",
+        "2:4781",
+        "2:4783",
+        "2:4784"
+      ],
+      "name": "System status",
+      "role": "system",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 650,
+          "w": 390,
+          "h": 50
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4312",
+            "box": {
+              "x": 745,
+              "y": 650,
+              "w": 390,
+              "h": 50
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4313",
+            "box": {
+              "x": 769,
+              "y": 666.5,
+              "w": 30,
+              "h": 17
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4314",
+            "box": {
+              "x": 1042,
+              "y": 666.5,
+              "w": 69,
+              "h": 17
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4777",
+            "box": {
+              "x": 1042,
+              "y": 666.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4778",
+            "box": {
+              "x": 1042,
+              "y": 670.2280883789062,
+              "w": 16.31999969482422,
+              "h": 10.393799781799316
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4780",
+            "box": {
+              "x": 1064,
+              "y": 666.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4781",
+            "box": {
+              "x": 1064.8499755859375,
+              "y": 669.3355712890625,
+              "w": 14.570448875427246,
+              "h": 10.479022979736328
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4783",
+            "box": {
+              "x": 1086,
+              "y": 666.5,
+              "w": 25,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4784",
+            "box": {
+              "x": 1086,
+              "y": 669.9000244140625,
+              "w": 24.400089263916016,
+              "h": 11.050000190734863
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4312"
+        },
+        {
+          "nodeId": "2:4313",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 14,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4314"
+        },
+        {
+          "nodeId": "2:4777"
+        },
+        {
+          "nodeId": "2:4778"
+        },
+        {
+          "nodeId": "2:4780"
+        },
+        {
+          "nodeId": "2:4781"
+        },
+        {
+          "nodeId": "2:4783"
+        },
+        {
+          "nodeId": "2:4784"
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4313",
+          "text": "9:41"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4778",
+          "path": "assets/vector.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        },
+        {
+          "nodeId": "2:4781",
+          "path": "assets/vector-2.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        },
+        {
+          "nodeId": "2:4784",
+          "path": "assets/vector-4.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "navigation",
+      "nodeIds": [
+        "2:4318"
+      ],
+      "name": "Navigation bar",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 700,
+          "w": 390,
+          "h": 58
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 58
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4318",
+            "box": {
+              "x": 745,
+              "y": 700,
+              "w": 390,
+              "h": 58
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4318"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "back",
+      "nodeIds": [
+        "2:4319",
+        "2:4786",
+        "2:4787"
+      ],
+      "name": "Back action",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 710,
+          "w": 38,
+          "h": 38
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 60,
+          "w": 38,
+          "h": 38
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4319",
+            "box": {
+              "x": 769,
+              "y": 710,
+              "w": 38,
+              "h": 38
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4786",
+            "box": {
+              "x": 778,
+              "y": 719,
+              "w": 20,
+              "h": 20
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4787",
+            "box": {
+              "x": 782.166015625,
+              "y": 723.166015625,
+              "w": 11.668000221252441,
+              "h": 11.668000221252441
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4319",
+          "fills": [
+            {
+              "hex": "#ffffff",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 100
+        },
+        {
+          "nodeId": "2:4786"
+        },
+        {
+          "nodeId": "2:4787"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4787",
+          "path": "assets/vector-54.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "nav-title",
+      "nodeIds": [
+        "2:4321"
+      ],
+      "name": "Page title",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 876.5,
+          "y": 720,
+          "w": 143,
+          "h": 18
+        },
+        "autoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 131.5,
+          "y": 70,
+          "w": 143,
+          "h": 18
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4321",
+            "box": {
+              "x": 876.5,
+              "y": 720,
+              "w": 143,
+              "h": 18
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4321",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 15,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4321",
+          "text": "Fresh from the farm"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "favorite",
+      "nodeIds": [
+        "2:4789",
+        "2:4790"
+      ],
+      "name": "Favorite heart",
+      "role": "button affordance",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 1089,
+          "y": 718,
+          "w": 22,
+          "h": 22
+        },
+        "autoLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 344,
+          "y": 68,
+          "w": 22,
+          "h": 22
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4789",
+            "box": {
+              "x": 1089,
+              "y": 718,
+              "w": 22,
+              "h": 22
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4790",
+            "box": {
+              "x": 1090.8326416015625,
+              "y": 721.6519775390625,
+              "w": 18.334800720214844,
+              "h": 15.598000526428223
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4789"
+        },
+        {
+          "nodeId": "2:4790"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4790",
+          "path": "assets/vector-56.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "content",
+      "nodeIds": [
+        "2:4323"
+      ],
+      "name": "Product content stack",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 758,
+          "w": 390,
+          "h": 941
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 22,
+          "padding": {
+            "t": 12,
+            "r": 24,
+            "b": 24,
+            "l": 24
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 108,
+          "w": 390,
+          "h": 941
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4323",
+            "box": {
+              "x": 745,
+              "y": 758,
+              "w": 390,
+              "h": 941
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 22,
+              "padding": {
+                "t": 12,
+                "r": 24,
+                "b": 24,
+                "l": 24
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4323"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "gallery",
+      "nodeIds": [
+        "2:4324"
+      ],
+      "name": "Gallery geometry",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 770,
+          "w": 342,
+          "h": 292
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 12,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 120,
+          "w": 342,
+          "h": 292
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4324",
+            "box": {
+              "x": 769,
+              "y": 770,
+              "w": 342,
+              "h": 292
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4324"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "hero-container",
+      "nodeIds": [
+        "2:4325"
+      ],
+      "name": "Product hero overlay container",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 770,
+          "w": 342,
+          "h": 275
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 120,
+          "w": 342,
+          "h": 275
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4325",
+            "box": {
+              "x": 769,
+              "y": 770,
+              "w": 342,
+              "h": 275
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4325"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "hero",
+      "nodeIds": [
+        "2:4326"
+      ],
+      "name": "Product photograph",
+      "role": "image",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 770,
+          "w": 342,
+          "h": 275
+        },
+        "autoLayout": {
+          "mode": "NONE",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 120,
+          "w": 342,
+          "h": 275
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4326",
+            "box": {
+              "x": 769,
+              "y": 770,
+              "w": 342,
+              "h": 275
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4326",
+          "cornerRadius": 12
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4326",
+          "path": "assets/product-photograph-6@2x.png",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        },
+        {
+          "nodeId": "2:4326",
+          "path": "assets/product-photograph-6@3x.png",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "organic",
+      "nodeIds": [
+        "2:4327",
+        "2:4792",
+        "2:4793",
+        "2:4329"
+      ],
+      "name": "Organic badge",
+      "role": "badge",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 783,
+          "y": 784,
+          "w": 120,
+          "h": 27
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 5,
+          "padding": {
+            "t": 7,
+            "r": 10,
+            "b": 7,
+            "l": 10
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 38,
+          "y": 134,
+          "w": 120,
+          "h": 27
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4327",
+            "box": {
+              "x": 783,
+              "y": 784,
+              "w": 120,
+              "h": 27
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 7,
+                "r": 10,
+                "b": 7,
+                "l": 10
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4792",
+            "box": {
+              "x": 793,
+              "y": 791,
+              "w": 13,
+              "h": 13
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4793",
+            "box": {
+              "x": 795.1671142578125,
+              "y": 792.625,
+              "w": 8.665800094604492,
+              "h": 9.75
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4329",
+            "box": {
+              "x": 811,
+              "y": 791.5,
+              "w": 82,
+              "h": 12
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4327",
+          "fills": [
+            {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 100
+        },
+        {
+          "nodeId": "2:4792"
+        },
+        {
+          "nodeId": "2:4793"
+        },
+        {
+          "nodeId": "2:4329",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 10,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4329",
+          "text": "Certified organic"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4793",
+          "path": "assets/vector-58.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "pagination",
+      "nodeIds": [
+        "2:4330",
+        "2:4331",
+        "2:4332",
+        "2:4333"
+      ],
+      "name": "Gallery pagination",
+      "role": "indicator",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1057,
+          "w": 342,
+          "h": 5
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 5,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 407,
+          "w": 342,
+          "h": 5
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4330",
+            "box": {
+              "x": 769,
+              "y": 1057,
+              "w": 342,
+              "h": 5
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4331",
+            "box": {
+              "x": 920,
+              "y": 1057,
+              "w": 20,
+              "h": 5
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4332",
+            "box": {
+              "x": 945,
+              "y": 1057,
+              "w": 5,
+              "h": 5
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4333",
+            "box": {
+              "x": 955,
+              "y": 1057,
+              "w": 5,
+              "h": 5
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4330"
+        },
+        {
+          "nodeId": "2:4331",
+          "fills": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 100
+        },
+        {
+          "nodeId": "2:4332",
+          "fills": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "nodeId": "2:4333",
+          "fills": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "If gallery is interactive, announce image 1 of 3 and expose accessible next/previous actions; indicator tap and swipe behavior unknown."
+      },
+      "interactive": true
+    },
+    {
+      "id": "introduction",
+      "nodeIds": [
+        "2:4334",
+        "2:4335",
+        "2:4336",
+        "2:4337",
+        "2:4338",
+        "2:4339",
+        "2:4795",
+        "2:4796",
+        "2:4341"
+      ],
+      "name": "Product introduction and rating",
+      "role": "information",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1084,
+          "w": 342,
+          "h": 85
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 10,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 434,
+          "w": 342,
+          "h": 85
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4334",
+            "box": {
+              "x": 769,
+              "y": 1084,
+              "w": 342,
+              "h": 85
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4335",
+            "box": {
+              "x": 769,
+              "y": 1084,
+              "w": 178,
+              "h": 12
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4336",
+            "box": {
+              "x": 769,
+              "y": 1106,
+              "w": 342,
+              "h": 38
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4337",
+            "box": {
+              "x": 769,
+              "y": 1154,
+              "w": 342,
+              "h": 15
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4338",
+            "box": {
+              "x": 769,
+              "y": 1154,
+              "w": 170,
+              "h": 15
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4339",
+            "box": {
+              "x": 1052,
+              "y": 1155,
+              "w": 59,
+              "h": 13
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 4,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4795",
+            "box": {
+              "x": 1052,
+              "y": 1155,
+              "w": 13,
+              "h": 13
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4796",
+            "box": {
+              "x": 1053.0828857421875,
+              "y": 1156.0828857421875,
+              "w": 10.834310531616211,
+              "h": 10.330702781677246
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4341",
+            "box": {
+              "x": 1069,
+              "y": 1155,
+              "w": 42,
+              "h": 13
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4334"
+        },
+        {
+          "nodeId": "2:4335",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 10,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 1.600000023841858,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4336",
+          "font": {
+            "family": "Lora",
+            "style": "Regular",
+            "size": 30,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": -1,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4337"
+        },
+        {
+          "nodeId": "2:4338",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 12,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4339"
+        },
+        {
+          "nodeId": "2:4795"
+        },
+        {
+          "nodeId": "2:4796"
+        },
+        {
+          "nodeId": "2:4341",
+          "font": {
+            "family": "",
+            "style": "",
+            "size": 11,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4335",
+          "text": "VEGETABLES \u00b7 SEASONAL FAVORITE"
+        },
+        {
+          "nodeId": "2:4336",
+          "text": "Heirloom tomatoes"
+        },
+        {
+          "nodeId": "2:4338",
+          "text": "Willow Creek Farm \u00b7 California"
+        },
+        {
+          "nodeId": "2:4341",
+          "text": "4.9 (48)"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4796",
+          "path": "assets/vector-60.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "price-row",
+      "nodeIds": [
+        "2:4342"
+      ],
+      "name": "Price and quantity row",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1191,
+          "w": 342,
+          "h": 34
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 541,
+          "w": 342,
+          "h": 34
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4342",
+            "box": {
+              "x": 769,
+              "y": 1191,
+              "w": 342,
+              "h": 34
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4342"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "price",
+      "nodeIds": [
+        "2:4343",
+        "2:4344",
+        "2:4345"
+      ],
+      "name": "Price per pack",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1191,
+          "w": 128,
+          "h": 34
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "BASELINE",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 541,
+          "w": 128,
+          "h": 34
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4343",
+            "box": {
+              "x": 769,
+              "y": 1191,
+              "w": 128,
+              "h": 34
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 6,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "BASELINE",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4344",
+            "box": {
+              "x": 769,
+              "y": 1191,
+              "w": 81,
+              "h": 34
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4345",
+            "box": {
+              "x": 856,
+              "y": 1206,
+              "w": 41,
+              "h": 15
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4343"
+        },
+        {
+          "nodeId": "2:4344",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 28,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": -1,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4345",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 12,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4344",
+          "text": "$4.50"
+        },
+        {
+          "nodeId": "2:4345",
+          "text": "/ 500 g"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "stepper",
+      "nodeIds": [
+        "2:4346"
+      ],
+      "name": "Quantity stepper",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 1030,
+          "y": 1191,
+          "w": 81,
+          "h": 34
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 14,
+          "padding": {
+            "t": 0,
+            "r": 9,
+            "b": 0,
+            "l": 9
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 285,
+          "y": 541,
+          "w": 81,
+          "h": 34
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4346",
+            "box": {
+              "x": 1030,
+              "y": 1191,
+              "w": 81,
+              "h": 34
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 14,
+              "padding": {
+                "t": 0,
+                "r": 9,
+                "b": 0,
+                "l": 9
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4346",
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 8
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "decrement",
+      "nodeIds": [
+        "2:4798",
+        "2:4799"
+      ],
+      "name": "Decrease quantity",
+      "role": "button affordance",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 1039,
+          "y": 1201,
+          "w": 14,
+          "h": 14
+        },
+        "autoLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 294,
+          "y": 551,
+          "w": 14,
+          "h": 14
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4798",
+            "box": {
+              "x": 1039,
+              "y": 1201,
+              "w": 14,
+              "h": 14
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4799",
+            "box": {
+              "x": 1041.916259765625,
+              "y": 1208,
+              "w": 8.167600631713867,
+              "h": 0
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4798"
+        },
+        {
+          "nodeId": "2:4799"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4799",
+          "path": "assets/vector-14.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "quantity",
+      "nodeIds": [
+        "2:4348"
+      ],
+      "name": "Quantity value",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 1067,
+          "y": 1200,
+          "w": 7,
+          "h": 16
+        },
+        "autoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 322,
+          "y": 550,
+          "w": 7,
+          "h": 16
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4348",
+            "box": {
+              "x": 1067,
+              "y": 1200,
+              "w": 7,
+              "h": 16
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4348",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 13,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4348",
+          "text": "1"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "increment",
+      "nodeIds": [
+        "2:4801",
+        "2:4802"
+      ],
+      "name": "Increase quantity",
+      "role": "button affordance",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 1088,
+          "y": 1201,
+          "w": 14,
+          "h": 14
+        },
+        "autoLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 343,
+          "y": 551,
+          "w": 14,
+          "h": 14
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4801",
+            "box": {
+              "x": 1088,
+              "y": 1201,
+              "w": 14,
+              "h": 14
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4802",
+            "box": {
+              "x": 1090.916259765625,
+              "y": 1203.916259765625,
+              "w": 8.167600631713867,
+              "h": 8.167600631713867
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4801"
+        },
+        {
+          "nodeId": "2:4802"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4802",
+          "path": "assets/vector-16.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "pack-size",
+      "nodeIds": [
+        "2:4350"
+      ],
+      "name": "Pack size section",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1247,
+          "w": 342,
+          "h": 69
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 10,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 597,
+          "w": 342,
+          "h": 69
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4350",
+            "box": {
+              "x": 769,
+              "y": 1247,
+              "w": 342,
+              "h": 69
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4350"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "size-label",
+      "nodeIds": [
+        "2:4351"
+      ],
+      "name": "Choose your size",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1247,
+          "w": 100,
+          "h": 15
+        },
+        "autoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 597,
+          "w": 100,
+          "h": 15
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4351",
+            "box": {
+              "x": 769,
+              "y": 1247,
+              "w": 100,
+              "h": 15
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4351",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 12,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4351",
+          "text": "Choose your size"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "sizes",
+      "nodeIds": [
+        "2:4352"
+      ],
+      "name": "Size option row",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1272,
+          "w": 342,
+          "h": 44
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 10,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 622,
+          "w": 342,
+          "h": 44
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4352",
+            "box": {
+              "x": 769,
+              "y": 1272,
+              "w": 342,
+              "h": 44
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4352"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "size-500",
+      "nodeIds": [
+        "2:4353",
+        "2:4354",
+        "2:4804",
+        "2:4805"
+      ],
+      "name": "Selected 500 g pack",
+      "role": "selection affordance",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1272,
+          "w": 166,
+          "h": 44
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 622,
+          "w": 166,
+          "h": 44
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4353",
+            "box": {
+              "x": 769,
+              "y": 1272,
+              "w": 166,
+              "h": 44
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4354",
+            "box": {
+              "x": 798.5,
+              "y": 1286,
+              "w": 85,
+              "h": 16
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4804",
+            "box": {
+              "x": 891.5,
+              "y": 1287,
+              "w": 14,
+              "h": 14
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4805",
+            "box": {
+              "x": 893.8338012695312,
+              "y": 1290.5,
+              "w": 9.332399368286133,
+              "h": 6.416199684143066
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4353",
+          "fills": [
+            {
+              "hex": "#e9eedf",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        {
+          "nodeId": "2:4354",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 13,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4804"
+        },
+        {
+          "nodeId": "2:4805"
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4354",
+          "text": "500 g \u00b7 $4.50"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4805",
+          "path": "assets/vector-66.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "size-1000",
+      "nodeIds": [
+        "2:4356",
+        "2:4357"
+      ],
+      "name": "1 kg pack option",
+      "role": "selection affordance",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 945,
+          "y": 1272,
+          "w": 166,
+          "h": 44
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 200,
+          "y": 622,
+          "w": 166,
+          "h": 44
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4356",
+            "box": {
+              "x": 945,
+              "y": 1272,
+              "w": 166,
+              "h": 44
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4357",
+            "box": {
+              "x": 992.5,
+              "y": 1286,
+              "w": 71,
+              "h": 16
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4356",
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        {
+          "nodeId": "2:4357",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 13,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4357",
+          "text": "1 kg \u00b7 $9.00"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "nutrition",
+      "nodeIds": [
+        "2:4358",
+        "2:4359",
+        "2:4360",
+        "2:4361",
+        "2:4362",
+        "2:4363",
+        "2:4364",
+        "2:4365",
+        "2:4366",
+        "2:4367",
+        "2:4368",
+        "2:4369",
+        "2:4370",
+        "2:4371",
+        "2:4372",
+        "2:4373",
+        "2:4374"
+      ],
+      "name": "Nutrition information",
+      "role": "information card",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1338,
+          "w": 342,
+          "h": 105
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 16,
+          "padding": {
+            "t": 16,
+            "r": 16,
+            "b": 16,
+            "l": 16
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 688,
+          "w": 342,
+          "h": 105
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4358",
+            "box": {
+              "x": 769,
+              "y": 1338,
+              "w": 342,
+              "h": 105
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 16,
+              "padding": {
+                "t": 16,
+                "r": 16,
+                "b": 16,
+                "l": 16
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4359",
+            "box": {
+              "x": 785,
+              "y": 1354,
+              "w": 310,
+              "h": 16
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4360",
+            "box": {
+              "x": 785,
+              "y": 1354,
+              "w": 187,
+              "h": 16
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4361",
+            "box": {
+              "x": 1050,
+              "y": 1354,
+              "w": 45,
+              "h": 12
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4362",
+            "box": {
+              "x": 785,
+              "y": 1386,
+              "w": 310,
+              "h": 41
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4363",
+            "box": {
+              "x": 785,
+              "y": 1386,
+              "w": 23,
+              "h": 41
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4364",
+            "box": {
+              "x": 785,
+              "y": 1386,
+              "w": 23,
+              "h": 24
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4365",
+            "box": {
+              "x": 787,
+              "y": 1415,
+              "w": 19,
+              "h": 12
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4366",
+            "box": {
+              "x": 854.6666870117188,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4367",
+            "box": {
+              "x": 854.6666870117188,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4368",
+            "box": {
+              "x": 862.1666870117188,
+              "y": 1415,
+              "w": 34,
+              "h": 12
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4369",
+            "box": {
+              "x": 950.3333740234375,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4370",
+            "box": {
+              "x": 950.3333740234375,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4371",
+            "box": {
+              "x": 960.3333740234375,
+              "y": 1415,
+              "w": 29,
+              "h": 12
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4372",
+            "box": {
+              "x": 1046,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4373",
+            "box": {
+              "x": 1046,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4374",
+            "box": {
+              "x": 1062.5,
+              "y": 1415,
+              "w": 16,
+              "h": 12
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4358",
+          "fills": [
+            {
+              "hex": "#e9eedf",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 18
+        },
+        {
+          "nodeId": "2:4359"
+        },
+        {
+          "nodeId": "2:4360",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 13,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4361",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4362"
+        },
+        {
+          "nodeId": "2:4363"
+        },
+        {
+          "nodeId": "2:4364",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 20,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4365",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4366"
+        },
+        {
+          "nodeId": "2:4367",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 20,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4368",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4369"
+        },
+        {
+          "nodeId": "2:4370",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 20,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4371",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4372"
+        },
+        {
+          "nodeId": "2:4373",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 20,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4374",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4360",
+          "text": "A little goodness in every bite"
+        },
+        {
+          "nodeId": "2:4361",
+          "text": "per 100 g"
+        },
+        {
+          "nodeId": "2:4364",
+          "text": "18"
+        },
+        {
+          "nodeId": "2:4365",
+          "text": "kcal"
+        },
+        {
+          "nodeId": "2:4367",
+          "text": "0.9 g"
+        },
+        {
+          "nodeId": "2:4368",
+          "text": "Protein"
+        },
+        {
+          "nodeId": "2:4370",
+          "text": "3.9 g"
+        },
+        {
+          "nodeId": "2:4371",
+          "text": "Carbs"
+        },
+        {
+          "nodeId": "2:4373",
+          "text": "0.2 g"
+        },
+        {
+          "nodeId": "2:4374",
+          "text": "Fat"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "harvest",
+      "nodeIds": [
+        "2:4375",
+        "2:4376",
+        "2:4377",
+        "2:4378",
+        "2:4807",
+        "2:4808",
+        "2:4380"
+      ],
+      "name": "Harvest description and storage",
+      "role": "information",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1465,
+          "w": 342,
+          "h": 127
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 10,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 815,
+          "w": 342,
+          "h": 127
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4375",
+            "box": {
+              "x": 769,
+              "y": 1465,
+              "w": 342,
+              "h": 127
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4376",
+            "box": {
+              "x": 769,
+              "y": 1465,
+              "w": 312,
+              "h": 28
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4377",
+            "box": {
+              "x": 769,
+              "y": 1503,
+              "w": 342,
+              "h": 63
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4378",
+            "box": {
+              "x": 769,
+              "y": 1576,
+              "w": 342,
+              "h": 16
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4807",
+            "box": {
+              "x": 769,
+              "y": 1576,
+              "w": 16,
+              "h": 16
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4808",
+            "box": {
+              "x": 770.3328247070312,
+              "y": 1577.332763671875,
+              "w": 12.66719913482666,
+              "h": 12.66719913482666
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4380",
+            "box": {
+              "x": 793,
+              "y": 1577.5,
+              "w": 318,
+              "h": 13
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4375"
+        },
+        {
+          "nodeId": "2:4376",
+          "font": {
+            "family": "Lora",
+            "style": "Regular",
+            "size": 22,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4377",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 13,
+            "weight": 400,
+            "lineHeight": 21.449999690055847,
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4378"
+        },
+        {
+          "nodeId": "2:4807"
+        },
+        {
+          "nodeId": "2:4808"
+        },
+        {
+          "nodeId": "2:4380",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 11,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4376",
+          "text": "Sun-ripened. Full of character."
+        },
+        {
+          "nodeId": "2:4377",
+          "text": "Sweet, juicy heirlooms grown in living soil at Willow Creek Farm. Hand-picked at peak ripeness. Lovely in salads, on toast, or just with a pinch of sea salt."
+        },
+        {
+          "nodeId": "2:4380",
+          "text": "Store at room temperature. Enjoy within 5 days."
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4808",
+          "path": "assets/vector-68.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "delivery",
+      "nodeIds": [
+        "2:4381",
+        "2:4810",
+        "2:4811",
+        "2:4383",
+        "2:4384",
+        "2:4385"
+      ],
+      "name": "Delivery promise",
+      "role": "information card",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1614,
+          "w": 342,
+          "h": 61
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "padding": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 964,
+          "w": 342,
+          "h": 61
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4381",
+            "box": {
+              "x": 769,
+              "y": 1614,
+              "w": 342,
+              "h": 61
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 14,
+                "r": 14,
+                "b": 14,
+                "l": 14
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4810",
+            "box": {
+              "x": 783,
+              "y": 1632.5,
+              "w": 24,
+              "h": 24
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4811",
+            "box": {
+              "x": 784.9992065429688,
+              "y": 1636.5008544921875,
+              "w": 20.00160026550293,
+              "h": 15.99839973449707
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4383",
+            "box": {
+              "x": 819,
+              "y": 1628,
+              "w": 206,
+              "h": 33
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4384",
+            "box": {
+              "x": 819,
+              "y": 1628,
+              "w": 206,
+              "h": 15
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4385",
+            "box": {
+              "x": 819,
+              "y": 1648,
+              "w": 191,
+              "h": 13
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4381",
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        {
+          "nodeId": "2:4810"
+        },
+        {
+          "nodeId": "2:4811"
+        },
+        {
+          "nodeId": "2:4383"
+        },
+        {
+          "nodeId": "2:4384",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 12,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4385",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 11,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4384",
+          "text": "At your door tomorrow, 9 am\u201312 pm"
+        },
+        {
+          "nodeId": "2:4385",
+          "text": "$3.50 delivery \u00b7 Free on orders $35+"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4811",
+          "path": "assets/vector-70.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "purchase",
+      "nodeIds": [
+        "2:4386"
+      ],
+      "name": "Purchase action footer",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 1699,
+          "w": 390,
+          "h": 102
+        },
+        "autoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 12,
+          "padding": {
+            "t": 18,
+            "r": 24,
+            "b": 8,
+            "l": 24
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 1049,
+          "w": 390,
+          "h": 102
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4386",
+            "box": {
+              "x": 745,
+              "y": 1699,
+              "w": 390,
+              "h": 102
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 18,
+                "r": 24,
+                "b": 8,
+                "l": 24
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4386",
+          "fills": [
+            {
+              "hex": "#ffffff",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "action-row",
+      "nodeIds": [
+        "2:4387"
+      ],
+      "name": "Purchase buttons row",
+      "role": "container",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1717,
+          "w": 342,
+          "h": 52
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 12,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 1067,
+          "w": 342,
+          "h": 52
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4387",
+            "box": {
+              "x": 769,
+              "y": 1717,
+              "w": 342,
+              "h": 52
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4387"
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "add-cart",
+      "nodeIds": [
+        "2:4388",
+        "2:4813",
+        "2:4814",
+        "2:4390"
+      ],
+      "name": "Add to cart",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1717,
+          "w": 166,
+          "h": 52
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 9,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 1067,
+          "w": 166,
+          "h": 52
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4388",
+            "box": {
+              "x": 769,
+              "y": 1717,
+              "w": 166,
+              "h": 52
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 9,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4813",
+            "box": {
+              "x": 800.5,
+              "y": 1734,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4814",
+            "box": {
+              "x": 801.9993896484375,
+              "y": 1737.0006103515625,
+              "w": 15.001199722290039,
+              "h": 12.000598907470703
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4390",
+            "box": {
+              "x": 827.5,
+              "y": 1734.5,
+              "w": 76,
+              "h": 17
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4388",
+          "fills": [
+            {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        {
+          "nodeId": "2:4813"
+        },
+        {
+          "nodeId": "2:4814"
+        },
+        {
+          "nodeId": "2:4390",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 14,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4390",
+          "text": "Add to cart"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4814",
+          "path": "assets/vector-72.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "buy-now",
+      "nodeIds": [
+        "2:4391",
+        "2:4392",
+        "2:4816",
+        "2:4817"
+      ],
+      "name": "Buy now",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 947,
+          "y": 1717,
+          "w": 164,
+          "h": 52
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 9,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 202,
+          "y": 1067,
+          "w": 164,
+          "h": 52
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4391",
+            "box": {
+              "x": 947,
+              "y": 1717,
+              "w": 164,
+              "h": 52
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 9,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4392",
+            "box": {
+              "x": 986.5,
+              "y": 1734.5,
+              "w": 58,
+              "h": 17
+            },
+            "layout": null
+          },
+          {
+            "nodeId": "2:4816",
+            "box": {
+              "x": 1053.5,
+              "y": 1734,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4817",
+            "box": {
+              "x": 1057.2493896484375,
+              "y": 1737.7493896484375,
+              "w": 10.501199722290039,
+              "h": 10.501199722290039
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4391",
+          "fills": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 0,
+          "cornerRadius": 12
+        },
+        {
+          "nodeId": "2:4392",
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 14,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#faf8f1",
+            "opacity": 1
+          }
+        },
+        {
+          "nodeId": "2:4816"
+        },
+        {
+          "nodeId": "2:4817"
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4392",
+          "text": "Buy now"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4817",
+          "path": "assets/vector-36.svg",
+          "availability": "Referenced in node tree; asset bytes not supplied in task directory or inspected."
+        }
+      ],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose as separately focusable control with descriptive label, state/value when relevant and minimum 44\u00d744 pt hit region without overlap; all proposals await review."
+      },
+      "interactive": true
+    },
+    {
+      "id": "total",
+      "nodeIds": [
+        "2:4394"
+      ],
+      "name": "Purchase summary",
+      "role": "text",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 769,
+          "y": 1781,
+          "w": 342,
+          "h": 12
+        },
+        "autoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 1131,
+          "w": 342,
+          "h": 12
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4394",
+            "box": {
+              "x": 769,
+              "y": 1781,
+              "w": 342,
+              "h": 12
+            },
+            "layout": null
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4394",
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 10,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "CENTER"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      ],
+      "copy": [
+        {
+          "nodeId": "2:4394",
+          "text": "1 pack \u00b7 500 g \u00b7 $4.50"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    },
+    {
+      "id": "home",
+      "nodeIds": [
+        "2:4395",
+        "2:4396"
+      ],
+      "name": "Home indicator",
+      "role": "system",
+      "layout": {
+        "sourceKind": "observed",
+        "sourceBox": {
+          "x": 745,
+          "y": 1801,
+          "w": 390,
+          "h": 30
+        },
+        "autoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 8,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MAX",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 1151,
+          "w": 390,
+          "h": 30
+        },
+        "derivation": "Subtract root origin (745,650); source units are Figma units, native point mapping unapproved.",
+        "nodeGeometry": [
+          {
+            "nodeId": "2:4395",
+            "box": {
+              "x": 745,
+              "y": 1801,
+              "w": 390,
+              "h": 30
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 8,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MAX",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4396",
+            "box": {
+              "x": 877,
+              "y": 1819,
+              "w": 126,
+              "h": 4
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "appearance": [
+        {
+          "nodeId": "2:4395"
+        },
+        {
+          "nodeId": "2:4396",
+          "fills": [
+            {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 100
+        }
+      ],
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "sourceKind": "unknown",
+        "observedMetadata": "No exported accessibility labels, traits, focus order or hit areas.",
+        "proposal": "Expose readable content in visual reading order; decorative icons hidden when paired with text."
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Activate Back action (2:4319)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4319",
+          "2:4786",
+          "2:4787"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Favorite heart (2:4789)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4789",
+          "2:4790"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Gallery pagination (2:4330)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4330",
+          "2:4331",
+          "2:4332",
+          "2:4333"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Decrease quantity (2:4798)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4798",
+          "2:4799"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Increase quantity (2:4801)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4801",
+          "2:4802"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Selected 500 g pack (2:4353)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4353",
+          "2:4354",
+          "2:4804",
+          "2:4805"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate 1 kg pack option (2:4356)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4356",
+          "2:4357"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Add to cart (2:4388)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4388",
+          "2:4813",
+          "2:4814",
+          "2:4390"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    },
+    {
+      "trigger": "Activate Buy now (2:4391)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4391",
+          "2:4392",
+          "2:4816",
+          "2:4817"
+        ],
+        "files": [
+          "design.json",
+          "design.png"
+        ],
+        "observed": "Visible control/affordance only; no prototype connection, route, guard or back behavior supplied."
+      }
+    }
+  ],
+  "questions": [
+    "What destination and fallback should Back use for normal entry and direct/deep-link entry?",
+    "Does the heart toggle a saved favorite, require login, or navigate? What persistence and error/cancellation behavior applies?",
+    "Is the gallery swipeable or tappable? Supply the other two images, selected-index rules and image accessibility descriptions.",
+    "What quantity minimum, maximum, inventory cap and out-of-stock behavior apply? Should size changes preserve quantity?",
+    "Does selecting 1 kg update headline price, unit and footer total? Confirm rounding, currency/locale and stock rules.",
+    "What are Add to cart and Buy now destinations, API requests/responses, loading, success, failure, cancellation and repeat-tap policies?",
+    "Are rating/farm text interactive? No such route is evidenced.",
+    "Is the purchase footer pinned, and which region scrolls on shorter devices? Confirm supported sizes, safe areas, Dynamic Type, language and theme scope.",
+    "Supply the missing rating font family/style/weight, icon color metadata and actual image/vector resources; confirm image crop/content mode and font licensing.",
+    "Is delivery copy dynamic by address/time zone/date, and what delivery eligibility and threshold calculation apply?",
+    "Confirm accessibility labels/traits/focus order and expanded hit targets for the 38\u00d738 back, 22\u00d722 heart and 14\u00d714 stepper icons.",
+    "What product data source, offline/cache, loading/empty/error states and lifecycle restoration policies are approved?"
+  ],
+  "unitCases": [
+    {
+      "caseId": "PD-U01",
+      "title": "Reference fixture mapping",
+      "preconditions": "Use only supplied node-tree fixture.",
+      "steps": [
+        "Load reference product fixture and map visible strings/selected styling."
+      ],
+      "expectedResults": [
+        "Quantity is 1; selected option is 500 g \u00b7 $4.50; other option is 1 kg \u00b7 $9.00.",
+        "Price is $4.50 / 500 g; footer is exactly 1 pack \u00b7 500 g \u00b7 $4.50; nutrition pairs remain 18 kcal, 0.9 g Protein, 3.9 g Carbs, 0.2 g Fat."
+      ],
+      "componentIds": [
+        "quantity",
+        "size-500",
+        "size-1000",
+        "price",
+        "total",
+        "nutrition"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-U02",
+      "title": "Unresolved route provenance",
+      "preconditions": "Analyze export without user decisions or prototype connections.",
+      "steps": [
+        "Enumerate every interactive component and resolve evidence."
+      ],
+      "expectedResults": [
+        "Each interactive component has an unknown-destination flow.",
+        "No checkout, cart, login, farm, review or previous-screen destination is asserted as observed."
+      ],
+      "componentIds": [
+        "back",
+        "favorite",
+        "pagination",
+        "decrement",
+        "increment",
+        "size-500",
+        "size-1000",
+        "add-cart",
+        "buy-now"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "PD-U03",
+      "title": "Quantity and subtotal recommendation",
+      "preconditions": "Proposal only: min 1, max 99, preserve quantity on size changes, exact decimal prices; decisions unresolved.",
+      "steps": [
+        "Start 500 g, quantity 1; decrement once.",
+        "Increment twice.",
+        "Select 1 kg; decrement once.",
+        "Set quantity 99; increment; supply quantity 0 and -1 through model input."
+      ],
+      "expectedResults": [
+        "Proposed: first decrement keeps 1 and subtotal $4.50.",
+        "Proposed: two increments give 3, 1500 g and $13.50.",
+        "Proposed: 1 kg keeps 3 and gives 3 kg/$27.00; decrement yields 2 kg/$18.00.",
+        "Proposed: 99 remains 99; invalid 0 and -1 are rejected with no state mutation. Inventory cap may replace 99 after decision."
+      ],
+      "componentIds": [
+        "decrement",
+        "increment",
+        "quantity",
+        "size-500",
+        "size-1000",
+        "total"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U04",
+      "title": "Repeat selection and input sequence",
+      "preconditions": "Proposed quantity policy from PD-U03, not approved.",
+      "steps": [
+        "Select 500 g five times at quantity 1.",
+        "Send 10 serialized increment actions then 10 decrement actions."
+      ],
+      "expectedResults": [
+        "Proposed: size remains 500 g with one selected option, quantity 1 and $4.50.",
+        "Proposed: quantity follows 1\u219211\u21921 with $49.50 at 11 and $4.50 at final 1; no lost actions or duplicate selections."
+      ],
+      "componentIds": [
+        "size-500",
+        "size-1000",
+        "increment",
+        "decrement",
+        "quantity",
+        "total"
+      ],
+      "categories": [
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U05",
+      "title": "Purchase single-flight, failure and retry",
+      "preconditions": "Proposal only: injected fake cart service, no navigation destination chosen.",
+      "steps": [
+        "Tap Add to cart 5 times while one request is pending for 500 g \u00d7 1.",
+        "Return network error; retry once; return success."
+      ],
+      "expectedResults": [
+        "Proposed: exactly 1 request with selected product, 500 g and quantity 1; pending state prevents duplicate requests.",
+        "Proposed: error clears pending, preserves selection and shows actionable failure; retry makes request count 2.",
+        "Proposed: success reports cart update once; route remains unresolved until chosen. No paid-order claim is made."
+      ],
+      "componentIds": [
+        "add-cart",
+        "quantity",
+        "size-500",
+        "total"
+      ],
+      "categories": [
+        "rapid-tap",
+        "errors"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U06",
+      "title": "Buy now cancellation and failure",
+      "preconditions": "Proposed checkout orchestration; route, order and payment contracts unresolved.",
+      "steps": [
+        "Activate Buy now once at 1 kg \u00d7 2; hold service pending.",
+        "Cancel pending flow; deliver late success callback.",
+        "Re-enter and return service failure."
+      ],
+      "expectedResults": [
+        "Proposed: one initiation uses 1 kg \u00d7 2 and $18.00 item subtotal, excluding unknown fees/tax.",
+        "Proposed: cancellation clears pending and late completion creates no navigation or paid state.",
+        "Proposed: failure preserves selection and permits retry; no successful purchase or destination is inferred."
+      ],
+      "componentIds": [
+        "buy-now",
+        "size-1000",
+        "quantity",
+        "total"
+      ],
+      "categories": [
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U07",
+      "title": "Favorite persistence rollback recommendation",
+      "preconditions": "Proposal only: injected favorites service, initially unsaved.",
+      "steps": [
+        "Activate heart; delay response; activate again while pending.",
+        "Return failure; retry and return success; reload product."
+      ],
+      "expectedResults": [
+        "Proposed: one pending save request; duplicate tap rejected.",
+        "Proposed: failure restores unsaved state; success yields saved state and exactly one persisted favorite.",
+        "Proposed: reload restores saved state; authentication and route remain undecided."
+      ],
+      "componentIds": [
+        "favorite"
+      ],
+      "categories": [
+        "rapid-tap",
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U08",
+      "title": "Gallery index boundary recommendation",
+      "preconditions": "Proposal only: three supplied images required; not currently available.",
+      "steps": [
+        "Start index 0; advance 3 times; retreat 3 times."
+      ],
+      "expectedResults": [
+        "Proposed non-wrapping oracle: indices 0\u21921\u21922\u21922 and 2\u21921\u21920\u21920.",
+        "Exactly one active indicator; no invalid resource access. This recommendation requires gallery behavior approval."
+      ],
+      "componentIds": [
+        "hero",
+        "pagination"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-U09",
+      "title": "Data loading/error recommendation",
+      "preconditions": "Proposal only: injected product repository; response and caching contracts absent.",
+      "steps": [
+        "Return pending, then network failure with no cache.",
+        "Retry with fixture success; simulate screen disposal before callback."
+      ],
+      "expectedResults": [
+        "Proposed: pending exposes loading and purchase disabled; failure exposes retry and no fabricated product/pricing.",
+        "Proposed: success maps reference data; disposed screen receives no stale callback mutation. Offline policy requires decision."
+      ],
+      "componentIds": [
+        "content",
+        "price",
+        "purchase"
+      ],
+      "categories": [
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "PD-UI-screen",
+      "title": "Render Screen canvas",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4311 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "screen"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-status",
+      "title": "Render System status",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4312, 2:4313, 2:4314, 2:4777, 2:4778, 2:4780, 2:4781, 2:4783, 2:4784 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "status"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-navigation",
+      "title": "Render Navigation bar",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4318 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "navigation"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-back",
+      "title": "Render Back action",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4319, 2:4786, 2:4787 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "back"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-nav-title",
+      "title": "Render Page title",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4321 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "nav-title"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-favorite",
+      "title": "Render Favorite heart",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4789, 2:4790 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "favorite"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-content",
+      "title": "Render Product content stack",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4323 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "content"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-gallery",
+      "title": "Render Gallery geometry",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4324 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "gallery"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-hero-container",
+      "title": "Render Product hero overlay container",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4325 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "hero-container"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-hero",
+      "title": "Render Product photograph",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4326 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "hero"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-organic",
+      "title": "Render Organic badge",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4327, 2:4792, 2:4793, 2:4329 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "organic"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-pagination",
+      "title": "Render Gallery pagination",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4330, 2:4331, 2:4332, 2:4333 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "pagination"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-introduction",
+      "title": "Render Product introduction and rating",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4334, 2:4335, 2:4336, 2:4337, 2:4338, 2:4339, 2:4795, 2:4796, 2:4341 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "introduction"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-price-row",
+      "title": "Render Price and quantity row",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4342 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "price-row"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-price",
+      "title": "Render Price per pack",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4343, 2:4344, 2:4345 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "price"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-stepper",
+      "title": "Render Quantity stepper",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4346 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "stepper"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-decrement",
+      "title": "Render Decrease quantity",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4798, 2:4799 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "decrement"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-quantity",
+      "title": "Render Quantity value",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4348 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "quantity"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-increment",
+      "title": "Render Increase quantity",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4801, 2:4802 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "increment"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-pack-size",
+      "title": "Render Pack size section",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4350 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "pack-size"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-size-label",
+      "title": "Render Choose your size",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4351 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "size-label"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-sizes",
+      "title": "Render Size option row",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4352 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "sizes"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-size-500",
+      "title": "Render Selected 500 g pack",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4353, 2:4354, 2:4804, 2:4805 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "size-500"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-size-1000",
+      "title": "Render 1 kg pack option",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4356, 2:4357 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "size-1000"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-nutrition",
+      "title": "Render Nutrition information",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4358, 2:4359, 2:4360, 2:4361, 2:4362, 2:4363, 2:4364, 2:4365, 2:4366, 2:4367, 2:4368, 2:4369, 2:4370, 2:4371, 2:4372, 2:4373, 2:4374 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "nutrition"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-harvest",
+      "title": "Render Harvest description and storage",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4375, 2:4376, 2:4377, 2:4378, 2:4807, 2:4808, 2:4380 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "harvest"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-delivery",
+      "title": "Render Delivery promise",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4381, 2:4810, 2:4811, 2:4383, 2:4384, 2:4385 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "delivery"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-purchase",
+      "title": "Render Purchase action footer",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4386 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "purchase"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-action-row",
+      "title": "Render Purchase buttons row",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4387 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "action-row"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-add-cart",
+      "title": "Render Add to cart",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4388, 2:4813, 2:4814, 2:4390 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "add-cart"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-buy-now",
+      "title": "Render Buy now",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4391, 2:4392, 2:4816, 2:4817 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "buy-now"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-total",
+      "title": "Render Purchase summary",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4394 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "total"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-home",
+      "title": "Render Home indicator",
+      "preconditions": "Reference fixture, English reference styling, 390\u00d71181 reference canvas; actual implementation required for execution.",
+      "steps": [
+        "Render screen in reference state.",
+        "Inspect 2:4395, 2:4396 against tree and screenshot."
+      ],
+      "expectedResults": [
+        "All exact copy listed for component appears with exported typography and colors where specified.",
+        "Component geometry, corner/stroke treatment and resource identity match exported layout; root-relative positions are derived by origin subtraction.",
+        "Missing metadata/resources are reported, never replaced with a fidelity-pass claim."
+      ],
+      "componentIds": [
+        "home"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "PD-UI-quantity",
+      "title": "Operate quantity and size recommendation",
+      "preconditions": "Approved implementation still needed; proposed PD-U03 policy.",
+      "steps": [
+        "Tap plus twice from 500 g \u00d7 1.",
+        "Select 1 kg, then decrement to 1; tap minus again.",
+        "Tap selected size 3 times."
+      ],
+      "expectedResults": [
+        "Proposed: quantity 3; summary 3 packs \u00b7 1.5 kg \u00b7 $13.50.",
+        "Proposed: 1 kg \u00d7 1 shows $9.00 / 1 kg and 1 pack \u00b7 1 kg \u00b7 $9.00; final minus keeps 1.",
+        "Proposed: one selected checkmark only, no quantity change from repeated selection. Exact plural/weight formatting requires copy approval."
+      ],
+      "componentIds": [
+        "increment",
+        "decrement",
+        "quantity",
+        "size-500",
+        "size-1000",
+        "price",
+        "total"
+      ],
+      "categories": [
+        "validation",
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-UI-hit",
+      "title": "Negative control hit regions",
+      "preconditions": "Proposed expanded hit regions; coordinates below are derived from export.",
+      "steps": [
+        "Tap category at (50,440), nutrition at (100,750), delivery text at (100,985), gap between sizes at (195,644).",
+        "Tap back at (43,79), plus at (350,558), heart at (355,79)."
+      ],
+      "expectedResults": [
+        "Proposed: information and size gap taps cause zero selection changes, requests or navigation.",
+        "Proposed: actual controls dispatch exactly one corresponding action; overlapping expanded targets do not trigger neighbors. Destinations unresolved."
+      ],
+      "componentIds": [
+        "back",
+        "favorite",
+        "increment",
+        "introduction",
+        "nutrition",
+        "delivery",
+        "sizes"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-UI-navigation",
+      "title": "Resolve navigation without invented destinations",
+      "preconditions": "No routing decisions supplied; executable navigation test deferred.",
+      "steps": [
+        "Activate Back, Add to cart and Buy now after future contract selection.",
+        "Record selected destination and back/cancel handling in approved contract before execution."
+      ],
+      "expectedResults": [
+        "Currently all three destinations remain unknown and this case cannot certify navigation.",
+        "Proposed future oracle: exactly one chosen destination per accepted tap; cancel/back returns to retained pack/quantity without a duplicate cart/order operation. Destination names must come from a future decision."
+      ],
+      "componentIds": [
+        "back",
+        "add-cart",
+        "buy-now"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "PD-UI-service",
+      "title": "Pending/error/retry purchase recommendation",
+      "preconditions": "Injected controllable fake service; proposed single-flight policy.",
+      "steps": [
+        "Tap Add to cart rapidly 5 times during delay; fail first request.",
+        "Retry once; return success.",
+        "Start Buy now; cancel before completion."
+      ],
+      "expectedResults": [
+        "Proposed: one request during pending and visible progress; both purchase actions block conflicting work.",
+        "Proposed: error announces failure, retains selected pack/quantity and retry creates exactly one extra request.",
+        "Proposed: cancellation restores usable screen, late success does not route or claim paid order."
+      ],
+      "componentIds": [
+        "add-cart",
+        "buy-now",
+        "purchase",
+        "quantity",
+        "total"
+      ],
+      "categories": [
+        "rapid-tap",
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-UI-accessibility",
+      "title": "VoiceOver and hit-target recommendation",
+      "preconditions": "VoiceOver enabled; proposed labels, traits and expanded targets await review.",
+      "steps": [
+        "Traverse screen in visual reading order.",
+        "Focus heart, quantity controls, each size and purchase actions; activate each once.",
+        "Inspect back/heart/stepper target rectangles."
+      ],
+      "expectedResults": [
+        "Proposed: labels identify Back, Save favorite, Decrease quantity, Increase quantity; quantity announces 1 and 500 g announces selected.",
+        "Proposed: nutrition announces each value with label and per 100 g basis; text paired icons are not duplicate focus stops.",
+        "Proposed: controls are at least 44\u00d744 pt with nonoverlapping targets; each activation dispatches one action. Source artwork dimensions remain unchanged."
+      ],
+      "componentIds": [
+        "screen",
+        "status",
+        "navigation",
+        "back",
+        "nav-title",
+        "favorite",
+        "content",
+        "gallery",
+        "hero-container",
+        "hero",
+        "organic",
+        "pagination",
+        "introduction",
+        "price-row",
+        "price",
+        "stepper",
+        "decrement",
+        "quantity",
+        "increment",
+        "pack-size",
+        "size-label",
+        "sizes",
+        "size-500",
+        "size-1000",
+        "nutrition",
+        "harvest",
+        "delivery",
+        "purchase",
+        "action-row",
+        "add-cart",
+        "buy-now",
+        "total",
+        "home"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "PD-UI-responsive",
+      "title": "Short viewport and large text recommendation",
+      "preconditions": "Proposed 320\u00d7568 and 390\u00d7844 pt devices, default and accessibility XXXL; supported scope unresolved.",
+      "steps": [
+        "Render each size/text combination; scroll from first content to purchase summary.",
+        "Inspect safe areas, text wrapping and action reachability."
+      ],
+      "expectedResults": [
+        "Proposed: every text/control remains reachable, without horizontal clipping or overlapping actions.",
+        "Proposed: no content or purchase action hidden under status/home safe areas; nutrition and size rows adapt without lost copy.",
+        "Pinned footer versus scrolling footer remains a decision; no claim that export establishes sticky behavior."
+      ],
+      "componentIds": [
+        "screen",
+        "status",
+        "navigation",
+        "back",
+        "nav-title",
+        "favorite",
+        "content",
+        "gallery",
+        "hero-container",
+        "hero",
+        "organic",
+        "pagination",
+        "introduction",
+        "price-row",
+        "price",
+        "stepper",
+        "decrement",
+        "quantity",
+        "increment",
+        "pack-size",
+        "size-label",
+        "sizes",
+        "size-500",
+        "size-1000",
+        "nutrition",
+        "harvest",
+        "delivery",
+        "purchase",
+        "action-row",
+        "add-cart",
+        "buy-now",
+        "total",
+        "home"
+      ],
+      "categories": [
+        "responsive",
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "evaluations/tasks/product-details/design.json",
+      "sha256": "abeeda6ac6e01c16d121b56797d6fe64fa53648a2ee931ca68d5aeb03efa79df"
+    },
+    {
+      "path": "evaluations/tasks/product-details/design.png",
+      "sha256": "64fbcbb479ab3e541f5f2c02a025ae368d7610940635c8a2d370b445c1786981"
+    }
+  ],
+  "limits": [
+    "Offline supplied export only; screenshot inspected with view_image. No authenticated Figma/Jira calls attempted; none required or authorized for this trial.",
+    "No workflow run/context manifest assigned; no shared state mutations, approvals or phase completion claims.",
+    "No actual app, Xcode simulator/device capture or executed application tests. Visual comparison not run; reference review only.",
+    "Task directory supplies image and JSON; referenced asset files not inspected. Case specifications are unexecuted; proposed behaviors are not approved."
+  ]
+}

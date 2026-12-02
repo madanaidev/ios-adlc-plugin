@@ -1,0 +1,42 @@
+{
+  "version": "0.5.0-rc.14",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 361
+    },
+    {
+      "check": "actual-source-derived-ios-trial-widget-cases",
+      "status": "passed",
+      "testCount": 12
+    },
+    {
+      "check": "actual-ios-integration-scenarios",
+      "status": "passed",
+      "testCount": 2,
+      "note": "setup/teardown not counted"
+    },
+    {
+      "check": "normal-entry-relaunch-persistence",
+      "status": "passed",
+      "note": "retained installed app, actual on-disk boolean and profile screen observed"
+    },
+    {
+      "check": "per-element-visual-acceptance",
+      "status": "blocked",
+      "note": "typography differences and missing source scrim properties; aggregate score is insufficient"
+    },
+    {
+      "check": "Flutter-full-lifecycle-and-independent-review",
+      "status": "not-run"
+    },
+    {
+      "check": "Android",
+      "status": "deferred-by-user"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC13.json"
+}

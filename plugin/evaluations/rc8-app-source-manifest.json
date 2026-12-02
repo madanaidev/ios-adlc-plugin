@@ -1,0 +1,89 @@
+{
+  "kind": "implementation",
+  "entries": [
+    {
+      "path": "FieldAndFolk/App/FieldAndFolkApp.swift",
+      "sha256": "2501158b11999d9271c337de69dcb9c6a6f2295eceebb4f45e76243397b9ecc6"
+    },
+    {
+      "path": "FieldAndFolk/App/RootCoordinatorView.swift",
+      "sha256": "ec87afb6d500c6cf867d76faa29e95e87d3d80f555e47626e1fed0c6ad0450b7"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/APIClient.swift",
+      "sha256": "3233eab4c72b2be588fdd50370f6959def3558e700bcf8aa7ec2aa2f74837313"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "sha256": "0fc958c986627c491fc510c0c964716fe48d7844557d3928f67d246cfe911e07"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/DTOs/CategoryDTO.swift",
+      "sha256": "47c1630b07cd60913996c79e77eaa9ce00b4a8854cf645940ba16b351af021e7"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/DTOs/ProductDTO.swift",
+      "sha256": "e65d2495311e25d4618052f2cb9675b3fd145544048ee84410203e6fa6ebcf66"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/DTOs/ProductDetailDTO.swift",
+      "sha256": "c8fa6f14aba454a541a94802604c63c826a97c71278f86532259e0c61f115876"
+    },
+    {
+      "path": "FieldAndFolk/Data/Network/DTOs/UserDTO.swift",
+      "sha256": "82f2f5ab733cdf23f1aba8bf52b454095e1e2c82f5625108d703312d4cca8960"
+    },
+    {
+      "path": "FieldAndFolk/Data/Repositories/Repositories.swift",
+      "sha256": "47d313257f2a5d586bef24190e777272f0225ddc3ac844eb724b8c108c8c6bf5"
+    },
+    {
+      "path": "FieldAndFolk/Data/Storage/KeychainManager.swift",
+      "sha256": "e3129f4d6c92880acd7e1fcbdf5b617c0ebcafb2752045e84563fa4bde36ab4c"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Auth/EmailLoginView.swift",
+      "sha256": "2d25794822e946e29bee0f60d5d752cde57a27b159eb774b524c1cfb077e21b8"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Auth/PhoneAuthView.swift",
+      "sha256": "864e368b82ce4fef226648fc2213c7917409d76c5f284e4df85f52c5d14c7363"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Auth/RegisterView.swift",
+      "sha256": "010affe8604e7bfea2a926e6ffc4f913b102e6d5cbd0345a9799c34d35f0e988"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "sha256": "e1abd47d8fe213a9a7233280a186c974bdba5a36ab587f14cd4e9a4536d79c4f"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "sha256": "a038e515141d175787c942d814d88d4b8154a0df9bdc6b1376d655340c2f98a9"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Common/AppColors.swift",
+      "sha256": "fa73d65d8f1abc4da9b3d369512f04d02e68f82f23a0200a14e25b575a26117c"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Common/AppTypography.swift",
+      "sha256": "b9ba4746db86385a8d052e51745ca3d94a887ee2bc13fec06b0b8a004e2f7267"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Home/HomeView.swift",
+      "sha256": "588b6e423cd61e322a57893814a1b251ce10adec582b6f8966896c1fe05035ff"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "sha256": "f796d9beac2273438609e74b60e59ddf5d72d7e6c6d0831ddc7959c96ba88c3d"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Profile/ProfileView.swift",
+      "sha256": "83957bb0935b5a8c1c7af87af06fc929e107aab3f2b0d23a173dee821be731c6"
+    },
+    {
+      "path": "FieldAndFolk/Presentation/Splash/SplashView.swift",
+      "sha256": "0738377d6a0d42f51461999664cbe998ba3e0ff676c6e43553923328cd282493"
+    }
+  ]
+}

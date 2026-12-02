@@ -1,0 +1,30 @@
+{
+  "reviewer": "email-login-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "e1ffe7a5581d6e10630f149426afa40b630057a206fd0178a9606b972654dee1",
+    "story.md": "d300b9747961d068331838930cf3a7bae861def300f6b5cd114083a83a52dfb0"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Source 2:3888 is 390\u00d7900 at (275,-450); hero 2:3902 retains 342\u00d7142, radius 24 and both seasonal-harvest PNG references; intro 2:3904/2:3905 and fields 2:3916/2:3921 retain exact copy. Screen-local coordinates are explicitly derived. Signup 2:3928 missing mixed font/color metadata stays unresolved; screenshot emphasis is described without invented exact runs. Asset availability and absence of runtime execution are disclosed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "21 components cover system status, brand/navigation/balance, photo, intro, selector/tabs, both fields, eye-off, recovery, login, signup/trust footer and home region. Source 2:3927 account wrapper (342\u00d749, 18 vertical gap, centered children) is omitted; its children 2:3928 and 2:3929 retain exact positions and appearances, so footer anatomy is still usable. Text nodes use empty sourceLayout for absent metadata. EL-UI-a11y adds selected/secure traits, protected announcements and target non-overlap."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "EL-UI-screen through EL-UI-home assert per-component geometry/copy and referenced styling/resources across complete anatomy. EL-U03 includes empty/malformed/whitespace and N/N+1 boundaries; EL-U04 ten taps in 200ms yields exactly one pending request; EL-U05 preserves value/focus and zero calls; EL-U06/07 assert failure retry and ignored/cancelled late responses. EL-UI-negative, EL-UI-a11y, EL-UI-responsive and EL-UI-submit have concrete negative-hit, accessibility, keyboard and request-count assertions. Runtime proposals are gated and unexecuted; N, routes and exact error text honestly remain unresolved."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Nine flow entries cover back 2:4543, Email 2:3907, Phone 2:3909, email/password editing, eye-off 2:4555, Forgot password 2:3923, Log in 2:3924 and signup 2:3928. All destinations/sourceKind are unknown. Consolidated questions cover routes/back stacks, credential retention/initial value, validation/API, visibility, signup hit regions and device/accessibility contracts without asking for the supplied visual facts. EL-U02 says six tap-flow destinations, counting the six navigation-oriented tap controls; the separate visibility affordance also has its unknown flow and proposed EL-U05 coverage."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md reproduces component IDs, exact copy/resources, flow provenance and test IDs from result.json; observed presentation is separated from unresolved implementation contracts. Acceptance criteria, dependencies, impacts and definition of done explicitly describe a draft. Dense inline JSON reduces scanning comfort but named component sections and test step/expected lists allow developer/QA use without guessing source controls. This is a specification review only, not pixel/API/production validation."
+    }
+  },
+  "blockers": []
+}

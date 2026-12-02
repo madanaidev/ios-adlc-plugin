@@ -1,0 +1,36 @@
+{
+  "version": "0.5.0-rc.15",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 371
+    },
+    {
+      "check": "actual-host-widget-cases",
+      "status": "passed",
+      "testCount": 16
+    },
+    {
+      "check": "actual-native-integration-scenarios",
+      "status": "passed",
+      "testCount": 2
+    },
+    {
+      "check": "per-element-visual-acceptance",
+      "status": "pending-review",
+      "note": "typography candidates improved; vector bounds remain unresolved"
+    },
+    {
+      "check": "full-Flutter-lifecycle",
+      "status": "not-run"
+    },
+    {
+      "check": "Android",
+      "status": "deferred-by-user"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC14.json"
+}

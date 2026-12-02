@@ -1,0 +1,39 @@
+{
+  "version": "0.5.0-rc.28",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "strict host schema/command/SDK/events; source/expected/executed bindings; reusable password state adapter and Flutter trial skill/agent",
+  "pythonRegressionTests": 658,
+  "newRegressionTests": 26,
+  "newActualFlutterHostCases": 10,
+  "newNativeExecutions": 0,
+  "newProductAcceptance": false,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC27.json",
+  "remainingInternalWork": [
+    "Versioned Flutter lifecycle/source/test/build/QA/story integration",
+    "Authored current criterion/case/source/effect mappings",
+    "Current product execution, viewport/state references and independent semantic/visual reviews",
+    "Cross-design and per-host qualification"
+  ],
+  "remainingExternalRequirements": [
+    "Figma integration or sufficient structured export evidence for actual visual review",
+    "Actual PR/CI and host/runtime/effects qualification; authenticated Jira/GitHub reads are now verified"
+  ],
+  "executionCleanupBoundary": "Owned POSIX process group on timeout/interruption; detached processes, simulator apps and external build services excluded; Windows tree cleanup unqualified",
+  "providerReadPreflight": {
+    "jiraProjectVerified": true,
+    "githubRepositoryVerified": true,
+    "actualJiraBacklogCreated": true,
+    "productionReady": false
+  },
+  "actualFlutterUnitCases": 6,
+  "actualFlutterWidgetCases": 4,
+  "sourceHostGateVerifiedLayers": [
+    "unit-tests",
+    "ui-tests"
+  ],
+  "actualTemplateTrial": "password visibility, synthetic host harness; no supplied-design/native acceptance",
+  "githubPublication": "still blocked by automatic approval review; no retry or new GitHub upload in this revision"
+}

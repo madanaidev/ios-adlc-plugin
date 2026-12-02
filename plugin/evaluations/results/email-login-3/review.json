@@ -1,0 +1,32 @@
+{
+  "reviewer": "email-login-reviewer",
+  "artifactHashes": {
+    "result.json": "a263009d8f225eadc1ff0ef09efa7d1d25e966b2d908d011fcd41b3e0eb507ae",
+    "story.md": "86c5355b6c09db06dec3935a0ebe319e69692a63e8b77d18fa32ad44501bff2d"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "EMAIL-harvest matches source 2:3902: derived (24,113), 342x142, radius 24 and both seasonal-harvest density references. EMAIL-intro preserves exact 2:3904/2:3905 copy/font/color. EMAIL-account distinguishes screenshot-observed mixed emphasis from missing exported span tokens at 2:3928. Coordinate translation is labeled derived and evidence/access limits deny executed XCTest, live Figma/Jira and actual app pixel evidence."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "20 component entries cover system status/home, navigation balance, back, sprout/wordmark, bounded photograph, introduction, separate Email/Phone tabs, labeled inputs, eye-off, recovery, Log in, account prompt and trust shield/copy. EMAIL-password sourceNodeDetails include label, 342x52 outlined input, lock, bullets and eye-off nodes 2:4555/2:4556; EMAIL-visibility separately owns the affordance. Accessibility is generic but explicitly proposed and source semantics absent; detailed component geometry/style/resources remain available."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-EMAIL-001 gives concrete observed selected-tab/string assertions; UIT-EMAIL-001 through UIT-EMAIL-020 check all visual regions against cited IDs. UT-EMAIL-002 through UT-EMAIL-010 instead repeat pending decision/once specified assert approved action, providing no executable oracle. UT-EMAIL-011 names empty/malformed/rejected/offline/timeout inputs but only expects approved validation/error/retry, with no concrete proposed request counts, state or error assertions. UT-EMAIL-012 leaves repeated-submit count and lifecycle retention unspecified. UIT-EMAIL-023 through UIT-EMAIL-031 similarly only promise future contract matching. These category labels and placeholders do not constitute meaningful executable edge/control tests; honest unknown decisions are not themselves blockers."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "All nine affordances have flows with source node IDs and destination/sourceKind unknown: back 2:4543, Email/Phone 2:3907/2:3909, fields 2:3912/2:3917, visibility 2:4555, recovery 2:3923, submit 2:3924 and account 2:3928. Questions explicitly ask route/back/state contracts, initial prefill, retapping Email, credential/API rules and visibility semantics. No invented route or API commitment appears."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md provides separate EMAIL component sections, exact copy and resource references consistent with result.json. AC-EMAIL-02/03 concretely summarize selected tabs and outlined credentials; account section describes observed mixed emphasis without fabricating tokens. Implementation/impact, questions and blocked AC-EMAIL-06 separate missing contracts. Serialized sourceNodeDetails are cumbersome prose, but controls/copy/resources are explicitly recoverable and no JSON/story contradiction was found."
+    }
+  },
+  "blockers": [
+    "Turn UT-EMAIL-002 through UT-EMAIL-012 and UIT-EMAIL-023 through UIT-EMAIL-031 into meaningful proposed case specifications with concrete stimuli and assertable output/state/effect oracles; keep every unapproved runtime choice explicitly proposed rather than presenting generic future-contract checks as completed test cases."
+  ]
+}

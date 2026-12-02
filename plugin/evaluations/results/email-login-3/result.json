@@ -1,0 +1,3384 @@
+{
+  "screenName": "Login with email",
+  "nodeId": "2:3888",
+  "components": [
+    {
+      "id": "EMAIL-surface",
+      "nodeIds": [
+        "2:3888"
+      ],
+      "name": "Login with email",
+      "role": "screen background",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 275,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3888",
+            "name": "Login with email",
+            "type": "FRAME",
+            "box": {
+              "x": 275,
+              "y": -450,
+              "w": 390,
+              "h": 900
+            },
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-status",
+      "nodeIds": [
+        "2:3889",
+        "2:3890",
+        "2:3891",
+        "2:4534",
+        "2:4535",
+        "2:4537",
+        "2:4538",
+        "2:4540",
+        "2:4541"
+      ],
+      "name": "Status bar",
+      "role": "system status region",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 275,
+          "y": -450,
+          "w": 390,
+          "h": 50
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3889",
+            "name": "Status bar",
+            "type": "FRAME",
+            "box": {
+              "x": 275,
+              "y": -450,
+              "w": 390,
+              "h": 50
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:3890",
+            "name": "Time",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": -433.5,
+              "w": 30,
+              "h": 17
+            },
+            "text": "9:41",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:3891",
+            "name": "Device status",
+            "type": "FRAME",
+            "box": {
+              "x": 572,
+              "y": -433.5,
+              "w": 69,
+              "h": 17
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:4534",
+            "name": "ios-signal",
+            "type": "FRAME",
+            "box": {
+              "x": 572,
+              "y": -433.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4535",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 572,
+              "y": -429.77191162109375,
+              "w": 16.31999969482422,
+              "h": 10.393799781799316
+            },
+            "asset": "assets/vector.svg"
+          },
+          {
+            "id": "2:4537",
+            "name": "ios-wifi-signal",
+            "type": "FRAME",
+            "box": {
+              "x": 594,
+              "y": -433.5,
+              "w": 17,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4538",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 594.8499755859375,
+              "y": -430.6643981933594,
+              "w": 14.570448875427246,
+              "h": 10.479022979736328
+            },
+            "asset": "assets/vector-2.svg"
+          },
+          {
+            "id": "2:4540",
+            "name": "ios-battery-full",
+            "type": "FRAME",
+            "box": {
+              "x": 616,
+              "y": -433.5,
+              "w": 25,
+              "h": 17
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4541",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 616,
+              "y": -430.1000061035156,
+              "w": 24.400089263916016,
+              "h": 11.050000190734863
+            },
+            "asset": "assets/vector-4.svg"
+          }
+        ]
+      },
+      "copy": [
+        "9:41"
+      ],
+      "resourceRefs": [
+        "assets/vector-2.svg",
+        "assets/vector-4.svg",
+        "assets/vector.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-content",
+      "nodeIds": [
+        "2:3895"
+      ],
+      "name": "Login content",
+      "role": "content layout container",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 275,
+          "y": -400,
+          "w": 390,
+          "h": 820
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 24,
+          "padding": {
+            "t": 12,
+            "r": 24,
+            "b": 16,
+            "l": 24
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 820
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3895",
+            "name": "Login content",
+            "type": "FRAME",
+            "box": {
+              "x": 275,
+              "y": -400,
+              "w": 390,
+              "h": 820
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 24,
+              "padding": {
+                "t": 12,
+                "r": 24,
+                "b": 16,
+                "l": 24
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "FILL"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-navigation",
+      "nodeIds": [
+        "2:3896",
+        "2:3901"
+      ],
+      "name": "Navigation",
+      "role": "navigation layout and balancing spacer",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -388,
+          "w": 342,
+          "h": 27
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 62,
+          "w": 342,
+          "h": 27
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3896",
+            "name": "Navigation",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -388,
+              "w": 342,
+              "h": 27
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:3901",
+            "name": "Balance",
+            "type": "FRAME",
+            "box": {
+              "x": 619,
+              "y": -385.5,
+              "w": 22,
+              "h": 22
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-back",
+      "nodeIds": [
+        "2:4543",
+        "2:4544"
+      ],
+      "name": "arrow-left",
+      "role": "back affordance",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -385.5,
+          "w": 22,
+          "h": 22
+        },
+        "observedAutoLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 64.5,
+          "w": 22,
+          "h": 22
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:4543",
+            "name": "arrow-left",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -385.5,
+              "w": 22,
+              "h": 22
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4544",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 303.5826110839844,
+              "y": -380.9173889160156,
+              "w": 12.834800720214844,
+              "h": 12.834800720214844
+            },
+            "asset": "assets/vector-208.svg"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/vector-208.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-brand",
+      "nodeIds": [
+        "2:3898",
+        "2:4546",
+        "2:4547",
+        "2:3900"
+      ],
+      "name": "Brand",
+      "role": "brand sprout and wordmark",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 400,
+          "y": -388,
+          "w": 140,
+          "h": 27
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 125,
+          "y": 62,
+          "w": 140,
+          "h": 27
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3898",
+            "name": "Brand",
+            "type": "FRAME",
+            "box": {
+              "x": 400,
+              "y": -388,
+              "w": 140,
+              "h": 27
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:4546",
+            "name": "sprout",
+            "type": "FRAME",
+            "box": {
+              "x": 400,
+              "y": -387,
+              "w": 25,
+              "h": 25
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4547",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 404.1675109863281,
+              "y": -383.875,
+              "w": 16.66499900817871,
+              "h": 18.75
+            },
+            "asset": "assets/vector-210.svg"
+          },
+          {
+            "id": "2:3900",
+            "name": "Wordmark",
+            "type": "TEXT",
+            "box": {
+              "x": 433,
+              "y": -388,
+              "w": 107,
+              "h": 27
+            },
+            "text": "field & folk",
+            "font": {
+              "family": "Lora",
+              "style": "SemiBold",
+              "size": 21,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": -0.699999988079071,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "field & folk"
+      ],
+      "resourceRefs": [
+        "assets/vector-210.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-harvest",
+      "nodeIds": [
+        "2:3902"
+      ],
+      "name": "Seasonal harvest",
+      "role": "hero photograph",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -337,
+          "w": 342,
+          "h": 142
+        },
+        "observedAutoLayout": {
+          "mode": "NONE",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 113,
+          "w": 342,
+          "h": 142
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3902",
+            "name": "Seasonal harvest",
+            "type": "RECTANGLE",
+            "box": {
+              "x": 299,
+              "y": -337,
+              "w": 342,
+              "h": 142
+            },
+            "asset": "assets/seasonal-harvest@2x.png",
+            "assets": {
+              "2x": "assets/seasonal-harvest@2x.png",
+              "3x": "assets/seasonal-harvest@3x.png"
+            },
+            "cornerRadius": 24,
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "screenshotObservation": "Basket of seasonal vegetables on table, people/baskets behind; rounded crop. Crop/content mode not exported."
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/seasonal-harvest@2x.png",
+        "assets/seasonal-harvest@3x.png"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-intro",
+      "nodeIds": [
+        "2:3903",
+        "2:3904",
+        "2:3905"
+      ],
+      "name": "Introduction",
+      "role": "headline and supporting copy",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -171,
+          "w": 342,
+          "h": 70
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 279,
+          "w": 342,
+          "h": 70
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3903",
+            "name": "Introduction",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -171,
+              "w": 342,
+              "h": 70
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:3904",
+            "name": "Headline",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": -171,
+              "w": 342,
+              "h": 41
+            },
+            "text": "Welcome back.",
+            "font": {
+              "family": "Lora",
+              "style": "Regular",
+              "size": 32,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": -1,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:3905",
+            "name": "Description",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": -122,
+              "w": 342,
+              "h": 21
+            },
+            "text": "Good things are growing. Let’s get you in.",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 14,
+              "weight": 400,
+              "lineHeight": 21,
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "Welcome back.",
+        "Good things are growing. Let’s get you in."
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-methods",
+      "nodeIds": [
+        "2:3906"
+      ],
+      "name": "Login method",
+      "role": "login method selector container",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -77,
+          "w": 342,
+          "h": 46
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "padding": {
+            "t": 4,
+            "r": 4,
+            "b": 4,
+            "l": 4
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 373,
+          "w": 342,
+          "h": 46
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3906",
+            "name": "Login method",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -77,
+              "w": 342,
+              "h": 46
+            },
+            "fills": [
+              {
+                "hex": "#f1f0e6",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 4,
+              "padding": {
+                "t": 4,
+                "r": 4,
+                "b": 4,
+                "l": 4
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-email-tab",
+      "nodeIds": [
+        "2:3907",
+        "2:3908"
+      ],
+      "name": "Method tab",
+      "role": "selected method tab",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 303,
+          "y": -73,
+          "w": 165,
+          "h": 38
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 28,
+          "y": 377,
+          "w": 165,
+          "h": 38
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3907",
+            "name": "Method tab",
+            "type": "FRAME",
+            "box": {
+              "x": 303,
+              "y": -73,
+              "w": 165,
+              "h": 38
+            },
+            "fills": [
+              {
+                "hex": "#ffffff",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 9,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FILL"
+            }
+          },
+          {
+            "id": "2:3908",
+            "name": "Label",
+            "type": "TEXT",
+            "box": {
+              "x": 368.5,
+              "y": -62,
+              "w": 34,
+              "h": 16
+            },
+            "text": "Email",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 13,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "Email"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-phone-tab",
+      "nodeIds": [
+        "2:3909",
+        "2:3910"
+      ],
+      "name": "Method tab",
+      "role": "unselected method tab",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 472,
+          "y": -73,
+          "w": 165,
+          "h": 38
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 197,
+          "y": 377,
+          "w": 165,
+          "h": 38
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3909",
+            "name": "Method tab",
+            "type": "FRAME",
+            "box": {
+              "x": 472,
+              "y": -73,
+              "w": 165,
+              "h": 38
+            },
+            "fills": [
+              {
+                "hex": "#f1f0e6",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 9,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FILL"
+            }
+          },
+          {
+            "id": "2:3910",
+            "name": "Label",
+            "type": "TEXT",
+            "box": {
+              "x": 535,
+              "y": -62,
+              "w": 39,
+              "h": 16
+            },
+            "text": "Phone",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 13,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "Phone"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-credentials",
+      "nodeIds": [
+        "2:3911"
+      ],
+      "name": "Email credentials",
+      "role": "credentials form layout",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -7,
+          "w": 342,
+          "h": 201
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 18,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 443,
+          "w": 342,
+          "h": 201
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3911",
+            "name": "Email credentials",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -7,
+              "w": 342,
+              "h": 201
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 18,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-email",
+      "nodeIds": [
+        "2:3912",
+        "2:3913",
+        "2:3914",
+        "2:4549",
+        "2:4550",
+        "2:3916"
+      ],
+      "name": "Form field",
+      "role": "email labeled input",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": -7,
+          "w": 342,
+          "h": 75
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 443,
+          "w": 342,
+          "h": 75
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3912",
+            "name": "Form field",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": -7,
+              "w": 342,
+              "h": 75
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:3913",
+            "name": "Label",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": -7,
+              "w": 81,
+              "h": 15
+            },
+            "text": "Email address",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 12,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:3914",
+            "name": "Input",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": 16,
+              "w": 342,
+              "h": 52
+            },
+            "fills": [
+              {
+                "hex": "#ffffff",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 16,
+                "b": 0,
+                "l": 16
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4549",
+            "name": "mail",
+            "type": "FRAME",
+            "box": {
+              "x": 315,
+              "y": 33,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4550",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 316.4993896484375,
+              "y": 36.0005989074707,
+              "w": 15.001199722290039,
+              "h": 11.998800277709961
+            },
+            "asset": "assets/vector-228.svg"
+          },
+          {
+            "id": "2:3916",
+            "name": "Value",
+            "type": "TEXT",
+            "box": {
+              "x": 343,
+              "y": 33.5,
+              "w": 282,
+              "h": 17
+            },
+            "text": "emma.wilson@email.com",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 14,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          }
+        ],
+        "state": "Visible email is design example; prefill versus entered fixture versus placeholder unknown."
+      },
+      "copy": [
+        "Email address",
+        "emma.wilson@email.com"
+      ],
+      "resourceRefs": [
+        "assets/vector-228.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-password",
+      "nodeIds": [
+        "2:3917",
+        "2:3918",
+        "2:3919",
+        "2:4552",
+        "2:4553",
+        "2:3921",
+        "2:4555",
+        "2:4556"
+      ],
+      "name": "Form field",
+      "role": "password labeled secure input",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": 86,
+          "w": 342,
+          "h": 75
+        },
+        "observedAutoLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 536,
+          "w": 342,
+          "h": 75
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3917",
+            "name": "Form field",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": 86,
+              "w": 342,
+              "h": 75
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:3918",
+            "name": "Label",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": 86,
+              "w": 57,
+              "h": 15
+            },
+            "text": "Password",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 12,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:3919",
+            "name": "Input",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": 109,
+              "w": 342,
+              "h": 52
+            },
+            "fills": [
+              {
+                "hex": "#ffffff",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 16,
+                "b": 0,
+                "l": 16
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4552",
+            "name": "lock-keyhole",
+            "type": "FRAME",
+            "box": {
+              "x": 315,
+              "y": 126,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4553",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 317.25,
+              "y": 127.49939727783203,
+              "w": 13.5,
+              "h": 15.001199722290039
+            },
+            "asset": "assets/vector-190.svg"
+          },
+          {
+            "id": "2:3921",
+            "name": "Value",
+            "type": "TEXT",
+            "box": {
+              "x": 343,
+              "y": 126.5,
+              "w": 254,
+              "h": 17
+            },
+            "text": "••••••••••",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 14,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:4555",
+            "name": "eye-off",
+            "type": "FRAME",
+            "box": {
+              "x": 607,
+              "y": 126,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4556",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 608.4993896484375,
+              "y": 127.49939727783203,
+              "w": 15.001199722290039,
+              "h": 15.001199722290039
+            },
+            "asset": "assets/vector-192.svg"
+          }
+        ],
+        "state": "Ten bullet glyphs shown; actual password value and secure-entry behavior unknown."
+      },
+      "copy": [
+        "Password",
+        "••••••••••"
+      ],
+      "resourceRefs": [
+        "assets/vector-190.svg",
+        "assets/vector-192.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-visibility",
+      "nodeIds": [
+        "2:4555",
+        "2:4556"
+      ],
+      "name": "eye-off",
+      "role": "password visibility affordance",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 607,
+          "y": 126,
+          "w": 18,
+          "h": 18
+        },
+        "observedAutoLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 332,
+          "y": 576,
+          "w": 18,
+          "h": 18
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:4555",
+            "name": "eye-off",
+            "type": "FRAME",
+            "box": {
+              "x": 607,
+              "y": 126,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4556",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 608.4993896484375,
+              "y": 127.49939727783203,
+              "w": 15.001199722290039,
+              "h": 15.001199722290039
+            },
+            "asset": "assets/vector-192.svg"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/vector-192.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-forgot",
+      "nodeIds": [
+        "2:3923"
+      ],
+      "name": "Forgot password",
+      "role": "password recovery affordance",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": 179,
+          "w": 342,
+          "h": 15
+        },
+        "observedAutoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 629,
+          "w": 342,
+          "h": 15
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3923",
+            "name": "Forgot password",
+            "type": "TEXT",
+            "box": {
+              "x": 299,
+              "y": 179,
+              "w": 342,
+              "h": 15
+            },
+            "text": "Forgot password?",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 12,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "RIGHT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "Forgot password?"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-login",
+      "nodeIds": [
+        "2:3924",
+        "2:3925",
+        "2:4558",
+        "2:4559"
+      ],
+      "name": "Button",
+      "role": "primary submission button",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 299,
+          "y": 218,
+          "w": 342,
+          "h": 52
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 9,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 668,
+          "w": 342,
+          "h": 52
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3924",
+            "name": "Button",
+            "type": "FRAME",
+            "box": {
+              "x": 299,
+              "y": 218,
+              "w": 342,
+              "h": 52
+            },
+            "fills": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 0,
+            "cornerRadius": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 9,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:3925",
+            "name": "Label",
+            "type": "TEXT",
+            "box": {
+              "x": 436,
+              "y": 235.5,
+              "w": 41,
+              "h": 17
+            },
+            "text": "Log in",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:4558",
+            "name": "arrow-right",
+            "type": "FRAME",
+            "box": {
+              "x": 486,
+              "y": 235,
+              "w": 18,
+              "h": 18
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4559",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 489.7493896484375,
+              "y": 238.74940490722656,
+              "w": 10.501199722290039,
+              "h": 10.501199722290039
+            },
+            "asset": "assets/vector-36.svg"
+          }
+        ]
+      },
+      "copy": [
+        "Log in"
+      ],
+      "resourceRefs": [
+        "assets/vector-36.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-account",
+      "nodeIds": [
+        "2:3928"
+      ],
+      "name": "Sign up link",
+      "role": "account creation text action",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 357.5,
+          "y": 294,
+          "w": 225,
+          "h": 16
+        },
+        "observedAutoLayout": {},
+        "derivedScreenRelativeBox": {
+          "x": 82.5,
+          "y": 744,
+          "w": 225,
+          "h": 16
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3928",
+            "name": "Sign up link",
+            "type": "TEXT",
+            "box": {
+              "x": 357.5,
+              "y": 294,
+              "w": 225,
+              "h": 16
+            },
+            "text": "New to the farm? Create an account",
+            "font": {
+              "family": "",
+              "style": "",
+              "size": 13,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            }
+          }
+        ],
+        "screenshotObservation": "Prompt appears muted, Create an account green and emphasized. Mixed span font/color values missing from export; do not invent exact tokens."
+      },
+      "copy": [
+        "New to the farm? Create an account"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose meaningful control label, trait and accessible target; confirm role and focus order."
+      },
+      "interactive": true
+    },
+    {
+      "id": "EMAIL-trust",
+      "nodeIds": [
+        "2:3929",
+        "2:4561",
+        "2:4562",
+        "2:3931"
+      ],
+      "name": "Trust message",
+      "role": "trust footer icon and copy",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 367,
+          "y": 328,
+          "w": 206,
+          "h": 15
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 92,
+          "y": 778,
+          "w": 206,
+          "h": 15
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3929",
+            "name": "Trust message",
+            "type": "FRAME",
+            "box": {
+              "x": 367,
+              "y": 328,
+              "w": 206,
+              "h": 15
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 6,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "id": "2:4561",
+            "name": "shield-check",
+            "type": "FRAME",
+            "box": {
+              "x": 367,
+              "y": 328,
+              "w": 15,
+              "h": 15
+            },
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:4562",
+            "name": "Vector",
+            "type": "VECTOR",
+            "box": {
+              "x": 369.50048828125,
+              "y": 329.24951171875,
+              "w": 9.99899959564209,
+              "h": 12.5024995803833
+            },
+            "asset": "assets/vector-236.svg"
+          },
+          {
+            "id": "2:3931",
+            "name": "Message",
+            "type": "TEXT",
+            "box": {
+              "x": 388,
+              "y": 329,
+              "w": 185,
+              "h": 13
+            },
+            "text": "Your information stays safe with us.",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 11,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        "Your information stays safe with us."
+      ],
+      "resourceRefs": [
+        "assets/vector-236.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    },
+    {
+      "id": "EMAIL-home",
+      "nodeIds": [
+        "2:3932",
+        "2:3933"
+      ],
+      "name": "Home indicator",
+      "role": "system home indicator region",
+      "layout": {
+        "observedGlobalBox": {
+          "x": 275,
+          "y": 420,
+          "w": 390,
+          "h": 30
+        },
+        "observedAutoLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 8,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MAX",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 870,
+          "w": 390,
+          "h": 30
+        },
+        "derivation": "Subtract root x=275 and y=-450; reference units only, no pixel-to-point mapping approved."
+      },
+      "appearance": {
+        "sourceNodeDetails": [
+          {
+            "id": "2:3932",
+            "name": "Home indicator",
+            "type": "FRAME",
+            "box": {
+              "x": 275,
+              "y": 420,
+              "w": 390,
+              "h": 30
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 8,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MAX",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "id": "2:3933",
+            "name": "Gesture handle",
+            "type": "RECTANGLE",
+            "box": {
+              "x": 407,
+              "y": 438,
+              "w": 126,
+              "h": 4
+            },
+            "fills": [
+              {
+                "hex": "#263c2d",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100,
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Confirm reading order; hide decorative icons and photograph where appropriate."
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Tap back arrow",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4543"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap Email tab",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3907"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap Phone tab",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3909"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Focus/edit Email address",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3912"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Focus/edit Password",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3917"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap eye-off icon",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:4555"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap Forgot password?",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3923"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap Log in",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3924"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    },
+    {
+      "trigger": "Tap Create an account",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": {
+        "nodeIds": [
+          "2:3928"
+        ],
+        "reference": "design.json and visually inspected design.png establish affordance only; no prototype connections or approved behavior supplied."
+      }
+    }
+  ],
+  "questions": [
+    "Where does the back arrow return, and what should be retained on return?",
+    "Does Phone switch locally or navigate, and what is its screen/contract? What does retapping selected Email do?",
+    "Are visible email and password demonstration values, actual prefilled state, or placeholders? What is the approved initial state?",
+    "What are validation rules, normalization rules, submit enablement, keyboard types, Return-key behavior and focus management?",
+    "What exactly does eye-off do, and what are visibility/persistence/accessibility rules?",
+    "What are password recovery and account creation destinations and back behavior?",
+    "What authentication API, credential handling, loading, success route, errors, offline and retry contracts are approved?",
+    "How should rapid taps, concurrent submissions and lifecycle interruptions behave?",
+    "What are supported device sizes, keyboard avoidance, safe-area policy, Dynamic Type, accessibility, localization and theme requirements?",
+    "Provide referenced asset binaries, licensed fonts, photo crop specification and missing mixed-span styling for account prompt."
+  ],
+  "unitCases": [
+    {
+      "caseId": "UT-EMAIL-001",
+      "title": "Reference model preserves state",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Load design-reference presentation model.",
+        "Inspect selected method and displayed fixture strings."
+      ],
+      "expectedResults": [
+        "Email is visually selected and Phone unselected.",
+        "Email fixture displays emma.wilson@email.com and password representation is ten bullets; this does not approve production prefill."
+      ],
+      "componentIds": [
+        "EMAIL-email-tab",
+        "EMAIL-phone-tab",
+        "EMAIL-email",
+        "EMAIL-password"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UT-EMAIL-002",
+      "title": "Resolve interaction contract: Tap back arrow",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap back arrow.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-back"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-003",
+      "title": "Resolve interaction contract: Tap Email tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap Email tab.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-email-tab"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-004",
+      "title": "Resolve interaction contract: Tap Phone tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap Phone tab.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-phone-tab"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-005",
+      "title": "Resolve interaction contract: Focus/edit Email address",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Focus/edit Email address.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-email"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-006",
+      "title": "Resolve interaction contract: Focus/edit Password",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Focus/edit Password.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-password"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-007",
+      "title": "Resolve interaction contract: Tap eye-off icon",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap eye-off icon.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-visibility"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-008",
+      "title": "Resolve interaction contract: Tap Forgot password?",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap Forgot password?.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-forgot"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-009",
+      "title": "Resolve interaction contract: Tap Log in",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap Log in.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-login"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-010",
+      "title": "Resolve interaction contract: Tap Create an account",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved behavior for Tap Create an account.",
+        "Inject relevant mock handler/service and invoke the trigger once.",
+        "Compare emitted action/state with approved contract."
+      ],
+      "expectedResults": [
+        "Pending decision: no destination, handler output, state change or API request is currently approved.",
+        "Once specified, assert precisely the approved action without using welcome examples as evidence."
+      ],
+      "componentIds": [
+        "EMAIL-account"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-EMAIL-011",
+      "title": "Invalid credentials and errors proposal",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "After rules/API/error approval, exercise empty, malformed and rejected credentials plus offline/timeout failures with injected service."
+      ],
+      "expectedResults": [
+        "Approved validation controls whether a request occurs.",
+        "Approved error copy and retry state appear; fixture copy provides no error behavior."
+      ],
+      "componentIds": [
+        "EMAIL-email",
+        "EMAIL-password",
+        "EMAIL-login"
+      ],
+      "categories": [
+        "validation",
+        "errors"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-EMAIL-012",
+      "title": "Repeated submit and lifecycle proposal",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "After policy approval, issue repeated submit actions while request is pending.",
+        "Background/recreate presentation during pending request and complete mock response."
+      ],
+      "expectedResults": [
+        "Request count and loading state follow approved concurrency policy.",
+        "Credential/state retention and response handling follow approved lifecycle policy; no rule has yet been chosen."
+      ],
+      "componentIds": [
+        "EMAIL-login",
+        "EMAIL-password",
+        "EMAIL-email"
+      ],
+      "categories": [
+        "rapid-tap",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "UIT-EMAIL-001",
+      "title": "Reference presence and appearance: Login with email",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3888.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-surface"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-002",
+      "title": "Reference presence and appearance: Status bar",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3889, 2:3890, 2:3891, 2:4534, 2:4535, 2:4537, 2:4538, 2:4540, 2:4541.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"9:41\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-status"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-003",
+      "title": "Reference presence and appearance: Login content",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3895.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-content"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-004",
+      "title": "Reference presence and appearance: Navigation",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3896, 2:3901.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-navigation"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-005",
+      "title": "Reference presence and appearance: arrow-left",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:4543, 2:4544.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-back"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-006",
+      "title": "Reference presence and appearance: Brand",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3898, 2:4546, 2:4547, 2:3900.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"field & folk\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-brand"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-007",
+      "title": "Reference presence and appearance: Seasonal harvest",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3902.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-harvest"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-008",
+      "title": "Reference presence and appearance: Introduction",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3903, 2:3904, 2:3905.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Welcome back.\", \"Good things are growing. Let’s get you in.\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-intro"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-009",
+      "title": "Reference presence and appearance: Login method",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3906.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-methods"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-010",
+      "title": "Reference presence and appearance: Method tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3907, 2:3908.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Email\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-email-tab"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-011",
+      "title": "Reference presence and appearance: Method tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3909, 2:3910.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Phone\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-phone-tab"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-012",
+      "title": "Reference presence and appearance: Email credentials",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3911.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-credentials"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-013",
+      "title": "Reference presence and appearance: Form field",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3912, 2:3913, 2:3914, 2:4549, 2:4550, 2:3916.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Email address\", \"emma.wilson@email.com\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-email"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-014",
+      "title": "Reference presence and appearance: Form field",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3917, 2:3918, 2:3919, 2:4552, 2:4553, 2:3921, 2:4555, 2:4556.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Password\", \"••••••••••\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-password"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-015",
+      "title": "Reference presence and appearance: eye-off",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:4555, 2:4556.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-visibility"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-016",
+      "title": "Reference presence and appearance: Forgot password",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3923.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Forgot password?\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-forgot"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-017",
+      "title": "Reference presence and appearance: Button",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3924, 2:3925, 2:4558, 2:4559.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Log in\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-login"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-018",
+      "title": "Reference presence and appearance: Sign up link",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3928.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"New to the farm? Create an account\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-account"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-019",
+      "title": "Reference presence and appearance: Trust message",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3929, 2:4561, 2:4562, 2:3931.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [\"Your information stays safe with us.\"].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-trust"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-020",
+      "title": "Reference presence and appearance: Home indicator",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Present matching 390 × 900 reference-state implementation without keyboard.",
+        "Inspect component against source node IDs 2:3932, 2:3933.",
+        "Compare exported geometry, exact text, typography, colors, corner radius and cited resources."
+      ],
+      "expectedResults": [
+        "Component is present at the exported bounds after explicitly documented coordinate translation.",
+        "Observed copy equals [].",
+        "Appearance matches exported source node properties and inspected screenshot; absent resource/crop/font information is recorded as a gap."
+      ],
+      "componentIds": [
+        "EMAIL-home"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UIT-EMAIL-021",
+      "title": "Accessibility proposal",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "After approval of accessibility contract, enable VoiceOver.",
+        "Traverse screen and inspect labels, traits, selected Email state, form labels and password visibility state.",
+        "Measure interactive target areas and review decorative focus."
+      ],
+      "expectedResults": [
+        "Approved reading order and labels are used.",
+        "Control targets and contrast meet approved requirements; reference 18/22/38-unit visible shapes alone do not establish target compliance.",
+        "Decorative icons do not duplicate meaningful announcements."
+      ],
+      "componentIds": [
+        "EMAIL-surface",
+        "EMAIL-status",
+        "EMAIL-content",
+        "EMAIL-navigation",
+        "EMAIL-back",
+        "EMAIL-brand",
+        "EMAIL-harvest",
+        "EMAIL-intro",
+        "EMAIL-methods",
+        "EMAIL-email-tab",
+        "EMAIL-phone-tab",
+        "EMAIL-credentials",
+        "EMAIL-email",
+        "EMAIL-password",
+        "EMAIL-visibility",
+        "EMAIL-forgot",
+        "EMAIL-login",
+        "EMAIL-account",
+        "EMAIL-trust",
+        "EMAIL-home"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UIT-EMAIL-022",
+      "title": "Responsive and keyboard proposal",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "After device/safe-area contract approval, present on smallest and largest supported devices.",
+        "Focus each input and show keyboard; increase text size to supported maximum."
+      ],
+      "expectedResults": [
+        "No clipping or overlap under approved layout policy.",
+        "Inputs and submission remain reachable; status/home regions follow approved system-safe-area treatment."
+      ],
+      "componentIds": [
+        "EMAIL-content",
+        "EMAIL-home",
+        "EMAIL-email",
+        "EMAIL-password",
+        "EMAIL-login"
+      ],
+      "categories": [
+        "responsive"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UIT-EMAIL-023",
+      "title": "Pending interaction: Tap back arrow",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap back arrow.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-back"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-024",
+      "title": "Pending interaction: Tap Email tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap Email tab.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-email-tab"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-025",
+      "title": "Pending interaction: Tap Phone tab",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap Phone tab.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-phone-tab"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-026",
+      "title": "Pending interaction: Focus/edit Email address",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Focus/edit Email address.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-email"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-027",
+      "title": "Pending interaction: Focus/edit Password",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Focus/edit Password.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-password"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-028",
+      "title": "Pending interaction: Tap eye-off icon",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap eye-off icon.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-visibility"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-029",
+      "title": "Pending interaction: Tap Forgot password?",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap Forgot password?.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-forgot"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-030",
+      "title": "Pending interaction: Tap Log in",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap Log in.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-login"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UIT-EMAIL-031",
+      "title": "Pending interaction: Tap Create an account",
+      "preconditions": "Design-reference fixture available; implementation/test harness is pending.",
+      "steps": [
+        "Obtain approved interaction and destination/state contract.",
+        "Present approved initial state.",
+        "Perform Tap Create an account.",
+        "Observe output and, where applicable, exercise return navigation."
+      ],
+      "expectedResults": [
+        "Pending: destination/state, guard and back behavior are unknown.",
+        "After approval, observed output and return/retention must match that decision; no production behavior asserted by this draft."
+      ],
+      "componentIds": [
+        "EMAIL-account"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    }
+  ],
+  "evidence": {
+    "designJsonSha256": "a3602c71be6d421ea49255fe53716dc3e93844342e4db7404d30445dbcf3ca56",
+    "designPngSha256": "1e3c00b80c95a44b526b057c5c03e14661ac3aae6ddfbb5d0e744efe86f15751",
+    "screenshotInspected": true,
+    "viewport": {
+      "w": 390,
+      "h": 900
+    },
+    "scope": "Page 1 / 2:3888 only"
+  },
+  "toolAccessLimits": [
+    "Offline source export and screenshot only; no live Figma/Jira calls or prototype evidence.",
+    "Referenced asset binaries are not included in the task directory; asset paths are references, not verified binary contents.",
+    "No app source, simulator/device capture, workflow run/nonce or execution receipts supplied; no visual metrics, XCTest/XCUITest or workflow gate claimed.",
+    "Draft specification and tests only; not approved for implementation or Jira publication."
+  ]
+}

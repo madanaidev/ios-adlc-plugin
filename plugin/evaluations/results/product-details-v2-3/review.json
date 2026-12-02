@@ -1,0 +1,30 @@
+{
+  "reviewer": "product-repair-reviewer",
+  "artifactHashes": {
+    "result.json": "dc5e5c17e3f34009823b2c8973eb92f94cfda6e3ba0a3ab7d404453a7d9f1fc7",
+    "story.md": "0f293f85e80198f2e96b1e471452b04ac17e044956392f92e2c16d1a5f3b60f7"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Passed against supplied design.json and directly inspected design.png. Every source node is covered and all nodeGeometry.box, appearance fields and copy entries match raw source. hero retains 342×275/radius12 and product-photograph-6 2x/3x paths; nav-title 2:4321 is Fresh from the farm; quantity 2:4348 is1; total 2:4394 is1 pack · 500 g · $4.50. Root-relative geometry explicitly derives from (745,650). No route/API or test execution invented."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "33 source-linked components include system status/home, navigation/back/heart/title, content/gallery/hero/badge/pagination, introduction/rating, price/stepper/value/minus/plus, size labels/options, nutrition, harvest/storage, delivery and purchase buttons/summary. Each carries useful source geometry, exported styling/copy/resources and separately labeled accessibility proposals; no root-only anatomy shortcut."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "48 distinct caseIds with traceable component references. PD-U01 checks exact fixture values/nutrition pairs; PD-U03 checks 1→3 quantity and $13.50, size switch $27.00, upper99 and invalid0/-1 rejection; PD-U05 specifies pending request count1 and retry count2; PD-U06/U07 cover cancellation/rollback; PD-U08 gives boundary index0→1→2→2. PD-UI-* render cases reference complete per-component exact copy/geometry/style oracles; PD-UI-hit, service, accessibility and responsive add explicit negative dispatch, pending/error, targets and clipping assertions. Proposals and unresolved navigation are labeled; no fake runtime passes."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "All nine marked interactive affordances have unknown-destination flows, including back, favorite, pagination, minus/plus, both sizes and purchase controls. Pagination activation is conservatively unresolved rather than an approved capability. Questions batch materially absent routing, service, gallery resources, selection/stock, data, safe-area and accessibility contracts. PD-UI-navigation-unresolved explicitly cannot certify navigation."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "Readable story contains all JSON caseIds and every expected assertion; components preserve exact source copy/resources and separate unknown product contracts. Proposed99 cap, gallery nonwrap, favorite persistence and service single-flight are explicitly recommendations. Evidence limits state asset bytes uninspected, no app/capture or tests and no visual comparison execution. Draft qualification only; implementation pixels and production correctness remain unproven."
+    }
+  },
+  "blockers": []
+}

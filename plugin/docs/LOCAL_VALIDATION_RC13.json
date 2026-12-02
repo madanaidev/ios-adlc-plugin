@@ -1,0 +1,45 @@
+{
+  "version": "0.5.0-rc.13",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 346
+    },
+    {
+      "check": "plugin-structure-and-schemas",
+      "status": "passed"
+    },
+    {
+      "check": "actual-flutter-3.47.8-host-widget-test",
+      "status": "passed",
+      "testCount": 1,
+      "scope": "generated SDK toolchain fixture; not app acceptance"
+    },
+    {
+      "check": "actual-flutter-ios-simulator-build-launch",
+      "status": "passed",
+      "scope": "generated SDK fixture, iPhone 16e, Xcode 26.2; actual screenshot visually inspected"
+    },
+    {
+      "check": "android",
+      "status": "deferred",
+      "reason": "User selected iOS first"
+    },
+    {
+      "check": "nourish-design-functional-acceptance",
+      "status": "not-run"
+    },
+    {
+      "check": "flutter-full-story-device-gates",
+      "status": "not-implemented"
+    },
+    {
+      "check": "live-host-reviewer-Jira-GitHub",
+      "status": "not-run"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC12.json"
+}

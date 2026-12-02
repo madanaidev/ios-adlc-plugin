@@ -1,0 +1,20 @@
+name: Mac demo build and UI tests
+on: [workflow_dispatch]
+jobs:
+  demo:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r requirements.txt
+      - run: brew install xcodegen
+      - run: xcodegen generate --spec examples/demo-ios-app/project.yml --project examples/demo-ios-app
+      - name: Discover installed simulator and execute expected tests
+        run: python3 scripts/mac_demo.py --out "${RUNNER_TEMP}/adlc-mac-demo"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: xcode-evidence
+          path: ${{ runner.temp }}/adlc-mac-demo

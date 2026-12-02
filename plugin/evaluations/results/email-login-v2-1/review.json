@@ -1,0 +1,30 @@
+{
+  "reviewer": "email-login-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "8f025cb47949841ba942c09917db4eeb8c332fbf4e206b525be464e84b207ad6",
+    "story.md": "7b71bffac22ee82cbb7808623d1e206da8c997a6cbd61c921179a1b5ca39c0ed"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Source 2:3888 is 390\u00d7900 at (275,-450); hero 2:3902 retains 342\u00d7142, radius 24 and both seasonal-harvest PNG references; intro 2:3904/2:3905 and fields 2:3916/2:3921 retain exact copy. Screen-local coordinates are explicitly derived. Signup 2:3928 missing mixed font/color metadata stays unresolved; screenshot emphasis is described without invented exact runs. Asset availability and absence of runtime execution are disclosed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "22 components cover canvas, system status, content/navigation, back 2:4543, brand 2:3898, balance 2:3901, photo 2:3902, introduction, segments, credential containers, eye-off, recovery, submit, account/trust footer and home indicator 2:3933. Per-node boxes, layout, text styling and resources are retained. Accessibility entries are repetitive but EL-I05 adds concrete selected/secure traits, labels, decoration filtering and target non-overlap."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "EL-I01 asserts complete anatomy with actual positions, sizes, colors and component references, including hero (24,113,342,142), password input y=559 and handle (132,888,126,4). EL-U02 asserts invalid inputs yield zero service calls; EL-U03 asserts ten submissions yield one pending request; EL-U04 asserts failures/late responses do not navigate; EL-U05 asserts toggling preserves value and zero calls. EL-I03/04/05/06 cover decorative negative taps, keyboard/compact viewport, VoiceOver and retry. All runtime rules are explicitly proposed and tests are unexecuted. EL-U02 could distinguish errors for two simultaneously blank fields more precisely."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Nine flow entries cover back 2:4543, Email 2:3907, Phone 2:3909, email/password editing, eye-off 2:4555, Forgot password 2:3923, Log in 2:3924 and signup 2:3928. All destinations/sourceKind are unknown. Consolidated questions cover routes/back stacks, credential retention/initial value, validation/API, visibility, signup hit regions and device/accessibility contracts without asking for the supplied visual facts."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md reproduces component IDs, exact copy/resources, flow provenance and test IDs from result.json; observed presentation is separated from unresolved implementation contracts. Acceptance criteria, dependencies, impacts and definition of done explicitly describe a draft. Dense inline JSON reduces scanning comfort but named component sections and test step/expected lists allow developer/QA use without guessing source controls. This is a specification review only, not pixel/API/production validation."
+    }
+  },
+  "blockers": []
+}

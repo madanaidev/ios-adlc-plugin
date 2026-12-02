@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Heirloom tomatoes",
+      "category": "Vegetables",
+      "price": 4.5,
+      "unit": "500 g \u00b7 18 kcal / 100 g",
+      "origin": "Willow Creek Farm \u00b7 California",
+      "description": "Sweet, juicy heirlooms grown in living soil at Willow Creek Farm. Hand-picked at peak ripeness. Lovely in salads, on toast, or just with a pinch of sea salt.",
+      "image_name": "product-photograph-8",
+      "is_featured": 1,
+      "is_organic": 1
+    },
+    {
+      "id": "prod-2",
+      "name": "Sweet strawberries",
+      "category": "Fruits",
+      "price": 5.0,
+      "unit": "250 g \u00b7 32 kcal / 100 g",
+      "origin": "QA farm source pending",
+      "description": "Seasonal strawberries. Description is synthetic QA copy; source design contains no description.",
+      "image_name": "product-photograph-10",
+      "is_featured": 1,
+      "is_organic": 1
+    },
+    {
+      "id": "prod-3",
+      "name": "Rainbow carrots",
+      "category": "Vegetables",
+      "price": 3.5,
+      "unit": "500 g \u00b7 41 kcal / 100 g",
+      "origin": "QA farm source pending",
+      "description": "Seasonal carrots. Description is synthetic QA copy; source design contains no description.",
+      "image_name": "product-photograph-12",
+      "is_featured": 1,
+      "is_organic": 1
+    },
+    {
+      "id": "prod-4",
+      "name": "Whole rolled oats",
+      "category": "Grains",
+      "price": 4.0,
+      "unit": "500 g \u00b7 389 kcal / 100 g",
+      "origin": "QA farm source pending",
+      "description": "Rolled oats. Description is synthetic QA copy; source design contains no description.",
+      "image_name": "product-photograph-14",
+      "is_featured": 1,
+      "is_organic": 1
+    },
+    {
+      "id": "prod-5",
+      "name": "Orchard apples",
+      "category": "Fruits",
+      "price": 6.0,
+      "unit": "1 kg \u00b7 52 kcal / 100 g",
+      "origin": "QA farm source pending",
+      "description": "Orchard apples. Description is synthetic QA copy; source design contains no description.",
+      "image_name": "product-photograph-16",
+      "is_featured": 0,
+      "is_organic": 1
+    },
+    {
+      "id": "prod-6",
+      "name": "Brown basmati rice",
+      "category": "Grains",
+      "price": 7.0,
+      "unit": "1 kg \u00b7 365 kcal / 100 g",
+      "origin": "QA farm source pending",
+      "description": "Brown rice. Description is synthetic QA copy; source design contains no description.",
+      "image_name": "product-photograph-18",
+      "is_featured": 0,
+      "is_organic": 1
+    }
+  ],
+  "count": 6
+}

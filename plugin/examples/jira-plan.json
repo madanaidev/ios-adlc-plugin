@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "mode": "plan_only",
+  "issues": [
+    {
+      "planId": "PLAN-001",
+      "issueType": "Story",
+      "summary": "Implement Home screen",
+      "description": "Implement SCR-HOME-001 for FR-HOME-001.",
+      "sourceRequirements": [
+        "FR-HOME-001"
+      ],
+      "sourceScreens": [
+        "SCR-HOME-001"
+      ],
+      "acceptanceCriteria": [
+        "Home content is visible for an authenticated user."
+      ],
+      "duplicateSearch": {
+        "performed": false,
+        "matches": []
+      }
+    }
+  ],
+  "createdKeys": []
+}

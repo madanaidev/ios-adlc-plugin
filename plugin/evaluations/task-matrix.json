@@ -1,0 +1,79 @@
+{
+  "draftSpecificationTasks": [
+    "welcome",
+    "email-login",
+    "product-details"
+  ],
+  "additionalAcceptanceTasks": [
+    {
+      "id": "held-out-product-details",
+      "target": "Antigravity draft-output evaluation",
+      "status": "trial-results-in-suite",
+      "checks": [
+        "unseen screen anatomy",
+        "source-grounded copy/assets",
+        "unit/UI edge oracles",
+        "no invented API or routes"
+      ]
+    },
+    {
+      "id": "swiftui-screen",
+      "target": "Mac/Xcode",
+      "status": "not-run",
+      "checks": [
+        "build selected deployment target",
+        "MVVM boundaries",
+        "real screenshot versus source",
+        "Dynamic Type/accessibility",
+        "small and large device"
+      ]
+    },
+    {
+      "id": "async-stale-response",
+      "target": "Mac/Xcode",
+      "status": "not-run",
+      "checks": [
+        "older request cannot overwrite new state",
+        "cancellation not user error",
+        "actor isolation compiler checks",
+        "repeat action count"
+      ]
+    },
+    {
+      "id": "authentication-database",
+      "target": "selected real backend test environment",
+      "status": "not-run",
+      "checks": [
+        "invalid/expired session",
+        "logout persistence",
+        "database migration/restart",
+        "production demo OTP rejection",
+        "unpaid demo order"
+      ]
+    },
+    {
+      "id": "resume-and-prompts",
+      "target": "Antigravity transcript and runtime",
+      "status": "not-run",
+      "checks": [
+        "reuse prior decisions",
+        "one consolidated approval",
+        "setup refresh does not reapprove",
+        "stale document change does reapprove",
+        "blocked connector independent work"
+      ]
+    },
+    {
+      "id": "jira-github-recovery",
+      "target": "authorized live test project/repository",
+      "status": "not-run",
+      "checks": [
+        "full descriptions read back",
+        "test subtasks parent linkage",
+        "source/test report update",
+        "uncertain create reconciliation",
+        "exact draft PR head CI"
+      ]
+    }
+  ]
+}

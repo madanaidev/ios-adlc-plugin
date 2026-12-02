@@ -1,0 +1,25 @@
+{
+  "version": "0.5.0-rc.24",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "visualAcceptance": false,
+  "scope": "plugin-only portable source/evidence bundles and generic isolated host portability trial",
+  "pythonRegressionTests": 542,
+  "newOfflineProtocolTests": 26,
+  "actualGenericHostTrialCases": 2,
+  "actualNewNativeScenarios": 0,
+  "nativePortabilityEvidence": "offline protocol fixtures only",
+  "portableBundleMoveDeleteRestoreAudit": "passed",
+  "archivedAuditNewExecution": false,
+  "archivedAuditCurrentCheckoutVerified": false,
+  "priorDeletedNourishSourcesRecovered": false,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC23.json",
+  "limitations": [
+    "Local mutable archive consistency, not CI/provider attestation",
+    "Opt-in archival must occur while original sources/evidence exist; hashes cannot reconstruct missing bytes",
+    "Dependencies/SDK/build output/file modes and new runtime effects are not restored",
+    "Existing SRS/native-state/visual and production gaps remain open"
+  ]
+}

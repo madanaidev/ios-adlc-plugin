@@ -1,0 +1,5 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ios-adlc-plugin",
+  "description": "Agentic iOS development lifecycle: Figma analysis, requirements/SRS, Jira planning, codebase discovery, architecture, Swift implementation, XCTest/XCUITest validation, review, and GitHub PR preparation."
+}

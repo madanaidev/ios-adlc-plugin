@@ -1,0 +1,58 @@
+{
+  "version": "0.5.0-rc.11",
+  "productionReady": false,
+  "checks": [
+    {
+      "check": "plugin-structure-and-schemas",
+      "status": "passed"
+    },
+    {
+      "check": "example-contracts",
+      "status": "passed"
+    },
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 303,
+      "log": "evaluations/rc11-release-check.log"
+    },
+    {
+      "check": "actual-nourish-export-only-import-and-blueprint",
+      "status": "passed",
+      "screens": 8,
+      "nodes": 789,
+      "assets": 108,
+      "fontDefinitions": 3,
+      "sourceArchiveSha256": "c7f550f9af70057757489033b0d77d80040fbf7cc72c694404af894179db10ab",
+      "nativeAcceptance": false
+    },
+    {
+      "check": "uploaded-nourish-evidence-integrity",
+      "status": "blocked",
+      "copiedReferenceCaptures": 8,
+      "claimedNativePasses": 326,
+      "observedNativePasses": 106,
+      "observedNativeUIIds": 0,
+      "sourceUnitMethods": 106,
+      "distinctUnitBodies": 24,
+      "sourceUIMethods": 114,
+      "distinctUIBodies": 9,
+      "report": "evaluations/nourish-delivery-evidence-audit.json"
+    },
+    {
+      "check": "repaired-Nourish-native-UI-and-complete-design",
+      "status": "not-run",
+      "reason": "This task audits supplied artifacts and improves plugin tooling; it does not repair/rebuild the Nourish application."
+    },
+    {
+      "check": "live-host-reviewer-MCP-Jira-GitHub-sequential-acceptance",
+      "status": "not-run",
+      "reason": "Agent/adapter definitions and executable gates were tested with fixtures. No host installation, connector writes or real story PR delivery occurred. gh is unavailable here; a real host GitHub adapter is supported."
+    },
+    {
+      "check": "generic-startup-and-operational-instructions",
+      "status": "passed",
+      "details": "Project/URL/export placeholders verified; mandatory historical app audit/reference reading removed; archived examples marked optional."
+    }
+  ]
+}

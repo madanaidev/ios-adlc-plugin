@@ -1,0 +1,39 @@
+{
+  "version": "0.5.0-rc.18",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 385
+    },
+    {
+      "check": "actual-Flutter-host-cases",
+      "status": "passed",
+      "testCount": 43,
+      "widgetCases": 34,
+      "unitCases": 9
+    },
+    {
+      "check": "actual-native-persistence-scenarios",
+      "status": "passed",
+      "testCount": 2,
+      "note": "Seed/cleanup infrastructure and setup/teardown excluded"
+    },
+    {
+      "check": "normal-entry-cold-process-profile-restore",
+      "status": "observed",
+      "note": "simctl full-screen QA profile capture; not an additional product test case"
+    },
+    {
+      "check": "backend-AI-health-authorization",
+      "status": "not-implemented"
+    },
+    {
+      "check": "full-visual-security-and-production-acceptance",
+      "status": "pending"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC17.json"
+}

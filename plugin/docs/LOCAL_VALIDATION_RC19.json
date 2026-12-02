@@ -1,0 +1,36 @@
+{
+  "version": "0.5.0-rc.19",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "plugin-only engine/CLI/docs/regression changes",
+  "checks": [
+    {
+      "check": "Python-plugin-regressions",
+      "status": "passed",
+      "testCount": 412
+    },
+    {
+      "check": "plugin-structure-frontmatter-schemas",
+      "status": "passed"
+    },
+    {
+      "check": "all-six-interaction-and-second-domain-audits",
+      "status": "passed",
+      "evidenceKind": "synthetic offline protocol fixtures, not live Flutter evidence"
+    },
+    {
+      "check": "project-preservation",
+      "status": "passed",
+      "note": "18 reference Dart source/test files and native bridge match rc.18 recorded hashes"
+    },
+    {
+      "check": "live-Flutter-native-backend-validation-for-rc19",
+      "status": "not-run"
+    },
+    {
+      "check": "full-Flutter-production-lifecycle",
+      "status": "blocked"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC18.json"
+}

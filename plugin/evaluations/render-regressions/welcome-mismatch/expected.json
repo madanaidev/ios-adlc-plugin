@@ -1,0 +1,21 @@
+{
+  "status": "blocked",
+  "referenceDimensions": [
+    390,
+    900
+  ],
+  "actualDimensions": [
+    944,
+    2048
+  ],
+  "reason": "different viewport/scale; major visible design discrepancies; do not resize to claim a pixel pass",
+  "gaps": [
+    "hero-size-and-full-bleed",
+    "missing-brand-and-overline",
+    "headline-font-weight-wrap-alignment",
+    "reversed-cta-colors",
+    "changed-copy",
+    "missing-source-footer",
+    "invented-certification-pill"
+  ]
+}

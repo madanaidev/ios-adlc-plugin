@@ -1,0 +1,11 @@
+{
+  "status": "static-contract-compatible",
+  "samplesChecked": 6,
+  "errors": [],
+  "nativeChecksRequired": [],
+  "limitation": "Static supported DTO inspection only; run native JSONDecoder, runtime image/font lookup and real UI tests before acceptance",
+  "inputHashes": {
+    "Models.swift": "568d516028266f7395607788e7e8da1858e8def6b4d783f8116aca1283350528",
+    "decoder-samples.json": "27a281a32898707e2e73d5bd7ce7da1272cf678ba9aa0acd102803ecfff61a2f"
+  }
+}

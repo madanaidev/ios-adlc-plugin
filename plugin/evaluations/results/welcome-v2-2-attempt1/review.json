@@ -1,0 +1,33 @@
+{
+  "reviewer": "welcome-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "4a192a02f5a9d2819337ca8e9c8ef36daec3e2f0f951bba55c223c2e92fd6386",
+    "story.md": "0d3673476538b8de0b4840273c100e2f37c514b319740127e0d20e1412de16ea"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "welcome.canvas preserves390x900 and #203b2a; welcome.headline preserves exact copy/font; welcome.primary preserves334x54/radius12/cream fill; all34 source IDs and exact strings/resources are retained across14 groups. Local coordinate derivation and unknown gradient/crop are labeled; both routes remain unknown, no test execution invented. Grounding pass does not excuse omitted descendant geometry assessed below."
+    },
+    "component-detail": {
+      "status": "failed",
+      "evidence": "welcome.brand lists nodes2:3870,2:4525,2:4526,2:3872,2:3873 but layout stores only2:3869 outer334x57 box. It omits exported180x35 brand row/gap8,34x34 sprout, wordmark138x35 and tagline166x12 bounds. welcome.status similarly lists2:3863/3864 and icon descendants while retaining only outer390x50 layout, omitting time(24,16.5), device69x17/gap5 and glyph boxes. These are supplied geometry, not unknown decisions."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-WEL-03/04 and UI-WEL-04..07 have meaningful, explicitly proposed dispatch/negative/accessibility/error/edge assertions. However UI-WEL-01 only checks status band and outer brand box; UI-WEL-02 says every other text equals copy and distinct sprouts use referenced vectors, without checking omitted brand row/sprout dimensions/gap or status glyph placement. A34x34 brand sprout rendered at16x16 or status time displaced within its band satisfies stated explicit checks. Complete anatomy geometry assertion coverage is insufficient."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Flows for2:3880 and2:3883 retain unknown destinations/guards/back behavior and sourceEvidence. Nine batched questions cover destinations, login hit bounds, launch state, resources/crop/scrim, supported devices/accessibility,API and system chrome. Proposed navigation cases await selected contracts."
+    },
+    "usability": {
+      "status": "failed",
+      "evidence": "story.md mirrors the grouped JSON omissions: welcome.brand documents outer2:3869 layout and typography but no2:3870 row/gap8 or34x34 sprout size; welcome.status lacks time/device/glyph bounds. A developer must reopen raw tree or guess intended internal geometry. Copy/resources and unknown behavior are usable and no material contradiction was found, but the readable specification is incomplete."
+    }
+  },
+  "blockers": [
+    "Restore exported descendant geometry/layout for grouped welcome.brand and welcome.status (and other grouped anatomy), rather than retaining member IDs alone.",
+    "Add concrete reference rendering assertions for brand internal arrangement and status time/device/glyph geometry; existing outer-region and exact-copy assertions permit material visual deviations."
+  ]
+}

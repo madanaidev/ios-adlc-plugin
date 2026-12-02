@@ -1,0 +1,21 @@
+{
+  "taskId": "email-login",
+  "producer": "/root/login_eval_1",
+  "host": "Codex subagent blind task trial; not Antigravity",
+  "sourceSha256": "a3602c71be6d421ea49255fe53716dc3e93844342e4db7404d30445dbcf3ca56",
+  "screenshotSha256": "1e3c00b80c95a44b526b057c5c03e14661ac3aae6ddfbb5d0e744efe86f15751",
+  "instructionHashes": {
+    "evaluations/instructions/initial/skills/figma-analysis/SKILL.md": "b11a1af1c846de2cef03bf715e2f529861b1288a36b005711b10c2749e0ba800",
+    "evaluations/instructions/initial/skills/requirement-analysis/SKILL.md": "690c52ee97a057f9993f82740e265416b7877e4e10f2803446500eaaa36805eb",
+    "evaluations/instructions/initial/skills/jira-planning/SKILL.md": "f1eb8690e31c2ee1d3bca785138bf1fafac8f2dde07320f05d83bb8d457e795e",
+    "evaluations/instructions/initial/skills/design-fidelity-validation/SKILL.md": "73811fc357ba2124315710e1deacfb3d8db55779d39965947be854dad98d821f",
+    "evaluations/instructions/initial/docs/QUALITY_WORKFLOW.md": "1fcb6cb1d563c330c0aa2aeaf2cd27e004c238cf677d5c9a1165495a46dcfc4c",
+    "evaluations/instructions/initial/docs/HOST_WORKFLOW.md": "0aca15cb06cd31b002a4dcc3a6cffefb4c984d70545dbab91db74c97c79aa658",
+    "evaluations/instructions/initial/docs/CONNECTORS.md": "638d30bf7007dde2878185b615839bee69e9d4fe1eeec161ca5b2e566a6f20fe",
+    "evaluations/instructions/initial/docs/SCREEN_STORY_CONTRACT.md": "92cfcc8348ae81723d55ee3bdd35543ea8ca02c17b36ef0e7e387d81e35108ea",
+    "evaluations/instructions/initial/docs/WELCOME_REFERENCE.md": "faff8134f7b5fd92f404d9432b5a2dd7c2d2211eaac34187128470e3848572d5",
+    "evaluations/instructions/initial/docs/AGENT_OPERATING_CONTRACT.md": "4d941c36914ffd72aadc15342ec7719f21a5bd7e22a1ec791fcca6e9f8afb846"
+  },
+  "instructionVersion": "initial",
+  "traceLimit": "Producer final report and artifacts retained; full host tool-call transcript not exported"
+}

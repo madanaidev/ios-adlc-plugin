@@ -1,0 +1,30 @@
+{
+  "reviewer": "email-login-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "0540e1d654fa60b53f65017fcda0c20492527608edb8a5d137cd7eea91dbb6e7",
+    "story.md": "0800e5a769885551bad812c47bcf99124062f040333b1af93c0d313269477c38"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Source 2:3888 geometry (275,-450,390,900), root fill #faf8f1, all retained sourceNodeDetails boxes/layouts/styles and exact text agree with design.json. Hero 2:3902 has both PNG density references, radius24 and explicitly derived (24,113,342,142); its unknown fill/crop metadata is disclosed. Signup 2:3928 screenshot emphasis is recorded without invented exact runs; source family/style remain empty. No invented route/API/approval/execution is claimed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "22 components cover all raw source IDs, including account wrapper 2:3927, balance 2:3901, status vectors, photo 2:3902, brand/sprout, introduction, selector/tab styling, both complete field boundaries, eye-off 2:4555, recovery, submit and trust/home. sourceNodeDetails retain descendant geometry, layout and text styling. Accessibility recommendations identify controls by stable proposed IDs; UI-EL-005 adds explicit labels/traits, protected password announcements, focus order, decorative-vector filtering and target non-overlap."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "UT-EL-001 asserts exact text, tab fills and ten U+2022 glyphs; UT-EL-002 checks nine unknown flows. UI-EL-001 references all 22 components and concrete geometry/copy. Proposed UT-EL-003/004 assert zero requests for invalid input and N+1, normalization and secret preservation; UT-EL-005 ten taps in 100ms yields one in-flight request; UT-EL-006 preserves caret index4 through reveal; UT-EL-007 late callback causes zero navigation and retry one request. UI-EL-003/004/005/006 cover negative taps, editing/errors, VoiceOver and compact/keyboard layout. Oracles require product approval and no executions are claimed. UI-EL-001 is explicitly a specification-evidence check; future actual app capture remains a definition-of-done gate."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Nine flows explicitly cover back 2:4543, Email 2:3907, Phone 2:3909, both editable fields, eye-off 2:4555, recovery 2:3923, submit 2:3924 and signup 2:3928, each with preserved node IDs and unknown destination/sourceKind. Questions consolidate route/back stacks, initial/retained values, auth/payload/session, validation/keyboard, reveal lifecycle, loading/errors, hit targets and devices/accessibility without requesting already supplied visual facts."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md retains matching component IDs, geometry/copy/resource details, nine unknown flows and all UT-EL/UI-EL cases from result.json. Acceptance criteria and engineering scope separate observed fixture presentation from proposed runtime behavior, architecture and unresolved implementation contracts. Dense inline JSON limits scanning but named anatomy sections and step/expected test lists are usable without guessing intended controls or assets. This qualifies draft specifications only; no app pixels, API correctness or production readiness established."
+    }
+  },
+  "blockers": []
+}

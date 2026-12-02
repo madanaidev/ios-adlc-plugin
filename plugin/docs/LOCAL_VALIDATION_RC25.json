@@ -1,0 +1,29 @@
+{
+  "version": "0.5.0-rc.25",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "implementationApproved": false,
+  "executionVerified": false,
+  "scope": "plugin-only all-criterion verification planning and source/SRS/case graph audits",
+  "pythonRegressionTests": 576,
+  "newOfflineGraphTests": 34,
+  "realInputRequirements": 10,
+  "realInputCriteria": 31,
+  "realInputScreens": 8,
+  "obligations": 37,
+  "caseDrafts": 148,
+  "proposedUnitUiSrsReferences": 74,
+  "proposedDanglingCaseReferences": 0,
+  "localJiraStoryPreviews": 10,
+  "unresolvedPlanningGaps": 570,
+  "newSdkExecutions": 0,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC24.json",
+  "limitations": [
+    "Stable IDs and graph alignment are planning consistency, not implemented or passing tests",
+    "Current assertions/source semantics and proposed historical prose still need review",
+    "No Jira writes, branch authorization, independent approval or effects qualification",
+    "Previous native/scroll/visual/current-checkout and full production gaps remain open"
+  ]
+}

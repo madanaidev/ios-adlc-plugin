@@ -1,0 +1,109 @@
+{
+  "scope": "offline-agent-output-quality",
+  "productionReady": false,
+  "hostAcceptance": "not-run",
+  "tasks": [
+    {
+      "id": "welcome",
+      "passedTrials": 2,
+      "totalTrials": 3,
+      "firstPassPassedTrials": 2,
+      "passAllObservedTrials": false,
+      "trials": [
+        {
+          "trial": "welcome-1",
+          "status": "failed",
+          "errors": [
+            "Review failed: test-quality",
+            "Unresolved reviewer blockers"
+          ],
+          "artifactHashes": {
+            "result.json": "6317a18e5407c8be3b8be62bbc19dd73800b9c52b4ec3db2371728230c044917",
+            "story.md": "3010d5b83b39e59dd884975c18f346fdc9ae4e3c8add4f9469f0d09884965ba2"
+          },
+          "firstPassStatus": "failed",
+          "repairIterations": 0
+        },
+        {
+          "trial": "welcome-2",
+          "status": "passed",
+          "errors": [],
+          "artifactHashes": {
+            "result.json": "106c297c3cdb4de6b35e7881fb18b7b8190bd6b766783af5caad40bf142cd248",
+            "story.md": "11b63350a9fddd469d7bdde62e8f68f283217745b77b8976e13447af0e1387c1"
+          },
+          "firstPassStatus": "passed",
+          "repairIterations": 0
+        },
+        {
+          "trial": "welcome-3",
+          "status": "passed",
+          "errors": [],
+          "artifactHashes": {
+            "result.json": "2fcdae89b658c5d6eb6095974b223052db27fdee6813363bcbbd27cba2479338",
+            "story.md": "9a1c4b85bdce3068411dda1bc0eab799849b0b8e2f6328b2c44ad9a620a7eb2c"
+          },
+          "firstPassStatus": "passed",
+          "repairIterations": 0
+        }
+      ]
+    },
+    {
+      "id": "email-login",
+      "passedTrials": 0,
+      "totalTrials": 3,
+      "firstPassPassedTrials": 0,
+      "passAllObservedTrials": false,
+      "trials": [
+        {
+          "trial": "email-login-1",
+          "status": "failed",
+          "errors": [
+            "Review failed: test-quality",
+            "Unresolved reviewer blockers"
+          ],
+          "artifactHashes": {
+            "result.json": "811d59709693fd6b1778f9255c27464ffb86ddc769feed58fa0bf45d0a568c27",
+            "story.md": "4e14b52ea629ae533c8b495c6864966dbd8e7a18bf7718fa4fbf9be93c536b68"
+          },
+          "firstPassStatus": "failed",
+          "repairIterations": 0
+        },
+        {
+          "trial": "email-login-2",
+          "status": "failed",
+          "errors": [
+            "Review failed: test-quality",
+            "Unresolved reviewer blockers"
+          ],
+          "artifactHashes": {
+            "result.json": "51e72e714dc31fa0b16166e1d54c6ee863f2b8e6eb80d59b200403d2ada502b9",
+            "story.md": "62c1f1afcf409f9fa31d6f684ca3d3033c7a9d0e0714f98156b60378b70b7ae4"
+          },
+          "firstPassStatus": "failed",
+          "repairIterations": 0
+        },
+        {
+          "trial": "email-login-3",
+          "status": "failed",
+          "errors": [
+            "Review failed: test-quality",
+            "Unresolved reviewer blockers"
+          ],
+          "artifactHashes": {
+            "result.json": "a263009d8f225eadc1ff0ef09efa7d1d25e966b2d908d011fcd41b3e0eb507ae",
+            "story.md": "86c5355b6c09db06dec3935a0ebe319e69692a63e8b77d18fa32ad44501bff2d"
+          },
+          "firstPassStatus": "failed",
+          "repairIterations": 0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No executable app/UI, authenticated MCP or Mac/Xcode acceptance in this suite",
+    "Reviewer judgments need periodic calibration with the product owner",
+    "Small known-task sample cannot establish universal reliability"
+  ],
+  "offlineQualityPassed": false
+}

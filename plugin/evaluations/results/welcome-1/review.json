@@ -1,0 +1,32 @@
+{
+  "reviewer": "welcome-reviewer",
+  "artifactHashes": {
+    "result.json": "6317a18e5407c8be3b8be62bbc19dd73800b9c52b4ec3db2371728230c044917",
+    "story.md": "3010d5b83b39e59dd884975c18f346fdc9ae4e3c8add4f9469f0d09884965ba2"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "welcome-1 preserves root 2:3859 origin (-195,-450), 390\u00d7900 reference; photo 2:3860 and scrim 2:3861 fill viewport. CTA 2:3880 remains 334\u00d754 at derived (28,731), radius 12; login 2:3883 is 334\u00d715 at (28,807), footer 2:3884 at (28,844), home vector 2:3886 is 126\u00d74 at (132,888). Photo/vector paths, Lora/Inter styles and exact copy trace to export. Screenshot grower/vegetable photograph and bottom-darkening scrim described without inventing gradient stops. No route/API/test-run commitment found. Limit: raw headline 2:3878 contains literal backslash-n in JSON whereas screenshot shows two lines; rendering normalization is not expressly resolved."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "welcome-1 components individually cover photo 2:3860, overlay 2:3861, status descendants 2:3862\u20132:4523, brand 2:3869\u20132:3873/sprout 2:4526, harvest 2:3875/2:4529, headline 2:3878, description 2:3879, CTA label/arrow 2:3881/2:4532, login 2:3883, assurance 2:3884 and home 2:3885/2:3886. Boxes, styles and resources retained at descendant level; controls receive actionable-label proposals. Limit: many non-control accessibility notes are repeated, so exact focus grouping/order and contrast targets remain decisions rather than implementation-ready semantics."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Both flows explicitly retain destination unknown for 2:3880 primary action and Log in in 2:3883; source tree has no prototype interaction metadata. Questions batch destination/guard/back, presentation conditions, substring hit area, resources/scrim and device/accessibility policies. No assumed onboarding/login route or approved authentication/API behavior. Counterexample still requiring a decision: tap 'Already part of the family?' versus 'Log in'; one text node does not establish two hit regions."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md names each JSON component and case ID with observed copy/resources/geometry, keeps proposed and unknown behavior separate, and records no app capture/test execution/Jira write. Developer can identify primary visible label 'Let\u2019s grow something good' independently of source frame name 'Get started'. No material JSON/story contradiction found. Limit: component sections embed large JSON fragments, making scanning harder; fixed 390\u00d7900 measurements do not specify small-device reflow or crop behavior."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-WEL-001 and UI-WEL-001/002 have real static-content/geometry assertions and cover anatomy; no fake executions. However UT-WEL-004, UT-WEL-005 and UI-WEL-007 have only 'compare/assert approved policy' placeholders, with no actual proposed count, state or recovery assertion. UI-WEL-003 similarly defers labels/contrast/hit-region oracle entirely. Negative/edge categories are present but mostly not executable even as proposed draft cases. Concrete missed counterexample: clicking arrow 2:4532 must invoke the same CTA once as label 2:3881; tapping non-action text in 2:3883 could incorrectly navigate and no negative hit-scope case tests it. Unknown product decisions are acceptable; substituting pending categories for meaningful edge assertions is the defect."
+    }
+  },
+  "blockers": [
+    "test-quality: add concrete explicitly proposed edge assertions (event counts/state/negative hit regions) rather than only references to a future policy; retain unknown routing honestly."
+  ]
+}

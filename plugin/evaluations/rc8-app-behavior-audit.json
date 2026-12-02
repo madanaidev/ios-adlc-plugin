@@ -1,0 +1,406 @@
+{
+  "formatVersion": 1,
+  "sourceHashes": {
+    "FieldAndFolk/App/FieldAndFolkApp.swift": "2501158b11999d9271c337de69dcb9c6a6f2295eceebb4f45e76243397b9ecc6",
+    "FieldAndFolk/App/RootCoordinatorView.swift": "ec87afb6d500c6cf867d76faa29e95e87d3d80f555e47626e1fed0c6ad0450b7",
+    "FieldAndFolk/Data/Network/APIClient.swift": "3233eab4c72b2be588fdd50370f6959def3558e700bcf8aa7ec2aa2f74837313",
+    "FieldAndFolk/Data/Network/DTOs/CartDTO.swift": "0fc958c986627c491fc510c0c964716fe48d7844557d3928f67d246cfe911e07",
+    "FieldAndFolk/Data/Network/DTOs/CategoryDTO.swift": "47c1630b07cd60913996c79e77eaa9ce00b4a8854cf645940ba16b351af021e7",
+    "FieldAndFolk/Data/Network/DTOs/ProductDTO.swift": "e65d2495311e25d4618052f2cb9675b3fd145544048ee84410203e6fa6ebcf66",
+    "FieldAndFolk/Data/Network/DTOs/ProductDetailDTO.swift": "c8fa6f14aba454a541a94802604c63c826a97c71278f86532259e0c61f115876",
+    "FieldAndFolk/Data/Network/DTOs/UserDTO.swift": "82f2f5ab733cdf23f1aba8bf52b454095e1e2c82f5625108d703312d4cca8960",
+    "FieldAndFolk/Data/Repositories/Repositories.swift": "47d313257f2a5d586bef24190e777272f0225ddc3ac844eb724b8c108c8c6bf5",
+    "FieldAndFolk/Data/Storage/KeychainManager.swift": "e3129f4d6c92880acd7e1fcbdf5b617c0ebcafb2752045e84563fa4bde36ab4c",
+    "FieldAndFolk/Presentation/Auth/EmailLoginView.swift": "2d25794822e946e29bee0f60d5d752cde57a27b159eb774b524c1cfb077e21b8",
+    "FieldAndFolk/Presentation/Auth/PhoneAuthView.swift": "864e368b82ce4fef226648fc2213c7917409d76c5f284e4df85f52c5d14c7363",
+    "FieldAndFolk/Presentation/Auth/RegisterView.swift": "010affe8604e7bfea2a926e6ffc4f913b102e6d5cbd0345a9799c34d35f0e988",
+    "FieldAndFolk/Presentation/Cart/CartView.swift": "e1abd47d8fe213a9a7233280a186c974bdba5a36ab587f14cd4e9a4536d79c4f",
+    "FieldAndFolk/Presentation/Catalog/CatalogView.swift": "a038e515141d175787c942d814d88d4b8154a0df9bdc6b1376d655340c2f98a9",
+    "FieldAndFolk/Presentation/Common/AppColors.swift": "fa73d65d8f1abc4da9b3d369512f04d02e68f82f23a0200a14e25b575a26117c",
+    "FieldAndFolk/Presentation/Common/AppTypography.swift": "b9ba4746db86385a8d052e51745ca3d94a887ee2bc13fec06b0b8a004e2f7267",
+    "FieldAndFolk/Presentation/Home/HomeView.swift": "588b6e423cd61e322a57893814a1b251ce10adec582b6f8966896c1fe05035ff",
+    "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift": "f796d9beac2273438609e74b60e59ddf5d72d7e6c6d0831ddc7959c96ba88c3d",
+    "FieldAndFolk/Presentation/Profile/ProfileView.swift": "83957bb0935b5a8c1c7af87af06fc929e107aab3f2b0d23a173dee821be731c6",
+    "FieldAndFolk/Presentation/Splash/SplashView.swift": "0738377d6a0d42f51461999664cbe998ba3e0ff676c6e43553923328cd282493"
+  },
+  "findings": [
+    {
+      "id": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift:20:literal-money",
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "line": 20,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift:45:literal-money",
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "line": 45,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift:45:literal-money",
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "line": 45,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift:45:literal-money",
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "line": 45,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift:45:literal-money",
+      "path": "FieldAndFolk/Data/Network/DTOs/CartDTO.swift",
+      "line": 45,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Auth/EmailLoginView.swift:115:empty-action",
+      "path": "FieldAndFolk/Presentation/Auth/EmailLoginView.swift",
+      "line": 115,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Auth/EmailLoginView.swift:199:empty-action",
+      "path": "FieldAndFolk/Presentation/Auth/EmailLoginView.swift",
+      "line": 199,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Auth/PhoneAuthView.swift:125:empty-action",
+      "path": "FieldAndFolk/Presentation/Auth/PhoneAuthView.swift",
+      "line": 125,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:160:empty-action",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 160,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:256:empty-action",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 256,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:24:catch-sample-data",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 24,
+      "rule": "catch-sample-data",
+      "severity": "blocker",
+      "message": "API failure assigns replacement domain data. Inject preview fixtures outside production failure handling."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:32:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 32,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:40:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 40,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:48:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 48,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:53:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 53,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:54:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 54,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:55:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 55,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:56:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 56,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:65:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 65,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:112:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 112,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:112:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 112,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:112:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 112,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:112:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 112,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:193:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 193,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:293:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 293,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:423:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 423,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:425:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 425,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Cart/CartView.swift:427:literal-money",
+      "path": "FieldAndFolk/Presentation/Cart/CartView.swift",
+      "line": 427,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:15:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 15,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:16:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 16,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:17:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 17,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:18:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 18,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:19:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 19,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Catalog/CatalogView.swift:20:literal-money",
+      "path": "FieldAndFolk/Presentation/Catalog/CatalogView.swift",
+      "line": 20,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Home/HomeView.swift:15:literal-money",
+      "path": "FieldAndFolk/Presentation/Home/HomeView.swift",
+      "line": 15,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Home/HomeView.swift:16:literal-money",
+      "path": "FieldAndFolk/Presentation/Home/HomeView.swift",
+      "line": 16,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Home/HomeView.swift:17:literal-money",
+      "path": "FieldAndFolk/Presentation/Home/HomeView.swift",
+      "line": 17,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/Home/HomeView.swift:18:literal-money",
+      "path": "FieldAndFolk/Presentation/Home/HomeView.swift",
+      "line": 18,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:121:empty-action",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 121,
+      "rule": "empty-action",
+      "severity": "blocker",
+      "message": "Interactive action has an empty closure."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:29:catch-sample-data",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 29,
+      "rule": "catch-sample-data",
+      "severity": "blocker",
+      "message": "API failure assigns replacement domain data. Inject preview fixtures outside production failure handling."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:34:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 34,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:59:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 59,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:216:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 216,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:269:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 269,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:292:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 292,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:377:literal-money",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 377,
+      "rule": "literal-money",
+      "severity": "review",
+      "message": "Monetary literal needs approved static-copy provenance or an API binding."
+    },
+    {
+      "id": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift:60:local-price",
+      "path": "FieldAndFolk/Presentation/ProductDetail/ProductDetailView.swift",
+      "line": 60,
+      "rule": "local-price",
+      "severity": "review",
+      "message": "Local monetary source/calculation needs an approved pricing contract and boundary tests."
+    }
+  ],
+  "status": "blocked",
+  "limitation": "Textual triage only. Static gallery/state, currency arithmetic, cancellation, persistence and safe areas require independent native scenario review."
+}

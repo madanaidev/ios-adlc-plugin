@@ -1,0 +1,461 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "runtime": {
+      "const": "flutter"
+    },
+    "sourceArchiveSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "importModelSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "requirementsSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "historicalSrsSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "obligations": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^OBL-[A-F0-9]{24}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "requirementId": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "screenId": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "criterion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "sourceBinding": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "figmaNodeId": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "sourceSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "referenceSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "figmaNodeId",
+              "sourceSha256",
+              "referenceSha256"
+            ]
+          },
+          "category": {
+            "enum": [
+              null,
+              "layout",
+              "navigation",
+              "interaction",
+              "business-rule",
+              "integration",
+              "accessibility",
+              "other"
+            ]
+          },
+          "interactionFamily": {
+            "enum": [
+              null,
+              "image-slider",
+              "page-indicator",
+              "password-visibility",
+              "pull-refresh",
+              "load-more",
+              "like-unlike"
+            ]
+          },
+          "classificationReason": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "effectScope": {
+            "enum": [
+              null,
+              "not-applicable",
+              "session-local",
+              "durable-local",
+              "remote",
+              "native-permission"
+            ]
+          },
+          "sourceNodeIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "sourceNodeCandidates": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "crossScreenRationale": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "layers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "unit": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "applicable": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "caseIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "applicable",
+                  "reason",
+                  "caseIds"
+                ]
+              },
+              "ui": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "applicable": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "caseIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "applicable",
+                  "reason",
+                  "caseIds"
+                ]
+              },
+              "native": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "applicable": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "caseIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "applicable",
+                  "reason",
+                  "caseIds"
+                ]
+              },
+              "visual": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "applicable": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "reason": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "\\S"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "caseIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "applicable",
+                  "reason",
+                  "caseIds"
+                ]
+              }
+            },
+            "required": [
+              "unit",
+              "ui",
+              "native",
+              "visual"
+            ]
+          }
+        },
+        "required": [
+          "requirementId",
+          "screenId",
+          "criterion",
+          "sourceBinding",
+          "category",
+          "interactionFamily",
+          "classificationReason",
+          "effectScope",
+          "sourceNodeIds",
+          "sourceNodeCandidates",
+          "crossScreenRationale",
+          "layers"
+        ]
+      }
+    },
+    "cases": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(UT|UIT|NAT|VIS)-[A-Z0-9-]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "obligationId": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "kind": {
+            "enum": [
+              "unit",
+              "ui",
+              "native",
+              "visual"
+            ]
+          },
+          "screenId": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "requirementCriterion": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "preconditions": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "testData": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stepsDetailed": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "expectedResults": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "automationTarget": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "boundaryOrFailurePlan": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "obligationId",
+          "kind",
+          "screenId",
+          "requirementCriterion",
+          "preconditions",
+          "testData",
+          "stepsDetailed",
+          "expectedResults",
+          "automationTarget",
+          "boundaryOrFailurePlan"
+        ]
+      }
+    },
+    "proposedSrsModel": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "runtime",
+    "sourceArchiveSha256",
+    "importModelSha256",
+    "requirementsSha256",
+    "historicalSrsSha256",
+    "obligations",
+    "cases",
+    "proposedSrsModel"
+  ]
+}

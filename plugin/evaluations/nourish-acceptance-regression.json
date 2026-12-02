@@ -1,0 +1,395 @@
+{
+  "actualNativeTests": 106,
+  "actualNativeUITests": 0,
+  "claimedPassedTests": 326,
+  "sourceAudits": {
+    "NourishTests/NourishUnitTests.swift": {
+      "methods": 106,
+      "distinctBodies": 24,
+      "duplicateGroups": [
+        [
+          "test_unit_UT_W1_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_unit_UT_W1_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_unit_UT_W1_PAGE_INDICATOR_BOUNDARY",
+          "test_unit_UT_W1_PAGE_INDICATOR_DATA_CHANGE",
+          "test_unit_UT_YOUR_NEEDS_BASE_STATE",
+          "test_unit_UT_W2_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_unit_UT_W2_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_unit_UT_W2_PAGE_INDICATOR_BOUNDARY",
+          "test_unit_UT_W2_PAGE_INDICATOR_DATA_CHANGE",
+          "test_unit_UT_YOUR_DAY_BASE_STATE",
+          "test_unit_UT_W3_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_unit_UT_W3_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_unit_UT_W3_PAGE_INDICATOR_BOUNDARY",
+          "test_unit_UT_W3_PAGE_INDICATOR_DATA_CHANGE",
+          "test_unit_UT_YOUR_GUIDE_BASE_STATE"
+        ],
+        [
+          "test_unit_UT_ROUTINE_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_unit_UT_ROUTINE_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_unit_UT_ROUTINE_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_ROUTINE_PULL_REFRESH_CANCELLATION",
+          "test_unit_UT_ROUTINE_PULL_REFRESH_PAGINATION_RESET"
+        ],
+        [
+          "test_unit_UT_TODAYS_ROUTINE_RISK_LOADING",
+          "test_unit_UT_TODAYS_ROUTINE_RISK_TIMEOUT",
+          "test_unit_UT_TODAYS_ROUTINE_RISK_NETWORK_ERROR",
+          "test_unit_UT_TODAYS_ROUTINE_RISK_UNAUTHORIZED",
+          "test_unit_UT_TODAYS_ROUTINE_RISK_RETRY_CANCELLATION",
+          "test_unit_br_allergy_engine_filter",
+          "test_unit_br_macro_arithmetic_check"
+        ],
+        [
+          "test_unit_UT_PLAN_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_unit_UT_PLAN_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_unit_UT_PLAN_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_PLAN_REF_PULL_REFRESH_CANCELLATION",
+          "test_unit_UT_PLAN_REF_PULL_REFRESH_PAGINATION_RESET"
+        ],
+        [
+          "test_unit_UT_PLAN_LM_LOAD_MORE_APPEND_DEDUPLICATE",
+          "test_unit_UT_PLAN_LM_LOAD_MORE_END_OF_LIST",
+          "test_unit_UT_PLAN_LM_LOAD_MORE_FAILURE_RETRY_SAME_CURSOR",
+          "test_unit_UT_PLAN_LM_LOAD_MORE_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_PLAN_LM_LOAD_MORE_STALE_RESPONSE_AFTER_REFRESH"
+        ],
+        [
+          "test_unit_UT_WEEKLY_MEAL_PLAN_RISK_LOADING",
+          "test_unit_UT_WEEKLY_MEAL_PLAN_RISK_TIMEOUT",
+          "test_unit_UT_WEEKLY_MEAL_PLAN_RISK_NETWORK_ERROR",
+          "test_unit_UT_WEEKLY_MEAL_PLAN_RISK_UNAUTHORIZED",
+          "test_unit_UT_WEEKLY_MEAL_PLAN_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_unit_UT_MEAL_SL_IMAGE_SLIDER_ZERO_ONE_MANY",
+          "test_unit_UT_MEAL_SL_IMAGE_SLIDER_SWIPE_NEXT_BACK",
+          "test_unit_UT_MEAL_SL_IMAGE_SLIDER_BOUNDARY",
+          "test_unit_UT_MEAL_SL_IMAGE_SLIDER_MEDIA_FAILURE",
+          "test_unit_UT_MEAL_SL_IMAGE_SLIDER_REPLACEMENT_RESET",
+          "test_unit_UT_MEAL_PI_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_unit_UT_MEAL_PI_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_unit_UT_MEAL_PI_PAGE_INDICATOR_BOUNDARY",
+          "test_unit_UT_MEAL_PI_PAGE_INDICATOR_DATA_CHANGE",
+          "test_unit_UT_MEAL_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_unit_UT_MEAL_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_unit_UT_MEAL_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_MEAL_REF_PULL_REFRESH_CANCELLATION",
+          "test_unit_UT_MEAL_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_unit_UT_MEAL_DETAILS_BASE_STATE"
+        ],
+        [
+          "test_unit_UT_MEAL_FAV_LIKE_UNLIKE_TOGGLE_ROUNDTRIP",
+          "test_unit_UT_MEAL_FAV_LIKE_UNLIKE_RAPID_TAPS",
+          "test_unit_UT_MEAL_FAV_LIKE_UNLIKE_MUTATION_FAILURE",
+          "test_unit_UT_MEAL_FAV_LIKE_UNLIKE_RELOAD_PERSISTENCE",
+          "test_unit_UT_MEAL_FAV_LIKE_UNLIKE_ACCOUNT_ISOLATION"
+        ],
+        [
+          "test_unit_UT_MEAL_DETAILS_RISK_LOADING",
+          "test_unit_UT_MEAL_DETAILS_RISK_EMPTY",
+          "test_unit_UT_MEAL_DETAILS_RISK_TIMEOUT",
+          "test_unit_UT_MEAL_DETAILS_RISK_NETWORK_ERROR",
+          "test_unit_UT_MEAL_DETAILS_RISK_UNAUTHORIZED",
+          "test_unit_UT_MEAL_DETAILS_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_unit_UT_AI_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_unit_UT_AI_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_unit_UT_AI_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_AI_REF_PULL_REFRESH_CANCELLATION",
+          "test_unit_UT_AI_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_unit_UT_AI_LM_LOAD_MORE_STALE_RESPONSE_AFTER_REFRESH"
+        ],
+        [
+          "test_unit_UT_AI_LM_LOAD_MORE_APPEND_DEDUPLICATE",
+          "test_unit_UT_AI_LM_LOAD_MORE_END_OF_LIST",
+          "test_unit_UT_AI_LM_LOAD_MORE_FAILURE_RETRY_SAME_CURSOR",
+          "test_unit_UT_AI_LM_LOAD_MORE_OVERLAP_DEDUPLICATION"
+        ],
+        [
+          "test_unit_UT_AI_NUTRITION_GUIDE_BASE_STATE",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_LOADING",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_EMPTY",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_TIMEOUT",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_NETWORK_ERROR",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_UNAUTHORIZED",
+          "test_unit_UT_AI_NUTRITION_GUIDE_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_unit_UT_PROFILE_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_unit_UT_PROFILE_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_unit_UT_PROFILE_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_unit_UT_PROFILE_REF_PULL_REFRESH_CANCELLATION",
+          "test_unit_UT_PROFILE_REF_PULL_REFRESH_PAGINATION_RESET"
+        ],
+        [
+          "test_unit_UT_HEALTH_PROFILE_BASE_STATE",
+          "test_unit_UT_HEALTH_PROFILE_RISK_LOADING",
+          "test_unit_UT_HEALTH_PROFILE_RISK_TIMEOUT",
+          "test_unit_UT_HEALTH_PROFILE_RISK_NETWORK_ERROR",
+          "test_unit_UT_HEALTH_PROFILE_RISK_UNAUTHORIZED",
+          "test_unit_UT_HEALTH_PROFILE_RISK_RETRY_CANCELLATION"
+        ]
+      ],
+      "status": "blocked"
+    },
+    "NourishUITests/NourishUITests.swift": {
+      "methods": 114,
+      "distinctBodies": 9,
+      "duplicateGroups": [
+        [
+          "test_ui_UIT_W1_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_ui_UIT_W1_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_ui_UIT_W1_PAGE_INDICATOR_BOUNDARY",
+          "test_ui_UIT_W1_PAGE_INDICATOR_DATA_CHANGE",
+          "test_ui_UIT_W2_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_ui_UIT_W2_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_ui_UIT_W2_PAGE_INDICATOR_BOUNDARY",
+          "test_ui_UIT_W2_PAGE_INDICATOR_DATA_CHANGE",
+          "test_ui_UIT_W3_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_ui_UIT_W3_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_ui_UIT_W3_PAGE_INDICATOR_BOUNDARY",
+          "test_ui_UIT_W3_PAGE_INDICATOR_DATA_CHANGE"
+        ],
+        [
+          "test_ui_UIT_YOUR_NEEDS_BASE_RENDER",
+          "test_ui_UIT_YOUR_NEEDS_BASE_NAV",
+          "test_ui_UIT_YOUR_DAY_BASE_RENDER",
+          "test_ui_UIT_YOUR_DAY_BASE_NAV",
+          "test_ui_UIT_YOUR_GUIDE_BASE_RENDER",
+          "test_ui_UIT_YOUR_GUIDE_BASE_NAV"
+        ],
+        [
+          "test_ui_UIT_ROUTINE_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_ui_UIT_ROUTINE_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_ui_UIT_ROUTINE_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_ROUTINE_PULL_REFRESH_CANCELLATION",
+          "test_ui_UIT_ROUTINE_PULL_REFRESH_PAGINATION_RESET",
+          "test_ui_UIT_TODAYS_ROUTINE_BASE_RENDER",
+          "test_ui_UIT_TODAYS_ROUTINE_BASE_NAV",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_LOADING",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_EMPTY",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_TIMEOUT",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_NETWORK_ERROR",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_UNAUTHORIZED",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_MALFORMED_RESPONSE",
+          "test_ui_UIT_TODAYS_ROUTINE_RISK_RETRY_CANCELLATION",
+          "test_ui_br_allergy_engine_verify",
+          "test_ui_br_macro_dashboard_verify"
+        ],
+        [
+          "test_ui_UIT_PLAN_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_ui_UIT_PLAN_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_ui_UIT_PLAN_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_PLAN_REF_PULL_REFRESH_CANCELLATION",
+          "test_ui_UIT_PLAN_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_BASE_RENDER",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_BASE_NAV",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_LOADING",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_EMPTY",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_TIMEOUT",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_NETWORK_ERROR",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_UNAUTHORIZED",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_MALFORMED_RESPONSE",
+          "test_ui_UIT_WEEKLY_MEAL_PLAN_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_ui_UIT_PLAN_LM_LOAD_MORE_APPEND_DEDUPLICATE",
+          "test_ui_UIT_PLAN_LM_LOAD_MORE_END_OF_LIST",
+          "test_ui_UIT_PLAN_LM_LOAD_MORE_FAILURE_RETRY_SAME_CURSOR",
+          "test_ui_UIT_PLAN_LM_LOAD_MORE_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_PLAN_LM_LOAD_MORE_STALE_RESPONSE_AFTER_REFRESH"
+        ],
+        [
+          "test_ui_UIT_MEAL_SL_IMAGE_SLIDER_ZERO_ONE_MANY",
+          "test_ui_UIT_MEAL_SL_IMAGE_SLIDER_SWIPE_NEXT_BACK",
+          "test_ui_UIT_MEAL_SL_IMAGE_SLIDER_BOUNDARY",
+          "test_ui_UIT_MEAL_SL_IMAGE_SLIDER_MEDIA_FAILURE",
+          "test_ui_UIT_MEAL_SL_IMAGE_SLIDER_REPLACEMENT_RESET",
+          "test_ui_UIT_MEAL_PI_PAGE_INDICATOR_COUNT_AND_SELECTION",
+          "test_ui_UIT_MEAL_PI_PAGE_INDICATOR_SELECTION_SYNC",
+          "test_ui_UIT_MEAL_PI_PAGE_INDICATOR_BOUNDARY",
+          "test_ui_UIT_MEAL_PI_PAGE_INDICATOR_DATA_CHANGE",
+          "test_ui_UIT_MEAL_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_ui_UIT_MEAL_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_ui_UIT_MEAL_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_MEAL_REF_PULL_REFRESH_CANCELLATION",
+          "test_ui_UIT_MEAL_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_ui_UIT_MEAL_DETAILS_BASE_RENDER",
+          "test_ui_UIT_MEAL_DETAILS_BASE_NAV",
+          "test_ui_UIT_MEAL_DETAILS_RISK_LOADING",
+          "test_ui_UIT_MEAL_DETAILS_RISK_EMPTY",
+          "test_ui_UIT_MEAL_DETAILS_RISK_TIMEOUT",
+          "test_ui_UIT_MEAL_DETAILS_RISK_NETWORK_ERROR",
+          "test_ui_UIT_MEAL_DETAILS_RISK_UNAUTHORIZED",
+          "test_ui_UIT_MEAL_DETAILS_RISK_MALFORMED_RESPONSE",
+          "test_ui_UIT_MEAL_DETAILS_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_ui_UIT_MEAL_FAV_LIKE_UNLIKE_TOGGLE_ROUNDTRIP",
+          "test_ui_UIT_MEAL_FAV_LIKE_UNLIKE_RAPID_TAPS",
+          "test_ui_UIT_MEAL_FAV_LIKE_UNLIKE_MUTATION_FAILURE",
+          "test_ui_UIT_MEAL_FAV_LIKE_UNLIKE_RELOAD_PERSISTENCE",
+          "test_ui_UIT_MEAL_FAV_LIKE_UNLIKE_ACCOUNT_ISOLATION"
+        ],
+        [
+          "test_ui_UIT_AI_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_ui_UIT_AI_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_ui_UIT_AI_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_AI_REF_PULL_REFRESH_CANCELLATION",
+          "test_ui_UIT_AI_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_ui_UIT_AI_LM_LOAD_MORE_APPEND_DEDUPLICATE",
+          "test_ui_UIT_AI_LM_LOAD_MORE_END_OF_LIST",
+          "test_ui_UIT_AI_LM_LOAD_MORE_FAILURE_RETRY_SAME_CURSOR",
+          "test_ui_UIT_AI_LM_LOAD_MORE_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_AI_LM_LOAD_MORE_STALE_RESPONSE_AFTER_REFRESH",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_BASE_RENDER",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_BASE_NAV",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_LOADING",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_EMPTY",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_TIMEOUT",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_NETWORK_ERROR",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_UNAUTHORIZED",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_MALFORMED_RESPONSE",
+          "test_ui_UIT_AI_NUTRITION_GUIDE_RISK_RETRY_CANCELLATION"
+        ],
+        [
+          "test_ui_UIT_PROFILE_REF_PULL_REFRESH_SUCCESS_REPLACEMENT",
+          "test_ui_UIT_PROFILE_REF_PULL_REFRESH_FAILURE_RETAINS_DATA",
+          "test_ui_UIT_PROFILE_REF_PULL_REFRESH_OVERLAP_DEDUPLICATION",
+          "test_ui_UIT_PROFILE_REF_PULL_REFRESH_CANCELLATION",
+          "test_ui_UIT_PROFILE_REF_PULL_REFRESH_PAGINATION_RESET",
+          "test_ui_UIT_HEALTH_PROFILE_BASE_RENDER",
+          "test_ui_UIT_HEALTH_PROFILE_BASE_NAV",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_LOADING",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_EMPTY",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_TIMEOUT",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_NETWORK_ERROR",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_UNAUTHORIZED",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_MALFORMED_RESPONSE",
+          "test_ui_UIT_HEALTH_PROFILE_RISK_RETRY_CANCELLATION"
+        ]
+      ],
+      "status": "blocked"
+    }
+  },
+  "baselineVersion": "0.5.0-rc.9",
+  "candidateVersion": "0.5.0-rc.10",
+  "sourceQualityRegression": {
+    "NourishTests/NourishUnitTests.swift": {
+      "before": "static-source-check-passed",
+      "after": "blocked"
+    },
+    "NourishUITests/NourishUITests.swift": {
+      "before": "static-source-check-passed",
+      "after": "blocked"
+    }
+  },
+  "visualEvidence": [
+    {
+      "screenId": "SCR-C3591715F32C22F2",
+      "referencePath": "design-evidence/views/2-2530.png",
+      "actualPath": "evidence/visual-SCR-C3591715F32C22F2/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-7F0A270A1DEC95C3",
+      "referencePath": "design-evidence/views/2-2620.png",
+      "actualPath": "evidence/visual-SCR-7F0A270A1DEC95C3/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-D53561554234070F",
+      "referencePath": "design-evidence/views/2-2752.png",
+      "actualPath": "evidence/visual-SCR-D53561554234070F/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-77177CFE99DA915A",
+      "referencePath": "design-evidence/views/2-2897.png",
+      "actualPath": "evidence/visual-SCR-77177CFE99DA915A/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-A09E097A406139C7",
+      "referencePath": "design-evidence/views/2-3021.png",
+      "actualPath": "evidence/visual-SCR-A09E097A406139C7/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-9A3E0783D36575D0",
+      "referencePath": "design-evidence/views/6-1017.png",
+      "actualPath": "evidence/visual-SCR-9A3E0783D36575D0/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-4619E38922E0FC26",
+      "referencePath": "design-evidence/views/6-1074.png",
+      "actualPath": "evidence/visual-SCR-4619E38922E0FC26/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    },
+    {
+      "screenId": "SCR-21F0AB537AF1FE5E",
+      "referencePath": "design-evidence/views/6-1135.png",
+      "actualPath": "evidence/visual-SCR-21F0AB537AF1FE5E/actual.png",
+      "sameBytes": true,
+      "claimedMismatchFraction": 0.0
+    }
+  ],
+  "sourceBehaviorFindings": [
+    {
+      "id": "Nourish/Sources/ViewModels/AIGuideViewModel.swift:70:simulated-pagination",
+      "path": "Nourish/Sources/ViewModels/AIGuideViewModel.swift",
+      "line": 70,
+      "rule": "simulated-pagination",
+      "severity": "blocker",
+      "message": "Pagination sleeps and mutates local data without a data-source request; use the approved cursor/API contract."
+    },
+    {
+      "id": "Nourish/Sources/ViewModels/AIGuideViewModel.swift:81:local-domain-response",
+      "path": "Nourish/Sources/ViewModels/AIGuideViewModel.swift",
+      "line": 81,
+      "rule": "local-domain-response",
+      "severity": "review",
+      "message": "A local non-user message needs an approved response-provider contract; canned replies cannot qualify an actual AI/backend integration."
+    },
+    {
+      "id": "Nourish/Sources/ViewModels/WeeklyMealPlanViewModel.swift:48:simulated-pagination",
+      "path": "Nourish/Sources/ViewModels/WeeklyMealPlanViewModel.swift",
+      "line": 48,
+      "rule": "simulated-pagination",
+      "severity": "blocker",
+      "message": "Pagination sleeps and mutates local data without a data-source request; use the approved cursor/API contract."
+    }
+  ],
+  "screenSourceNodes": {
+    "SCR-C3591715F32C22F2": 95,
+    "SCR-7F0A270A1DEC95C3": 117,
+    "SCR-D53561554234070F": 138,
+    "SCR-77177CFE99DA915A": 143,
+    "SCR-A09E097A406139C7": 120,
+    "SCR-9A3E0783D36575D0": 60,
+    "SCR-4619E38922E0FC26": 64,
+    "SCR-21F0AB537AF1FE5E": 52
+  },
+  "screenSpecifiedComponents": {
+    "SCR-9A3E0783D36575D0": 5,
+    "SCR-4619E38922E0FC26": 5,
+    "SCR-21F0AB537AF1FE5E": 5,
+    "SCR-7F0A270A1DEC95C3": 6,
+    "SCR-D53561554234070F": 6,
+    "SCR-77177CFE99DA915A": 8,
+    "SCR-A09E097A406139C7": 7,
+    "SCR-C3591715F32C22F2": 5
+  },
+  "providedCapturesHaveMatchingPointViewport": false,
+  "productionReady": false
+}

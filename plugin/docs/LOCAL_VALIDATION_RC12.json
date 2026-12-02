@@ -1,0 +1,47 @@
+{
+  "version": "0.5.0-rc.12",
+  "productionReady": false,
+  "milestone": "runtime-architecture-foundation",
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-structure-and-schemas",
+      "status": "passed"
+    },
+    {
+      "check": "example-contracts",
+      "status": "passed"
+    },
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 343,
+      "baselineTestCount": 303,
+      "evidence": "Recorded local unittest execution: Ran 343 tests in 9.409s; OK; includes offline Flutter fixtures, not native app evidence"
+    },
+    {
+      "check": "live-flutter-sdk-device-preflight",
+      "status": "blocked",
+      "reason": "Flutter/Dart/ADB not on PATH; no Flutter app/device execution performed; Xcode 26.2 available"
+    },
+    {
+      "check": "flutter-story-build-device-visual-gates",
+      "status": "not-implemented",
+      "reason": "Experimental host tools only; workflowEnabled=false"
+    },
+    {
+      "check": "codex-manual-cli-entry",
+      "status": "passed",
+      "reason": "CLI discovery and blocked preflight executed in current Codex session; not host installation or connector qualification"
+    },
+    {
+      "check": "live-host-reviewer-MCP-Jira-GitHub-sequential-acceptance",
+      "status": "not-run"
+    },
+    {
+      "check": "repaired-native-reference-app",
+      "status": "not-run"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC11.json"
+}

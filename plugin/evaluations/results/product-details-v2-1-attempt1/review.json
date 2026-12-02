@@ -1,0 +1,32 @@
+{
+  "reviewer": "product-details-reviewer",
+  "artifactHashes": {
+    "result.json": "39b5dbc4380d4affaab0940a2448d44eb08ae2c2921e4468d9324c46e7bdb76a",
+    "story.md": "f14d9b606fdfed290bea7440a84f7f9a218691522bd12a41d83b272b751e9fcc"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "PD-hero preserves source 2:4326 bounds 342\u00d7275 and 2x/3x photo references; PD-nutrition preserves nested 2:4358\u20132:4374 geometry; screen-relative boxes explicitly derived. Eight flows are unknown and UT-PD-002\u2013005 explicitly proposed; no runtime execution claimed."
+    },
+    "component-detail": {
+      "status": "failed",
+      "evidence": "PD-navigation omits 2:4321 Fresh from the farm entirely; PD-quantity omits numeric text node 2:4348 and its typography/geometry; PD-sizes omits 2:4351 Choose your size. Their copy arrays are empty in both JSON and story. Other major regions have useful nested geometry."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-PD-002 gives concrete lower/upper boundary assertions; UT-PD-004 gives request counts for timeout/retry; UI-PD-NEG gives zero-callback assertions. However UI-PD-NAVIGATION, UI-PD-QUANTITY and UI-PD-SIZES only compare listed copy/components, whose specifications omit 2:4321, 2:4348 and 2:4351; full visible anatomy cannot be verified by these cases."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "All eight controls PD-back/favorite/minus/plus/size500/size1000/cart/buy have unknown destinations, guards and backBehavior; gallery/farm/rating ambiguities are batched questions, not invented routing."
+    },
+    "usability": {
+      "status": "failed",
+      "evidence": "Story PD-navigation says Copy: (none), losing Fresh from the farm (2:4321); PD-sizes says Copy: (none), losing Choose your size (2:4351). UT-PD-001 mentions quantity 1 but PD-quantity lacks node 2:4348 specification. Developer must recover visible copy and text styling from source."
+    }
+  },
+  "blockers": [
+    "Specify missing header title 2:4321, quantity value 2:4348 and size heading 2:4351 with exact copy, nested geometry and typography, and cover them in UI assertions."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": "0.5.0-rc.21",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "plugin-only requirement/native/visual audit, schema, CLI, docs and regression changes",
+  "pythonRegressionTests": 472,
+  "newOfflineProtocolTests": 37,
+  "allSixInteractionFamiliesMappingProtocol": "passed-synthetic-offline",
+  "newLiveFlutterOrFigmaAcceptance": false,
+  "priorRc20NativeReceiptReread": "passed (two scenarios, three captures; not new execution)",
+  "referenceSourceFilesPreserved": 19,
+  "previousValidation": "LOCAL_VALIDATION_RC20.json",
+  "limitations": [
+    "Authored test semantics need independent review",
+    "Native mappings do not establish durable/provider/permission effects",
+    "Visual thresholds never grant independent acceptance",
+    "Static/navigation/other SRS cases outside the six-interaction adapter remain gaps",
+    "Full Flutter lifecycle and production gates remain disabled"
+  ]
+}

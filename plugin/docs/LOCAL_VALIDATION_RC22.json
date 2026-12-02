@@ -1,0 +1,26 @@
+{
+  "version": "0.5.0-rc.22",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "visualAcceptance": false,
+  "scope": "plugin-only input audit and real-design visual gap handling; isolated existing-app trial",
+  "pythonRegressionTests": 494,
+  "newOfflineProtocolTests": 22,
+  "actualHostCases": 43,
+  "actualNativeScenarios": 4,
+  "actualNativeCaptures": 18,
+  "nativeSetupTeardownCounted": false,
+  "importedScreenCount": 8,
+  "comparedScreenCount": 3,
+  "blockedViewportScreenCount": 5,
+  "visualComparisonStatus": "visual-mismatch-or-source-gap",
+  "requirementClosureStatus": "blocked: current Flutter behavior packet missing",
+  "referenceSourceFilesPreserved": 19,
+  "previousValidation": "LOCAL_VALIDATION_RC21.json",
+  "limitations": [
+    "Source-root reference composition is an explicit diagnostic candidate, not approval",
+    "Strict pixel mismatch is not an accuracy percentage; overlapping regions are not additive",
+    "Long-frame scroll/state references and current requirement-to-case mapping are unresolved",
+    "No independent visual/semantic review, backend effect, cold-process or full delivery acceptance"
+  ]
+}

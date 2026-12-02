@@ -1,0 +1,1 @@
+{"schemaVersion":"1.0","cases":[{"name":"counter responds to a native tap","captures":["counter-one"]},{"name":"like can be selected and cleared","captures":["liked","unliked"]}]}

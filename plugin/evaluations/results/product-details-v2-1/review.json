@@ -1,0 +1,30 @@
+{
+  "reviewer": "product-repair-reviewer",
+  "artifactHashes": {
+    "result.json": "3490a7e4b8dfa8de2ddc033289b5ccee52c44b94a841aefd072a0ec5a7c5e3c9",
+    "story.md": "cdf4ef8420671a287b93704a3c03f086b85b3226dcee685cb176135da07e88f5"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Passed against supplied design.json and directly inspected design.png. All 100 source nodes are covered; node absoluteBox, exported appearance and copy entries match source. PD-hero preserves 342×275 photograph/radius12 and 2x/3x paths; PD-navigation preserves 2:4321 Fresh from the farm; PD-quantity preserves 2:4348 value 1; derived origin subtraction is labeled. Runtime and resource availability are explicitly unverified."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "PD-status, PD-navigation/back/favorite, PD-hero/organic/pagination, PD-introduction, PD-price/quantity/minus/plus, PD-sizes/size500/size1000, PD-nutrition, PD-harvest, PD-delivery, PD-purchase/cart/buy/total and PD-home cover complete visible anatomy. Internal nodes include per-node geometry and typography; accessibility is explicitly proposed. Grouped gallery/price/purchase wrappers preserve their geometry rather than disappearing into root."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "42 distinct caseIds with valid component references. UT-PD-001 gives exact initial price, size and footer oracle; UT-PD-002 asserts quantity 1→2, $9.00 and lower/upper rejection; UT-PD-004 asserts request count1 then2 on error/retry; UT-PD-005 checks cancellation and zero late updates. UI-PD-NAVIGATION/QUANTITY/SIZES have explicit node geometry/copy/typography oracles; other render cases resolve exact oracle through their linked component records. UI-PD-NEG/A11Y/RESP add negative action counts, focus/target and reachability assertions. Runtime policies are proposed; route cases honestly deferred. No executed result claimed."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Eight independently specified control flows (PD-back, PD-favorite, PD-minus, PD-plus, PD-size500, PD-size1000, PD-cart, PD-buy) retain unknown destination/guard/backBehavior. PD-pagination is an indicator with interaction explicitly questioned rather than approved. Ten batched questions cover routing, favorite, gallery, quantity, size, purchase/API, data and viewport contracts absent from source."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md reproduces every caseId and expectedResult from JSON and clearly separates draft evidence, proposals and execution limits. UI-PD-NAVIGATION/QUANTITY/SIZES make header/value/size geometry usable without guessing. PD-cart and PD-buy share generic Button names but exact copy and IDs disambiguate them. Production resources, routing and actual app fidelity remain explicitly unresolved; these do not block this draft-analysis review."
+    }
+  },
+  "blockers": []
+}

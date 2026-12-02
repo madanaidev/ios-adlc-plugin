@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "links": [
+    {
+      "requirementId": "FR-HOME-001",
+      "figmaNodeIds": [
+        "1:2"
+      ],
+      "screenIds": [
+        "SCR-HOME-001"
+      ],
+      "jiraKeys": [],
+      "sourceFiles": [],
+      "testIds": [],
+      "buildEvidence": []
+    }
+  ]
+}

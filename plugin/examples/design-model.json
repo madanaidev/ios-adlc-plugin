@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "name": "Example"
+  },
+  "figma": {
+    "url": "https://www.figma.com/design/example",
+    "fileKey": "example"
+  },
+  "screens": [
+    {
+      "id": "SCR-HOME-001",
+      "figmaNodeId": "1:2",
+      "name": "Home",
+      "components": [],
+      "states": [
+        "default"
+      ],
+      "source": {
+        "kind": "observed",
+        "figmaNodeId": "1:2"
+      }
+    }
+  ],
+  "components": [],
+  "tokens": {},
+  "flows": [],
+  "openQuestions": [
+    "What should happen offline?"
+  ]
+}

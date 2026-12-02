@@ -1,0 +1,30 @@
+{
+  "reviewer": "welcome-v2-reviewer",
+  "artifactHashes": {
+    "result.json": "6d3f0118f956f9e65f77513af143193949d15ca83ac45feb2d08034f5f3653fc",
+    "story.md": "8474a6a6f3091c8dac0ebdcbbf8484da06c2138755d764e1552c85b49e121bf6"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "All34 source nodes represented across17 components with per-node original boxes/styles and explicitly derived local boxes. welcome.primary retains node2:3880 bounds/fill/radius and2:3881 exact Unicode label; welcome.scrim explicitly says #203b2a is canvas, not a proven gradient endpoint. No fabricated route/API/test-execution commitment."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "welcome.status retains nine source node boxes/layouts/resources; welcome.brand-group/icon/wordmark/tagline retain180x35 row/gap8 and34x34 sprout; welcome.badge retains16x16 sprout/gap7; welcome.primary includes label/19x19 arrow/vector; welcome.home preserves126x4 handle. Photo/scrim/copy/control/footer/system responsibilities and component accessibility proposals are explicit."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "UI-WEL-001 explicitly covers every listed component and exact exported copy/fonts/colors against source, plus key region geometry; UI-WEL-002 gives CTA colors, size, radius,19x19 arrow/vector-248/gap14. UT-WEL-003/004 check one intent/zero repeated transitions,UT-WEL-005 cross-action race,UT-WEL-006 cancellation/failure/retry. UI-WEL-003 negative hit regions and004/005 semantic order,44x44/no clipping have concrete proposed oracles. UI-WEL-006/007 cover both actions,repetition/recovery. Scope is draft; no fake execution results. Broad UI-WEL-001 would benefit from separate per-region numeric assertions but remains traceable to detailed component oracles."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Both2:3880 and2:3883 have unknown destination/guard/backBehavior and source evidence. Eight batched questions address routes, hit area,crop/scrim,devices/locales/fonts/accessibility,networking/lifecycle and launch precedence; frame name Splash is explicitly not treated as launch evidence."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md preserves component-level per-node JSON, exact copy/resource refs, AC-WEL-01..17 component/test mapping and matching unit/UI specifications. Dependencies,proposed callbacks and unresolved implementation contracts are separate; no material contradiction with result.json found."
+    }
+  },
+  "blockers": []
+}

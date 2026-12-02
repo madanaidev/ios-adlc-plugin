@@ -1,0 +1,30 @@
+{
+  "status": "blocked",
+  "samplesChecked": 6,
+  "errors": [
+    "Product[0].imageName: required JSON key imageName missing/null",
+    "Product[0].isFeatured: required JSON key isFeatured missing/null",
+    "Product[0].isOrganic: required JSON key isOrganic missing/null",
+    "Product[1].imageName: required JSON key imageName missing/null",
+    "Product[1].isFeatured: required JSON key isFeatured missing/null",
+    "Product[1].isOrganic: required JSON key isOrganic missing/null",
+    "Product[2].imageName: required JSON key imageName missing/null",
+    "Product[2].isFeatured: required JSON key isFeatured missing/null",
+    "Product[2].isOrganic: required JSON key isOrganic missing/null",
+    "Product[3].imageName: required JSON key imageName missing/null",
+    "Product[3].isFeatured: required JSON key isFeatured missing/null",
+    "Product[3].isOrganic: required JSON key isOrganic missing/null",
+    "Product[4].imageName: required JSON key imageName missing/null",
+    "Product[4].isFeatured: required JSON key isFeatured missing/null",
+    "Product[4].isOrganic: required JSON key isOrganic missing/null",
+    "Product[5].imageName: required JSON key imageName missing/null",
+    "Product[5].isFeatured: required JSON key isFeatured missing/null",
+    "Product[5].isOrganic: required JSON key isOrganic missing/null"
+  ],
+  "nativeChecksRequired": [],
+  "limitation": "Static supported DTO inspection only; run native JSONDecoder, runtime image/font lookup and real UI tests before acceptance",
+  "inputHashes": {
+    "original-models.swift": "1be09461a01b6bed255ade7fa1a66a6541c51892f3c91f24db8e2c16fc405539",
+    "decoder-samples.json": "27a281a32898707e2e73d5bd7ce7da1272cf678ba9aa0acd102803ecfff61a2f"
+  }
+}

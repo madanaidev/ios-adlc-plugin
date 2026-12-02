@@ -1,0 +1,17 @@
+{
+  "version": "0.5.0-rc.20",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "plugin-only runner, templates, fixture, docs and regressions",
+  "pythonRegressionTests": 435,
+  "actualNativeScenarios": 2,
+  "actualNativeCaptures": 3,
+  "nativeReceiptAudit": "passed",
+  "referenceSourceFilesPreserved": 19,
+  "previousValidation": "LOCAL_VALIDATION_RC19.json",
+  "limitations": [
+    "Local consistency evidence, not CI attestation",
+    "No Figma visual, backend, cold relaunch or production acceptance",
+    "Native evidence not yet mapped to behavior requirement closure"
+  ]
+}

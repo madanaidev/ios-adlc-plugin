@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "scope": {
+      "const": "archived-local-flutter-evidence"
+    },
+    "receiptScope": {
+      "enum": [
+        "experimental-host-tests",
+        "experimental-ios-simulator-tests"
+      ]
+    },
+    "recordedRepository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pluginVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceFiles": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "sourceArchiveSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "receiptSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidenceFiles": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "newExecution": {
+      "const": false
+    },
+    "currentCheckoutVerified": {
+      "const": false
+    },
+    "visualAcceptance": {
+      "const": false
+    },
+    "lifecycleAcceptance": {
+      "const": false
+    },
+    "productionReady": {
+      "const": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "scope",
+    "receiptScope",
+    "recordedRepository",
+    "pluginVersion",
+    "sourceFiles",
+    "sourceArchiveSha256",
+    "receiptSha256",
+    "evidenceFiles",
+    "newExecution",
+    "currentCheckoutVerified",
+    "visualAcceptance",
+    "lifecycleAcceptance",
+    "productionReady"
+  ]
+}

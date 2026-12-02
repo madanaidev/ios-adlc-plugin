@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "jira": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "github": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "allowedActions": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "jira.create",
+          "jira.update",
+          "github.create"
+        ]
+      }
+    }
+  },
+  "required": [
+    "jira",
+    "github",
+    "allowedActions"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

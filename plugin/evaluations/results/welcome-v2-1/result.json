@@ -1,0 +1,2135 @@
+{
+  "screenName": "Welcome (exported root name: Splash)",
+  "nodeId": "2:3859",
+  "components": [
+    {
+      "id": "WELCOME-2-3859",
+      "nodeIds": [
+        "2:3859"
+      ],
+      "name": "Splash",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "fills": [
+          {
+            "hex": "#203b2a",
+            "opacity": 1
+          }
+        ]
+      },
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3860",
+      "nodeIds": [
+        "2:3860"
+      ],
+      "name": "Farm harvest",
+      "role": "rectangle",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "screenshotObservation": "Grower carrying a crate of produce in a garden; fills entire reference viewport.",
+        "crop": "Exact crop/scale mode unavailable; aspect-fill is proposed, not exported."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/farm-harvest@2x.png",
+        "assets/farm-harvest@3x.png"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3861",
+      "nodeIds": [
+        "2:3861"
+      ],
+      "name": "Photo scrim",
+      "role": "rectangle",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "screenshotObservation": "Transparent-looking upper photo becomes dark green toward lower screen.",
+        "unknown": "Gradient stops, opacity, fill type and colors not exported; do not estimate as exact tokens."
+      },
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3862",
+      "nodeIds": [
+        "2:3862"
+      ],
+      "name": "Status bar",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 50
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3863",
+      "nodeIds": [
+        "2:3863"
+      ],
+      "name": "Time",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -171,
+          "y": -433.5,
+          "w": 30,
+          "h": 17
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 24,
+          "y": 16.5,
+          "w": 30,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "size": 14,
+          "weight": 600,
+          "lineHeight": "auto",
+          "letterSpacing": 0,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#faf8f1",
+          "opacity": 1
+        }
+      },
+      "copy": "9:41",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3864",
+      "nodeIds": [
+        "2:3864"
+      ],
+      "name": "Device status",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": 102,
+          "y": -433.5,
+          "w": 69,
+          "h": 17
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 5,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedLocalBox": {
+          "x": 297,
+          "y": 16.5,
+          "w": 69,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4516",
+      "nodeIds": [
+        "2:4516"
+      ],
+      "name": "ios-signal",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": 102,
+          "y": -433.5,
+          "w": 17,
+          "h": 17
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 297,
+          "y": 16.5,
+          "w": 17,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4517",
+      "nodeIds": [
+        "2:4517"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": 102,
+          "y": -429.77191162109375,
+          "w": 16.31999969482422,
+          "h": 10.393799781799316
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 297,
+          "y": 20.22808837890625,
+          "w": 16.31999969482422,
+          "h": 10.393799781799316
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-238.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4519",
+      "nodeIds": [
+        "2:4519"
+      ],
+      "name": "ios-wifi-signal",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": 124,
+          "y": -433.5,
+          "w": 17,
+          "h": 17
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 319,
+          "y": 16.5,
+          "w": 17,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4520",
+      "nodeIds": [
+        "2:4520"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": 124.8499984741211,
+          "y": -430.6643981933594,
+          "w": 14.570448875427246,
+          "h": 10.479022979736328
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 319.8499984741211,
+          "y": 19.335601806640625,
+          "w": 14.570448875427246,
+          "h": 10.479022979736328
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-240.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4522",
+      "nodeIds": [
+        "2:4522"
+      ],
+      "name": "ios-battery-full",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": 146,
+          "y": -433.5,
+          "w": 25,
+          "h": 17
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 341,
+          "y": 16.5,
+          "w": 25,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4523",
+      "nodeIds": [
+        "2:4523"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": 146,
+          "y": -430.1000061035156,
+          "w": 24.400089263916016,
+          "h": 11.050000190734863
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 341,
+          "y": 19.899993896484375,
+          "w": 24.400089263916016,
+          "h": 11.050000190734863
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-242.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3868",
+      "nodeIds": [
+        "2:3868"
+      ],
+      "name": "Welcome",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": -400,
+          "w": 390,
+          "h": 820
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 26,
+            "r": 28,
+            "b": 14,
+            "l": 28
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 820
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3869",
+      "nodeIds": [
+        "2:3869"
+      ],
+      "name": "Brand lockup",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": -374,
+          "w": 334,
+          "h": 57
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 10,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 76,
+          "w": 334,
+          "h": 57
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3870",
+      "nodeIds": [
+        "2:3870"
+      ],
+      "name": "Brand",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -90,
+          "y": -374,
+          "w": 180,
+          "h": 35
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedLocalBox": {
+          "x": 105,
+          "y": 76,
+          "w": 180,
+          "h": 35
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4525",
+      "nodeIds": [
+        "2:4525"
+      ],
+      "name": "sprout",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -90,
+          "y": -373.5,
+          "w": 34,
+          "h": 34
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 105,
+          "y": 76.5,
+          "w": 34,
+          "h": 34
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4526",
+      "nodeIds": [
+        "2:4526"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": -84.33219909667969,
+          "y": -369.25,
+          "w": 22.664400100708008,
+          "h": 25.5
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 110.66780090332031,
+          "y": 80.75,
+          "w": 22.664400100708008,
+          "h": 25.5
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-244.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3872",
+      "nodeIds": [
+        "2:3872"
+      ],
+      "name": "Wordmark",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -48,
+          "y": -374,
+          "w": 138,
+          "h": 35
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 147,
+          "y": 76,
+          "w": 138,
+          "h": 35
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Lora",
+          "style": "SemiBold",
+          "size": 27,
+          "weight": 600,
+          "lineHeight": "auto",
+          "letterSpacing": -0.699999988079071,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#faf8f1",
+          "opacity": 1
+        }
+      },
+      "copy": "field & folk",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3873",
+      "nodeIds": [
+        "2:3873"
+      ],
+      "name": "Brand promise",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -83,
+          "y": -329,
+          "w": 166,
+          "h": 12
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 112,
+          "y": 121,
+          "w": 166,
+          "h": 12
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Medium",
+          "size": 10,
+          "weight": 500,
+          "lineHeight": "auto",
+          "letterSpacing": 2.5,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#faf8f1",
+          "opacity": 1
+        }
+      },
+      "copy": "GOOD FOOD. ROOTED IN NATURE.",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3874",
+      "nodeIds": [
+        "2:3874"
+      ],
+      "name": "Welcome message",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 61,
+          "w": 334,
+          "h": 345
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 22,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 511,
+          "w": 334,
+          "h": 345
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3875",
+      "nodeIds": [
+        "2:3875"
+      ],
+      "name": "Harvest badge",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 61,
+          "w": 211,
+          "h": 16
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 7,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 511,
+          "w": 211,
+          "h": 16
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4528",
+      "nodeIds": [
+        "2:4528"
+      ],
+      "name": "sprout",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 61,
+          "w": 16,
+          "h": 16
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 511,
+          "w": 16,
+          "h": 16
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4529",
+      "nodeIds": [
+        "2:4529"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": -164.33279418945312,
+          "y": 63,
+          "w": 10.665599822998047,
+          "h": 12
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 30.667205810546875,
+          "y": 513,
+          "w": 10.665599822998047,
+          "h": 12
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-246.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3877",
+      "nodeIds": [
+        "2:3877"
+      ],
+      "name": "Overline",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -144,
+          "y": 62.5,
+          "w": 188,
+          "h": 13
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 51,
+          "y": 512.5,
+          "w": 188,
+          "h": 13
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "size": 11,
+          "weight": 600,
+          "lineHeight": "auto",
+          "letterSpacing": 1.5,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#e2e9dc",
+          "opacity": 1
+        }
+      },
+      "copy": "FROM OUR FARMS TO YOUR TABLE",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3878",
+      "nodeIds": [
+        "2:3878"
+      ],
+      "name": "Headline",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 99,
+          "w": 334,
+          "h": 94
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 549,
+          "w": 334,
+          "h": 94
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Lora",
+          "style": "Regular",
+          "size": 43,
+          "weight": 400,
+          "lineHeight": 47.30000102519989,
+          "letterSpacing": -1.2999999523162842,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#faf8f1",
+          "opacity": 1
+        }
+      },
+      "copy": "A little closer\nto the earth.",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3879",
+      "nodeIds": [
+        "2:3879"
+      ],
+      "name": "Description",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 215,
+          "w": 334,
+          "h": 44
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 665,
+          "w": 334,
+          "h": 44
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Regular",
+          "size": 14,
+          "weight": 400,
+          "lineHeight": 22.40000033378601,
+          "letterSpacing": 0,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#e2e9dc",
+          "opacity": 1
+        }
+      },
+      "copy": "Seasonal produce, honest growers, and a fresh start for your everyday.",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3880",
+      "nodeIds": [
+        "2:3880"
+      ],
+      "name": "Get started",
+      "role": "primary action",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 281,
+          "w": 334,
+          "h": 54
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 14,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 731,
+          "w": 334,
+          "h": 54
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "fills": [
+          {
+            "hex": "#faf8f1",
+            "opacity": 1
+          }
+        ],
+        "cornerRadius": 12
+      },
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose a single button with meaningful label and >=44pt target; suppress decorative child icon focus.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": true
+    },
+    {
+      "id": "WELCOME-2-3881",
+      "nodeIds": [
+        "2:3881"
+      ],
+      "name": "Label",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -108,
+          "y": 299.5,
+          "w": 183,
+          "h": 17
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 87,
+          "y": 749.5,
+          "w": 183,
+          "h": 17
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Semi Bold",
+          "size": 14,
+          "weight": 600,
+          "lineHeight": "auto",
+          "letterSpacing": 0,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "LEFT"
+        },
+        "color": {
+          "hex": "#315d3d",
+          "opacity": 1
+        }
+      },
+      "copy": "Let’s grow something good",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4531",
+      "nodeIds": [
+        "2:4531"
+      ],
+      "name": "arrow-right",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": 89,
+          "y": 298.5,
+          "w": 19,
+          "h": 19
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 284,
+          "y": 748.5,
+          "w": 19,
+          "h": 19
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-4532",
+      "nodeIds": [
+        "2:4532"
+      ],
+      "name": "Vector",
+      "role": "vector",
+      "layout": {
+        "sourceBox": {
+          "x": 92.95770263671875,
+          "y": 302.45770263671875,
+          "w": 11.084600448608398,
+          "h": 11.084600448608398
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 287.95770263671875,
+          "y": 752.4577026367188,
+          "w": 11.084600448608398,
+          "h": 11.084600448608398
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "unknown": "Vector path, stroke and fill unavailable; resource referenced but asset bytes not supplied."
+      },
+      "copy": null,
+      "resourceRefs": [
+        "assets/vector-248.svg"
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3883",
+      "nodeIds": [
+        "2:3883"
+      ],
+      "name": "Login prompt",
+      "role": "existing-member action affordance; interactive span unverified",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 357,
+          "w": 334,
+          "h": 15
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 807,
+          "w": 334,
+          "h": 15
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Regular",
+          "size": 12,
+          "weight": 400,
+          "lineHeight": "auto",
+          "letterSpacing": 0,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "CENTER"
+        },
+        "color": {
+          "hex": "#e2e9dc",
+          "opacity": 1
+        }
+      },
+      "copy": "Already part of the family?  Log in",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Expose a single button with meaningful label and >=44pt target; suppress decorative child icon focus.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": true
+    },
+    {
+      "id": "WELCOME-2-3884",
+      "nodeIds": [
+        "2:3884"
+      ],
+      "name": "Organic assurance",
+      "role": "text",
+      "layout": {
+        "sourceBox": {
+          "x": -167,
+          "y": 394,
+          "w": 334,
+          "h": 12
+        },
+        "sourceLayout": {},
+        "derivedLocalBox": {
+          "x": 28,
+          "y": 844,
+          "w": 334,
+          "h": 12
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "font": {
+          "family": "Inter",
+          "style": "Regular",
+          "size": 10,
+          "weight": 400,
+          "lineHeight": "auto",
+          "letterSpacing": 1,
+          "textCase": "ORIGINAL",
+          "textDecoration": "NONE",
+          "align": "CENTER"
+        },
+        "color": {
+          "hex": "#e2e9dc",
+          "opacity": 1
+        }
+      },
+      "copy": "100% ORGANIC  ·  ALWAYS SEASONAL",
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3885",
+      "nodeIds": [
+        "2:3885"
+      ],
+      "name": "Home indicator",
+      "role": "frame",
+      "layout": {
+        "sourceBox": {
+          "x": -195,
+          "y": 420,
+          "w": 390,
+          "h": 30
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 8,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MAX",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 0,
+          "y": 870,
+          "w": 390,
+          "h": 30
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {},
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    },
+    {
+      "id": "WELCOME-2-3886",
+      "nodeIds": [
+        "2:3886"
+      ],
+      "name": "Gesture handle",
+      "role": "rectangle",
+      "layout": {
+        "sourceBox": {
+          "x": -63,
+          "y": 438,
+          "w": 126,
+          "h": 4
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedLocalBox": {
+          "x": 132,
+          "y": 888,
+          "w": 126,
+          "h": 4
+        },
+        "derivation": "Local coordinates derived by subtracting root origin (-195,-450); units are exported design units, not verified runtime points."
+      },
+      "appearance": {
+        "fills": [
+          {
+            "hex": "#faf8f1",
+            "opacity": 1
+          }
+        ],
+        "cornerRadius": 100
+      },
+      "copy": null,
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata supplied.",
+        "proposed": "Treat layout/decoration as nonfocusable; expose meaningful text in visual reading order. Native system bars should retain system semantics.",
+        "status": "proposed; requires accessibility approval"
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Tap primary CTA “Let’s grow something good” (2:3880)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "design.json node 2:3880 and children 2:3881, 2:4531, 2:4532 show CTA affordance; design.png shows button. No prototype connection or user routing decision supplied."
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap “Log in” within login prompt (2:3883); exact hit region unresolved",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "design.json node 2:3883 contains “Already part of the family?  Log in”; design.png shows login affordance. No interaction metadata or prototype connection supplied."
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    }
+  ],
+  "questions": [
+    "What destinations, guards, authenticated entry rules and back behavior apply to each entry action?",
+    "Is only “Log in” interactive, or the full prompt, and what is its expanded hit region?",
+    "Can the referenced @2x/@3x photograph and SVG files plus exact crop/gradient tokens be supplied?",
+    "What supported device sizes, orientation, Dynamic Type, Display Zoom, languages and themes are approved?",
+    "Which VoiceOver grouping/order, labels, identifiers and contrast criteria are approved?",
+    "Are actions synchronous or asynchronous; what loading, disabled, cancellation, offline and error states are required?",
+    "Is this screen the initial launch destination, and should returning/reappearing reset transient state?",
+    "Are fonts licensed and available, and what fallback/font registration rules apply?"
+  ],
+  "unitCases": [
+    {
+      "caseId": "UT-WELCOME-001",
+      "title": "Preserve static content and tokens",
+      "preconditions": "Draft resource model seeded from design.json; no app implementation exists.",
+      "steps": [
+        "Read all seven marketing/action strings and status time from model.",
+        "Compare Unicode, explicit newline, font/color and button geometry to source."
+      ],
+      "expectedResults": [
+        "Strings match source verbatim, including curly apostrophe, headline newline, double spaces in login/footer and middle dot.",
+        "Primary CTA has 334×54 design-unit bounds, radius 12, #faf8f1 fill and #315d3d label; missing scrim values remain unknown."
+      ],
+      "componentIds": [
+        "WELCOME-2-3863",
+        "WELCOME-2-3872",
+        "WELCOME-2-3873",
+        "WELCOME-2-3877",
+        "WELCOME-2-3878",
+        "WELCOME-2-3879",
+        "WELCOME-2-3880",
+        "WELCOME-2-3881",
+        "WELCOME-2-3883",
+        "WELCOME-2-3884"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UT-WELCOME-002",
+      "title": "No fabricated routes in draft",
+      "preconditions": "Source contains no connections or approved product decisions.",
+      "steps": [
+        "Inspect action contracts for nodes 2:3880 and 2:3883."
+      ],
+      "expectedResults": [
+        "Both destinations, guards and back behavior remain unknown.",
+        "Neither onboarding, login screen nor home is asserted as an observed/approved destination."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880",
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UT-WELCOME-003",
+      "title": "primary intent dispatch — proposed",
+      "preconditions": "Injected spy intent handler; destination remains unresolved; decision needed on dispatch policy.",
+      "steps": [
+        "Reset spy count to 0.",
+        "Invoke action once."
+      ],
+      "expectedResults": [
+        "Proposed oracle: exactly one primary intent, zero opposite intents; no backend or analytics calls.",
+        "Actual destination requires a product decision and is not asserted here."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WELCOME-004",
+      "title": "primary repeat action suppression — proposed",
+      "preconditions": "Spy handler holds transition pending; proposed in-flight guard needs approval.",
+      "steps": [
+        "Invoke same action 10 times within 100 ms while pending.",
+        "Resolve transition and reset screen.",
+        "Invoke once again."
+      ],
+      "expectedResults": [
+        "Proposed oracle: count is 1 while pending, with no duplicate transitions.",
+        "After reset one new intent is accepted, cumulative count 2."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880"
+      ],
+      "categories": [
+        "rapid-tap",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WELCOME-005",
+      "title": "login intent dispatch — proposed",
+      "preconditions": "Injected spy intent handler; destination remains unresolved; decision needed on dispatch policy.",
+      "steps": [
+        "Reset spy count to 0.",
+        "Invoke action once."
+      ],
+      "expectedResults": [
+        "Proposed oracle: exactly one login intent, zero opposite intents; no backend or analytics calls.",
+        "Actual destination requires a product decision and is not asserted here."
+      ],
+      "componentIds": [
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WELCOME-006",
+      "title": "login repeat action suppression — proposed",
+      "preconditions": "Spy handler holds transition pending; proposed in-flight guard needs approval.",
+      "steps": [
+        "Invoke same action 10 times within 100 ms while pending.",
+        "Resolve transition and reset screen.",
+        "Invoke once again."
+      ],
+      "expectedResults": [
+        "Proposed oracle: count is 1 while pending, with no duplicate transitions.",
+        "After reset one new intent is accepted, cumulative count 2."
+      ],
+      "componentIds": [
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "rapid-tap",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WELCOME-007",
+      "title": "Failure/cancellation and retry — proposed",
+      "preconditions": "Both action handlers can be stubbed; asynchronous behavior and error presentation are undecided.",
+      "steps": [
+        "For each action inject failure, then cancellation.",
+        "Observe pending state and intent count.",
+        "Reset stub to success and retry once."
+      ],
+      "expectedResults": [
+        "Proposed oracle: pending state clears for both outcomes; no successful route emitted on failure/cancel.",
+        "Controls re-enable; retry emits exactly one intent; no stale transition or invented success state.",
+        "Error text and whether any network request occurs remain unknown."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880",
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "errors",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-WELCOME-008",
+      "title": "Reappearance does not auto-dispatch — proposed",
+      "preconditions": "Proposed lifecycle contract pending approval; spy counts start at zero.",
+      "steps": [
+        "Present screen, rerender five times, disappear and reappear."
+      ],
+      "expectedResults": [
+        "Proposed oracle: both action counts remain 0; no automatic route or analytics event is required.",
+        "Any authenticated launch override remains outside this draft."
+      ],
+      "componentIds": [
+        "WELCOME-2-3859",
+        "WELCOME-2-3880",
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "initial-state",
+        "lifecycle"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "UI-WELCOME-001",
+      "title": "Canvas, hero and scrim reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Full viewport 390×900; source base #203b2a; grower/crate photograph and lower dark-green scrim match supplied screenshot. Exact scrim/crop tokens remain unavailable.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3859",
+        "WELCOME-2-3860",
+        "WELCOME-2-3861"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-002",
+      "title": "System status region reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Top 50-unit band; time 9:41 at local (24,16.5); white cellular/Wi-Fi/battery shapes at right; status layout 24-unit horizontal padding.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3862",
+        "WELCOME-2-3863",
+        "WELCOME-2-3864",
+        "WELCOME-2-4516",
+        "WELCOME-2-4517",
+        "WELCOME-2-4519",
+        "WELCOME-2-4520",
+        "WELCOME-2-4522",
+        "WELCOME-2-4523"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-003",
+      "title": "Welcome and brand layout reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Welcome local (0,50,390,820), padding 26/28/14/28, vertical space-between. Brand lockup (28,76,334,57); 34×34 sprout + 8 gap + Lora 27/600 wordmark field & folk. Tagline GOOD FOOD. ROOTED IN NATURE., Inter 10/500, tracking 2.5, #faf8f1.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3868",
+        "WELCOME-2-3869",
+        "WELCOME-2-3870",
+        "WELCOME-2-4525",
+        "WELCOME-2-4526",
+        "WELCOME-2-3872",
+        "WELCOME-2-3873"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-004",
+      "title": "Lower message and badge reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Message local (28,511,334,345), vertical spacing 22. Badge 211×16, 16-unit sprout, 7 gap; FROM OUR FARMS TO YOUR TABLE, Inter 11/600, tracking 1.5, #e2e9dc.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3874",
+        "WELCOME-2-3875",
+        "WELCOME-2-4528",
+        "WELCOME-2-4529",
+        "WELCOME-2-3877"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-005",
+      "title": "Headline reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Exact two-line A little closer\\nto the earth.; local (28,549,334,94), Lora 43/400, line height 47.30000102519989, tracking -1.2999999523162842, #faf8f1.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3878"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-006",
+      "title": "Supporting description reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Seasonal produce, honest growers, and a fresh start for your everyday.; local (28,665,334,44), Inter 14/400, line height 22.40000033378601, #e2e9dc.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3879"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-007",
+      "title": "Primary CTA anatomy reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Button local (28,731,334,54), radius 12, cream #faf8f1; centered label Let’s grow something good, Inter 14/600, #315d3d; 14 gap and 19×19 arrow frame. No enabled/pressed/loading state evidenced.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880",
+        "WELCOME-2-3881",
+        "WELCOME-2-4531",
+        "WELCOME-2-4532"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-008",
+      "title": "Login and assurance reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Already part of the family?  Log in at (28,807,334,15), centered Inter 12/400. 100% ORGANIC  ·  ALWAYS SEASONAL at (28,844,334,12), Inter 10/400, tracking 1; both #e2e9dc.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3883",
+        "WELCOME-2-3884"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-009",
+      "title": "Home indicator reference rendering",
+      "preconditions": "Draft test specification; set reference viewport 390×900 and same photograph/state; app capture unavailable.",
+      "steps": [
+        "Present welcome directly using a deterministic fixture; do not assume app-launch routing.",
+        "Inspect region geometry, exact strings, fonts, colors and resource identity against raw nodes and screenshot."
+      ],
+      "expectedResults": [
+        "Bottom band local (0,870,390,30); handle (132,888,126,4), cream #faf8f1, radius 100, bottom inset 8. Runtime system handling is unresolved.",
+        "All node-specific geometry/style fields in components remain traceable; no fabricated missing tokens."
+      ],
+      "componentIds": [
+        "WELCOME-2-3885",
+        "WELCOME-2-3886"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-WELCOME-010",
+      "title": "Negative hit regions and tap boundaries — proposed",
+      "preconditions": "Approve login span and >=44pt target policy first; injected intent spy.",
+      "steps": [
+        "Tap photo center (195,350), footer (195,850) and non-link login prefix.",
+        "Tap primary center (195,758), then inside each edge after resetting.",
+        "Tap just outside CTA bounds at x=27 and x=363, y=758.",
+        "Tap approved login span once."
+      ],
+      "expectedResults": [
+        "Proposed oracle: noninteractive regions and outside CTA produce 0 intents.",
+        "Each inside primary tap produces exactly 1 primary intent and no login intent.",
+        "Login span emits exactly 1 login intent; prefix emits 0 only if link-only policy is approved."
+      ],
+      "componentIds": [
+        "WELCOME-2-3860",
+        "WELCOME-2-3880",
+        "WELCOME-2-3883",
+        "WELCOME-2-3884"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WELCOME-011",
+      "title": "VoiceOver semantic order — proposed",
+      "preconditions": "VoiceOver enabled; approval needed for semantic grouping and focus targets.",
+      "steps": [
+        "Swipe through all content from top.",
+        "Activate each entry action independently using spy handler."
+      ],
+      "expectedResults": [
+        "Proposed oracle: brand, tagline, badge, headline, description, primary, login, assurance read in that order.",
+        "Photo, scrim, duplicate icon children and layout frames do not receive independent focus.",
+        "Two meaningful button actions appear once each and each activation emits exactly 1 corresponding intent; targets at least 44×44pt."
+      ],
+      "componentIds": [
+        "WELCOME-2-3859",
+        "WELCOME-2-3860",
+        "WELCOME-2-3861",
+        "WELCOME-2-3862",
+        "WELCOME-2-3863",
+        "WELCOME-2-3864",
+        "WELCOME-2-4516",
+        "WELCOME-2-4517",
+        "WELCOME-2-4519",
+        "WELCOME-2-4520",
+        "WELCOME-2-4522",
+        "WELCOME-2-4523",
+        "WELCOME-2-3868",
+        "WELCOME-2-3869",
+        "WELCOME-2-3870",
+        "WELCOME-2-4525",
+        "WELCOME-2-4526",
+        "WELCOME-2-3872",
+        "WELCOME-2-3873",
+        "WELCOME-2-3874",
+        "WELCOME-2-3875",
+        "WELCOME-2-4528",
+        "WELCOME-2-4529",
+        "WELCOME-2-3877",
+        "WELCOME-2-3878",
+        "WELCOME-2-3879",
+        "WELCOME-2-3880",
+        "WELCOME-2-3881",
+        "WELCOME-2-4531",
+        "WELCOME-2-4532",
+        "WELCOME-2-3883",
+        "WELCOME-2-3884",
+        "WELCOME-2-3885",
+        "WELCOME-2-3886"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WELCOME-012",
+      "title": "Small/large device and enlarged text — proposed",
+      "preconditions": "Supported size/text matrix not approved; exploratory proposal 320×568 and 430×932, default and largest accessibility text.",
+      "steps": [
+        "Present each size/text combination.",
+        "Inspect status/home exclusions, text wrapping and action reachability; scroll if approved."
+      ],
+      "expectedResults": [
+        "Proposed oracle: zero text/control overlaps or clipping; both actions reachable; no distortion of photo.",
+        "Design margins maintained where feasible; any scroll/reflow change documented as derived and requires approval.",
+        "Only 390×900 has an observed reference; other sizes cannot be claimed pixel-matched."
+      ],
+      "componentIds": [
+        "WELCOME-2-3859",
+        "WELCOME-2-3860",
+        "WELCOME-2-3861",
+        "WELCOME-2-3862",
+        "WELCOME-2-3863",
+        "WELCOME-2-3864",
+        "WELCOME-2-4516",
+        "WELCOME-2-4517",
+        "WELCOME-2-4519",
+        "WELCOME-2-4520",
+        "WELCOME-2-4522",
+        "WELCOME-2-4523",
+        "WELCOME-2-3868",
+        "WELCOME-2-3869",
+        "WELCOME-2-3870",
+        "WELCOME-2-4525",
+        "WELCOME-2-4526",
+        "WELCOME-2-3872",
+        "WELCOME-2-3873",
+        "WELCOME-2-3874",
+        "WELCOME-2-3875",
+        "WELCOME-2-4528",
+        "WELCOME-2-4529",
+        "WELCOME-2-3877",
+        "WELCOME-2-3878",
+        "WELCOME-2-3879",
+        "WELCOME-2-3880",
+        "WELCOME-2-3881",
+        "WELCOME-2-4531",
+        "WELCOME-2-4532",
+        "WELCOME-2-3883",
+        "WELCOME-2-3884",
+        "WELCOME-2-3885",
+        "WELCOME-2-3886"
+      ],
+      "categories": [
+        "responsive",
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-WELCOME-013",
+      "title": "Action transitions and return — unresolved",
+      "preconditions": "No destinations/back behavior provided.",
+      "steps": [
+        "Review flow entries before implementing transitions.",
+        "After destination/back decision, specify route IDs and return fixture before execution."
+      ],
+      "expectedResults": [
+        "Both entry actions have explicit unknown flows.",
+        "No runtime route/back assertion can pass until the decision is supplied; no onboarding/login/home inference from example."
+      ],
+      "componentIds": [
+        "WELCOME-2-3880",
+        "WELCOME-2-3883"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    }
+  ],
+  "sourceEvidence": {
+    "page": "Page 1",
+    "paths": [
+      "evaluations/tasks/welcome/design.json",
+      "evaluations/tasks/welcome/design.png"
+    ],
+    "sha256": {
+      "design.json": "d6b4c5789ce0d151e332e13a2b6a059d3ba5d3e91e9997fecc92e99b5c62ba4e",
+      "design.png": "028781d140910aec89b417c7f619950c9910b9f5209ffe21f09568085be7a0f3"
+    }
+  },
+  "toolAccessLimits": [
+    "Inspected supplied PNG through view_image and parsed local node export; no authenticated Figma/prototype/API connector was used.",
+    "Referenced asset bytes/font files absent from supplied task evidence; no asset extraction or resource identity verification beyond paths.",
+    "No application source modification, remote Jira writes, workflow transactions or shared phase changes. Parent provided no scoped live run manifest.",
+    "No simulator/device capture, XCTest/XCUITest execution or quantitative visual comparison performed. Test cases are draft specifications, not passed tests.",
+    "WELCOME_REFERENCE.md read for level of detail only; its suggested navigation/analytics are not evidence."
+  ],
+  "story": {
+    "id": "STORY-WELCOME-01",
+    "title": "Render Field & Folk welcome screen from supplied design",
+    "status": "draft; unresolved interaction contracts block implementation approval",
+    "requirementIds": [
+      "REQ-WELCOME-VISUAL",
+      "REQ-WELCOME-CONTENT",
+      "REQ-WELCOME-ACTIONS",
+      "REQ-WELCOME-SAFE-AREA"
+    ],
+    "scope": [
+      "All source nodes and exact text/style/layout references",
+      "Draft accessibility and responsive recommendations",
+      "Draft unit/UI subtasks with observable rendering and proposed behavior separated"
+    ],
+    "outOfScope": [
+      "Destination screens/authentication/backend",
+      "Analytics",
+      "Unapproved locales/themes and runtime asynchronous policies"
+    ],
+    "apiImpact": "None evidenced: no API contract or request shown; any future action API requires decision.",
+    "dataImpact": "None evidenced: static content/assets only; no persisted input shown.",
+    "securityImpact": "No credentials or authentication behavior included; future authentication requires its own contract.",
+    "environmentImpact": "No service/environment configuration evidenced; licensed fonts and exact assets must be obtained.",
+    "branchName": "proposed feature/welcome-screen; repository/Jira mapping unresolved",
+    "dependencies": [
+      "Exact hero/SVG/font resources and scrim/crop specification",
+      "Approved entry routes/guards/back behavior",
+      "Approved device/accessibility matrix"
+    ],
+    "definitionOfDone": [
+      "All raw nodes and copy accounted for with source IDs",
+      "Unknown behavior resolved before approved production/Jira payload",
+      "Actual app captured at matching viewport and reviewed against original source",
+      "Unit/UI tests executed with receipts before claiming passed",
+      "Any authorized Jira write rendered and read back by parent; none performed here"
+    ]
+  }
+}

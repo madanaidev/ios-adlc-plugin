@@ -1,0 +1,11 @@
+# Experimental source-bound Flutter actions
+
+`templates/flutter/source_actions.dart` provides source-bound semantic hit regions separately from the exported drawing. `bindSourceActions` rejects unknown node IDs, repeated handlers on the same node, duplicate source IDs, blank accessible labels and invalid hit offsets. A changed design must not silently drop its action overlay.
+
+Each action declares its accessible label, enabled state, optional selected state and authored horizontal hit adjustment. The region preserves the source drawing and uses a minimum 44 logical points. Its optional selection tint comes from the application theme and is a derived state, not observed Figma evidence. Validate neighboring hit rectangles on every supported width: blindly expanding two nearby icons creates overlap. The reference trial exercises mutually exclusive feedback and verifies that both rectangles are at least 44 points and disjoint at a smaller width. This is not an automatic layout/Android/accessibility certification.
+
+Application behavior remains in its own model/controller. Keep immutable imported trees separate from presentation copies. A control must declare its effect scope: session-local, durable local, remote API, or native permission. A local transition must never be reported as a successful backend update. Pull-to-refresh over a local fixture must disclose that no server exists, preserve the specified state, and must not fake a network delay or append fabricated records. Do not add pagination or password controls to designs that do not contain them.
+
+Document every transition before implementing it: initial value/source, action, state change, deselection/undo, bounds, failure/unavailable outcome, persistence scope and executable test identity. Distinguish an intentionally unavailable control from an implemented feature. Verify duplicate submissions, navigation retention, refresh retention, session recreation and touch-area separation with actual actions/oracles. Passing a local control trial never enables the full Flutter delivery workflow.
+
+For a durable local implementation, follow [local persistence boundaries](FLUTTER_LOCAL_PERSISTENCE.md): acknowledge only committed writes, preserve edits on failure and distinguish native store checks from actual normal-entry process restoration.

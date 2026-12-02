@@ -1,0 +1,32 @@
+{
+  "minimumTrialsPerTask": 3,
+  "tasks": [
+    {
+      "id": "welcome",
+      "source": "tasks/welcome/design.json",
+      "trials": [
+        "welcome-v2-1",
+        "welcome-v2-2-attempt1",
+        "welcome-v2-3"
+      ]
+    },
+    {
+      "id": "email-login",
+      "source": "tasks/email-login/design.json",
+      "trials": [
+        "email-login-v2-1",
+        "email-login-v2-2",
+        "email-login-v2-3"
+      ]
+    },
+    {
+      "id": "product-details",
+      "source": "tasks/product-details/design.json",
+      "trials": [
+        "product-details-v2-1-attempt1",
+        "product-details-v2-2",
+        "product-details-v2-3-attempt1"
+      ]
+    }
+  ]
+}

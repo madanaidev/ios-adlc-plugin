@@ -1,0 +1,2467 @@
+{
+  "screenName": "Login with email",
+  "nodeId": "2:3888",
+  "components": [
+    {
+      "id": "email-login.screen",
+      "nodeIds": [
+        "2:3888"
+      ],
+      "name": "Login with email",
+      "role": "screen background",
+      "layout": {
+        "sourceBox": {
+          "x": 275,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3888": {
+          "fills": [
+            {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          ]
+        }
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.status",
+      "nodeIds": [
+        "2:3889",
+        "2:3890",
+        "2:3891",
+        "2:4534",
+        "2:4535",
+        "2:4537",
+        "2:4538",
+        "2:4540",
+        "2:4541"
+      ],
+      "name": "Status bar",
+      "role": "system status region",
+      "layout": {
+        "sourceBox": {
+          "x": 275,
+          "y": -450,
+          "w": 390,
+          "h": 50
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3890": {
+            "x": 299,
+            "y": -433.5,
+            "w": 30,
+            "h": 17
+          },
+          "2:3891": {
+            "x": 572,
+            "y": -433.5,
+            "w": 69,
+            "h": 17
+          },
+          "2:4534": {
+            "x": 572,
+            "y": -433.5,
+            "w": 17,
+            "h": 17
+          },
+          "2:4535": {
+            "x": 572,
+            "y": -429.77191162109375,
+            "w": 16.31999969482422,
+            "h": 10.393799781799316
+          },
+          "2:4537": {
+            "x": 594,
+            "y": -433.5,
+            "w": 17,
+            "h": 17
+          },
+          "2:4538": {
+            "x": 594.8499755859375,
+            "y": -430.6643981933594,
+            "w": 14.570448875427246,
+            "h": 10.479022979736328
+          },
+          "2:4540": {
+            "x": 616,
+            "y": -433.5,
+            "w": 25,
+            "h": 17
+          },
+          "2:4541": {
+            "x": 616,
+            "y": -430.1000061035156,
+            "w": 24.400089263916016,
+            "h": 11.050000190734863
+          }
+        }
+      },
+      "appearance": {
+        "2:3889": {},
+        "2:3890": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 14,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        "2:3891": {},
+        "2:4534": {},
+        "2:4535": {},
+        "2:4537": {},
+        "2:4538": {},
+        "2:4540": {},
+        "2:4541": {}
+      },
+      "copy": [
+        "9:41"
+      ],
+      "resourceRefs": [
+        "assets/vector-2.svg",
+        "assets/vector-4.svg",
+        "assets/vector.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.content",
+      "nodeIds": [
+        "2:3895"
+      ],
+      "name": "Login content",
+      "role": "content layout",
+      "layout": {
+        "sourceBox": {
+          "x": 275,
+          "y": -400,
+          "w": 390,
+          "h": 820
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 24,
+          "padding": {
+            "t": 12,
+            "r": 24,
+            "b": 16,
+            "l": 24
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenLocalBox": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 820
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3895": {}
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.navigation",
+      "nodeIds": [
+        "2:3896"
+      ],
+      "name": "Navigation",
+      "role": "navigation layout",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -388,
+          "w": 342,
+          "h": 27
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 62,
+          "w": 342,
+          "h": 27
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3896": {}
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.back",
+      "nodeIds": [
+        "2:4543",
+        "2:4544"
+      ],
+      "name": "arrow-left",
+      "role": "back affordance",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -385.5,
+          "w": 22,
+          "h": 22
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 64.5,
+          "w": 22,
+          "h": 22
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:4544": {
+            "x": 303.5826110839844,
+            "y": -380.9173889160156,
+            "w": 12.834800720214844,
+            "h": 12.834800720214844
+          }
+        }
+      },
+      "appearance": {
+        "2:4543": {},
+        "2:4544": {}
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/vector-208.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.brand",
+      "nodeIds": [
+        "2:3898",
+        "2:4546",
+        "2:4547",
+        "2:3900"
+      ],
+      "name": "Brand",
+      "role": "brand",
+      "layout": {
+        "sourceBox": {
+          "x": 400,
+          "y": -388,
+          "w": 140,
+          "h": 27
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 125,
+          "y": 62,
+          "w": 140,
+          "h": 27
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:4546": {
+            "x": 400,
+            "y": -387,
+            "w": 25,
+            "h": 25
+          },
+          "2:4547": {
+            "x": 404.1675109863281,
+            "y": -383.875,
+            "w": 16.66499900817871,
+            "h": 18.75
+          },
+          "2:3900": {
+            "x": 433,
+            "y": -388,
+            "w": 107,
+            "h": 27
+          }
+        }
+      },
+      "appearance": {
+        "2:3898": {},
+        "2:4546": {},
+        "2:4547": {},
+        "2:3900": {
+          "font": {
+            "family": "Lora",
+            "style": "SemiBold",
+            "size": 21,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": -0.699999988079071,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "field & folk"
+      ],
+      "resourceRefs": [
+        "assets/vector-210.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.balance",
+      "nodeIds": [
+        "2:3901"
+      ],
+      "name": "Balance",
+      "role": "navigation balancing spacer",
+      "layout": {
+        "sourceBox": {
+          "x": 619,
+          "y": -385.5,
+          "w": 22,
+          "h": 22
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 344,
+          "y": 64.5,
+          "w": 22,
+          "h": 22
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3901": {}
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.hero",
+      "nodeIds": [
+        "2:3902"
+      ],
+      "name": "Seasonal harvest",
+      "role": "harvest image",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -337,
+          "w": 342,
+          "h": 142
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 113,
+          "w": 342,
+          "h": 142
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3902": {
+          "cornerRadius": 24
+        }
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/seasonal-harvest@2x.png",
+        "assets/seasonal-harvest@3x.png"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.intro",
+      "nodeIds": [
+        "2:3903",
+        "2:3904",
+        "2:3905"
+      ],
+      "name": "Introduction",
+      "role": "introduction",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -171,
+          "w": 342,
+          "h": 70
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 279,
+          "w": 342,
+          "h": 70
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3904": {
+            "x": 299,
+            "y": -171,
+            "w": 342,
+            "h": 41
+          },
+          "2:3905": {
+            "x": 299,
+            "y": -122,
+            "w": 342,
+            "h": 21
+          }
+        }
+      },
+      "appearance": {
+        "2:3903": {},
+        "2:3904": {
+          "font": {
+            "family": "Lora",
+            "style": "Regular",
+            "size": 32,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": -1,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        "2:3905": {
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 14,
+            "weight": 400,
+            "lineHeight": 21,
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Welcome back.",
+        "Good things are growing. Let’s get you in."
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.methods",
+      "nodeIds": [
+        "2:3906"
+      ],
+      "name": "Login method",
+      "role": "method selector container",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -77,
+          "w": 342,
+          "h": 46
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 4,
+          "padding": {
+            "t": 4,
+            "r": 4,
+            "b": 4,
+            "l": 4
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 373,
+          "w": 342,
+          "h": 46
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3906": {
+          "fills": [
+            {
+              "hex": "#f1f0e6",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 12
+        }
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.email-tab",
+      "nodeIds": [
+        "2:3907",
+        "2:3908"
+      ],
+      "name": "Method tab",
+      "role": "selected method tab",
+      "layout": {
+        "sourceBox": {
+          "x": 303,
+          "y": -73,
+          "w": 165,
+          "h": 38
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenLocalBox": {
+          "x": 28,
+          "y": 377,
+          "w": 165,
+          "h": 38
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3908": {
+            "x": 368.5,
+            "y": -62,
+            "w": 34,
+            "h": 16
+          }
+        }
+      },
+      "appearance": {
+        "2:3907": {
+          "fills": [
+            {
+              "hex": "#ffffff",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 9
+        },
+        "2:3908": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 13,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Email"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.phone-tab",
+      "nodeIds": [
+        "2:3909",
+        "2:3910"
+      ],
+      "name": "Method tab",
+      "role": "alternate method tab",
+      "layout": {
+        "sourceBox": {
+          "x": 472,
+          "y": -73,
+          "w": 165,
+          "h": 38
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "derivedScreenLocalBox": {
+          "x": 197,
+          "y": 377,
+          "w": 165,
+          "h": 38
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3910": {
+            "x": 535,
+            "y": -62,
+            "w": 39,
+            "h": 16
+          }
+        }
+      },
+      "appearance": {
+        "2:3909": {
+          "fills": [
+            {
+              "hex": "#f1f0e6",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 9
+        },
+        "2:3910": {
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 13,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Phone"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.credentials",
+      "nodeIds": [
+        "2:3911"
+      ],
+      "name": "Email credentials",
+      "role": "credential layout",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -7,
+          "w": 342,
+          "h": 201
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 18,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 443,
+          "w": 342,
+          "h": 201
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3911": {}
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.email",
+      "nodeIds": [
+        "2:3912",
+        "2:3913",
+        "2:3914",
+        "2:4549",
+        "2:4550",
+        "2:3916"
+      ],
+      "name": "Form field",
+      "role": "email input",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": -7,
+          "w": 342,
+          "h": 75
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 443,
+          "w": 342,
+          "h": 75
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3913": {
+            "x": 299,
+            "y": -7,
+            "w": 81,
+            "h": 15
+          },
+          "2:3914": {
+            "x": 299,
+            "y": 16,
+            "w": 342,
+            "h": 52
+          },
+          "2:4549": {
+            "x": 315,
+            "y": 33,
+            "w": 18,
+            "h": 18
+          },
+          "2:4550": {
+            "x": 316.4993896484375,
+            "y": 36.0005989074707,
+            "w": 15.001199722290039,
+            "h": 11.998800277709961
+          },
+          "2:3916": {
+            "x": 343,
+            "y": 33.5,
+            "w": 282,
+            "h": 17
+          }
+        }
+      },
+      "appearance": {
+        "2:3912": {},
+        "2:3913": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 12,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        "2:3914": {
+          "fills": [
+            {
+              "hex": "#ffffff",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        "2:4549": {},
+        "2:4550": {},
+        "2:3916": {
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 14,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Email address",
+        "emma.wilson@email.com"
+      ],
+      "resourceRefs": [
+        "assets/vector-228.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.password",
+      "nodeIds": [
+        "2:3917",
+        "2:3918",
+        "2:3919",
+        "2:4552",
+        "2:4553",
+        "2:3921"
+      ],
+      "name": "Form field",
+      "role": "password input",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": 86,
+          "w": 342,
+          "h": 75
+        },
+        "sourceLayout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 8,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 536,
+          "w": 342,
+          "h": 75
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3918": {
+            "x": 299,
+            "y": 86,
+            "w": 57,
+            "h": 15
+          },
+          "2:3919": {
+            "x": 299,
+            "y": 109,
+            "w": 342,
+            "h": 52
+          },
+          "2:4552": {
+            "x": 315,
+            "y": 126,
+            "w": 18,
+            "h": 18
+          },
+          "2:4553": {
+            "x": 317.25,
+            "y": 127.49939727783203,
+            "w": 13.5,
+            "h": 15.001199722290039
+          },
+          "2:3921": {
+            "x": 343,
+            "y": 126.5,
+            "w": 254,
+            "h": 17
+          }
+        }
+      },
+      "appearance": {
+        "2:3917": {},
+        "2:3918": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 12,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        },
+        "2:3919": {
+          "fills": [
+            {
+              "hex": "#ffffff",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#e1e4d8",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 1,
+          "cornerRadius": 12
+        },
+        "2:4552": {},
+        "2:4553": {},
+        "2:3921": {
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 14,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#263c2d",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Password",
+        "••••••••••"
+      ],
+      "resourceRefs": [
+        "assets/vector-190.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.visibility",
+      "nodeIds": [
+        "2:4555",
+        "2:4556"
+      ],
+      "name": "eye-off",
+      "role": "password visibility affordance",
+      "layout": {
+        "sourceBox": {
+          "x": 607,
+          "y": 126,
+          "w": 18,
+          "h": 18
+        },
+        "sourceLayout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 332,
+          "y": 576,
+          "w": 18,
+          "h": 18
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:4556": {
+            "x": 608.4993896484375,
+            "y": 127.49939727783203,
+            "w": 15.001199722290039,
+            "h": 15.001199722290039
+          }
+        }
+      },
+      "appearance": {
+        "2:4555": {},
+        "2:4556": {}
+      },
+      "copy": [],
+      "resourceRefs": [
+        "assets/vector-192.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.forgot",
+      "nodeIds": [
+        "2:3923"
+      ],
+      "name": "Forgot password",
+      "role": "recovery link",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": 179,
+          "w": 342,
+          "h": 15
+        },
+        "sourceLayout": {},
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 629,
+          "w": 342,
+          "h": 15
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3923": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 12,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "RIGHT"
+          },
+          "color": {
+            "hex": "#315d3d",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Forgot password?"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.login",
+      "nodeIds": [
+        "2:3924",
+        "2:3925",
+        "2:4558",
+        "2:4559"
+      ],
+      "name": "Button",
+      "role": "primary action",
+      "layout": {
+        "sourceBox": {
+          "x": 299,
+          "y": 218,
+          "w": 342,
+          "h": 52
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 9,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 24,
+          "y": 668,
+          "w": 342,
+          "h": 52
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3925": {
+            "x": 436,
+            "y": 235.5,
+            "w": 41,
+            "h": 17
+          },
+          "2:4558": {
+            "x": 486,
+            "y": 235,
+            "w": 18,
+            "h": 18
+          },
+          "2:4559": {
+            "x": 489.7493896484375,
+            "y": 238.74940490722656,
+            "w": 10.501199722290039,
+            "h": 10.501199722290039
+          }
+        }
+      },
+      "appearance": {
+        "2:3924": {
+          "fills": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokes": [
+            {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          ],
+          "strokeWeight": 0,
+          "cornerRadius": 12
+        },
+        "2:3925": {
+          "font": {
+            "family": "Inter",
+            "style": "Semi Bold",
+            "size": 14,
+            "weight": 600,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#faf8f1",
+            "opacity": 1
+          }
+        },
+        "2:4558": {},
+        "2:4559": {}
+      },
+      "copy": [
+        "Log in"
+      ],
+      "resourceRefs": [
+        "assets/vector-36.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.account",
+      "nodeIds": [
+        "2:3928"
+      ],
+      "name": "Sign up link",
+      "role": "account creation link",
+      "layout": {
+        "sourceBox": {
+          "x": 357.5,
+          "y": 294,
+          "w": 225,
+          "h": 16
+        },
+        "sourceLayout": {},
+        "derivedScreenLocalBox": {
+          "x": 82.5,
+          "y": 744,
+          "w": 225,
+          "h": 16
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {}
+      },
+      "appearance": {
+        "2:3928": {
+          "font": {
+            "family": "",
+            "style": "",
+            "size": 13,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          }
+        }
+      },
+      "copy": [
+        "New to the farm? Create an account"
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Expose a labeled accessible control and state; enlarge compact hit regions without shifting visual glyph."
+      },
+      "interactive": true
+    },
+    {
+      "id": "email-login.trust",
+      "nodeIds": [
+        "2:3929",
+        "2:4561",
+        "2:4562",
+        "2:3931"
+      ],
+      "name": "Trust message",
+      "role": "trust footer",
+      "layout": {
+        "sourceBox": {
+          "x": 367,
+          "y": 328,
+          "w": 206,
+          "h": 15
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 6,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+          },
+          "primaryAxisAlign": "MIN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "HUG",
+          "sizingV": "HUG"
+        },
+        "derivedScreenLocalBox": {
+          "x": 92,
+          "y": 778,
+          "w": 206,
+          "h": 15
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:4561": {
+            "x": 367,
+            "y": 328,
+            "w": 15,
+            "h": 15
+          },
+          "2:4562": {
+            "x": 369.50048828125,
+            "y": 329.24951171875,
+            "w": 9.99899959564209,
+            "h": 12.5024995803833
+          },
+          "2:3931": {
+            "x": 388,
+            "y": 329,
+            "w": 185,
+            "h": 13
+          }
+        }
+      },
+      "appearance": {
+        "2:3929": {},
+        "2:4561": {},
+        "2:4562": {},
+        "2:3931": {
+          "font": {
+            "family": "Inter",
+            "style": "Regular",
+            "size": 11,
+            "weight": 400,
+            "lineHeight": "auto",
+            "letterSpacing": 0,
+            "textCase": "ORIGINAL",
+            "textDecoration": "NONE",
+            "align": "LEFT"
+          },
+          "color": {
+            "hex": "#7a8173",
+            "opacity": 1
+          }
+        }
+      },
+      "copy": [
+        "Your information stays safe with us."
+      ],
+      "resourceRefs": [
+        "assets/vector-236.svg"
+      ],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    },
+    {
+      "id": "email-login.home",
+      "nodeIds": [
+        "2:3932",
+        "2:3933"
+      ],
+      "name": "Home indicator",
+      "role": "system gesture region",
+      "layout": {
+        "sourceBox": {
+          "x": 275,
+          "y": 420,
+          "w": 390,
+          "h": 30
+        },
+        "sourceLayout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 8,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MAX",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "derivedScreenLocalBox": {
+          "x": 0,
+          "y": 870,
+          "w": 390,
+          "h": 30
+        },
+        "derivation": "Subtract root x=275 and y=-450; units retained as exported, not asserted device points.",
+        "descendantGeometry": {
+          "2:3933": {
+            "x": 407,
+            "y": 438,
+            "w": 126,
+            "h": 4
+          }
+        }
+      },
+      "appearance": {
+        "2:3932": {},
+        "2:3933": {
+          "fills": [
+            {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          ],
+          "cornerRadius": 100
+        }
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No semantic accessibility metadata exported.",
+        "proposed": "Treat decorative imagery/icons as decorative; retain meaningful text and system safe areas."
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Tap back arrow",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:4543 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap Email tab",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3907 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap Phone tab",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3909 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Focus/edit Email address",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3912 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Focus/edit Password",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3917 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap eye-off icon",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:4555 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap Forgot password?",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3923 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap Log in",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3924 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    },
+    {
+      "trigger": "Tap Create an account",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": "Observed affordance at 2:3928 in design.json and design.png; no prototype connections or user behavior decisions. Static appearance is observed, runtime effect is unresolved."
+    }
+  ],
+  "questions": [
+    "What are the back, Phone, recovery, account-creation and successful-login destinations, guards and return behavior?",
+    "Is the Email tab idempotent, and are credentials retained when changing method or leaving this screen?",
+    "Is emma.wilson@email.com illustrative content, a placeholder or runtime prefill? Password dots do not reveal a password or approved length policy.",
+    "What email normalization, validity, maximum lengths and password boundaries are approved?",
+    "What authentication API, response/error contract, cancellation, offline handling and session storage apply?",
+    "What are loading/disabled/retry behavior and duplicate-submission rules?",
+    "Does the eye-off affordance toggle visibility, and how do accessibility and focus behave?",
+    "Which substring of account prompt is tappable, and what are expanded hit regions?",
+    "Confirm account prompt font runs/colors: export has empty font family/style and no color; screenshot shows muted prefix and green emphasized suffix.",
+    "Confirm hero crop/scaling and provide referenced asset binaries/font licensing; screenshot alone cannot validate asset resolution.",
+    "What keyboard, autofill, focus order, scrolling, supported sizes, Dynamic Type, locales and themes are required?",
+    "Should status/home regions be supplied by the OS? Only static 50px top and 30px bottom regions are observed."
+  ],
+  "unitCases": [
+    {
+      "caseId": "EL-U01",
+      "title": "Observed presentation fixture",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Build a presentation fixture from source node values.",
+        "Read selected styling and displayed copy."
+      ],
+      "expectedResults": [
+        "Email has white selected appearance, Phone muted appearance.",
+        "Fixture retains emma.wilson@email.com and exactly ten bullet glyphs; it does not turn them into production defaults."
+      ],
+      "componentIds": [
+        "email-login.email-tab",
+        "email-login.phone-tab",
+        "email-login.email",
+        "email-login.password"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-U02",
+      "title": "Unknown route provenance",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Read each documented flow.",
+        "Inspect any navigation mapping."
+      ],
+      "expectedResults": [
+        "All six tap-flow destinations remain unknown until a sourced decision exists.",
+        "No route is asserted from welcome examples or screenshot labels."
+      ],
+      "componentIds": [
+        "email-login.back",
+        "email-login.email-tab",
+        "email-login.phone-tab",
+        "email-login.forgot",
+        "email-login.account",
+        "email-login.login"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "EL-U03",
+      "title": "Proposed validation boundaries",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Pending validation decision: submit empty email and password, then a@, then whitespace-only password.",
+        "Submit approved valid fixture user@example.test with TestPassword123!.",
+        "Submit strings at approved max length N and N+1."
+      ],
+      "expectedResults": [
+        "Recommendation pending approval: invalid/empty values produce zero authentication calls and a field error.",
+        "Approved valid fixture makes one call; max N accepted and N+1 rejected rather than silently truncated.",
+        "Exact validation, error copy and N remain unknown."
+      ],
+      "componentIds": [
+        "email-login.email",
+        "email-login.password",
+        "email-login.login"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-U04",
+      "title": "Proposed duplicate submission guard",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Inject deferred authentication stub.",
+        "Tap submit ten times within 200ms with valid approved fixture.",
+        "Resolve once."
+      ],
+      "expectedResults": [
+        "Recommended oracle pending approval: exactly one request while pending, one completion and at most one route event.",
+        "State returns from loading once; repeated completion produces no second route."
+      ],
+      "componentIds": [
+        "email-login.login"
+      ],
+      "categories": [
+        "rapid-tap",
+        "initial-state"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-U05",
+      "title": "Proposed visibility state",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Set test-only password Abc123!.",
+        "Toggle twice."
+      ],
+      "expectedResults": [
+        "Recommended pending approval: first toggle exposes Abc123!, second masks it.",
+        "Stored value is unchanged, request count zero, and focus/caret preserved."
+      ],
+      "componentIds": [
+        "email-login.password",
+        "email-login.visibility"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-U06",
+      "title": "Proposed failures and retry",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Stub invalid-credential response, network timeout and offline failure separately.",
+        "After each failure retry once using a successful stub."
+      ],
+      "expectedResults": [
+        "Recommended pending contract: error visible, loading false, zero success route events after failure.",
+        "Retry makes one new request and one success event; exact error strings/status mapping unknown."
+      ],
+      "componentIds": [
+        "email-login.login",
+        "email-login.email",
+        "email-login.password"
+      ],
+      "categories": [
+        "errors"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-U07",
+      "title": "Proposed cancellation lifecycle",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Begin deferred login.",
+        "Leave screen using selected back contract.",
+        "Deliver late response."
+      ],
+      "expectedResults": [
+        "Recommended pending approval: request cancelled or response ignored after screen disposal.",
+        "No late UI mutation or navigation; exact back destination unknown."
+      ],
+      "componentIds": [
+        "email-login.back",
+        "email-login.login"
+      ],
+      "categories": [
+        "lifecycle",
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-U08",
+      "title": "Proposed method repeat taps",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Tap selected Email twice.",
+        "Tap Phone twice rapidly."
+      ],
+      "expectedResults": [
+        "Recommended pending approval: Email produces zero duplicate transitions; Phone produces at most one transition.",
+        "Credential retention and Phone destination require decisions."
+      ],
+      "componentIds": [
+        "email-login.email-tab",
+        "email-login.phone-tab"
+      ],
+      "categories": [
+        "rapid-tap",
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "EL-UI-screen",
+      "title": "Render Login with email",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 0, 'y': 0, 'w': 390, 'h': 900}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.screen"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-status",
+      "title": "Render Status bar",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 0, 'y': 0, 'w': 390, 'h': 50}; exact source measurements are retained.",
+        "Copy equals [\"9:41\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.status"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-content",
+      "title": "Render Login content",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 0, 'y': 50, 'w': 390, 'h': 820}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.content"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-navigation",
+      "title": "Render Navigation",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 62, 'w': 342, 'h': 27}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.navigation"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-back",
+      "title": "Render arrow-left",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 64.5, 'w': 22, 'h': 22}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.back"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-brand",
+      "title": "Render Brand",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 125, 'y': 62, 'w': 140, 'h': 27}; exact source measurements are retained.",
+        "Copy equals [\"field & folk\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.brand"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-balance",
+      "title": "Render Balance",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 344, 'y': 64.5, 'w': 22, 'h': 22}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.balance"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-hero",
+      "title": "Render Seasonal harvest",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 113, 'w': 342, 'h': 142}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.hero"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-intro",
+      "title": "Render Introduction",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 279, 'w': 342, 'h': 70}; exact source measurements are retained.",
+        "Copy equals [\"Welcome back.\", \"Good things are growing. Let’s get you in.\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.intro"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-methods",
+      "title": "Render Login method",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 373, 'w': 342, 'h': 46}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.methods"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-email-tab",
+      "title": "Render Method tab",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 28, 'y': 377, 'w': 165, 'h': 38}; exact source measurements are retained.",
+        "Copy equals [\"Email\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.email-tab"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-phone-tab",
+      "title": "Render Method tab",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 197, 'y': 377, 'w': 165, 'h': 38}; exact source measurements are retained.",
+        "Copy equals [\"Phone\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.phone-tab"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-credentials",
+      "title": "Render Email credentials",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 443, 'w': 342, 'h': 201}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.credentials"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-email",
+      "title": "Render Form field",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 443, 'w': 342, 'h': 75}; exact source measurements are retained.",
+        "Copy equals [\"Email address\", \"emma.wilson@email.com\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.email"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-password",
+      "title": "Render Form field",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 536, 'w': 342, 'h': 75}; exact source measurements are retained.",
+        "Copy equals [\"Password\", \"••••••••••\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.password"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-visibility",
+      "title": "Render eye-off",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 332, 'y': 576, 'w': 18, 'h': 18}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.visibility"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-forgot",
+      "title": "Render Forgot password",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 629, 'w': 342, 'h': 15}; exact source measurements are retained.",
+        "Copy equals [\"Forgot password?\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.forgot"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-login",
+      "title": "Render Button",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 24, 'y': 668, 'w': 342, 'h': 52}; exact source measurements are retained.",
+        "Copy equals [\"Log in\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.login"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-account",
+      "title": "Render Sign up link",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 82.5, 'y': 744, 'w': 225, 'h': 16}; exact source measurements are retained.",
+        "Copy equals [\"New to the farm? Create an account\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.account"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-trust",
+      "title": "Render Trust message",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 92, 'y': 778, 'w': 206, 'h': 15}; exact source measurements are retained.",
+        "Copy equals [\"Your information stays safe with us.\"]; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.trust"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-home",
+      "title": "Render Home indicator",
+      "preconditions": "Design-rendering specification only; implementation screenshot not supplied.",
+      "steps": [
+        "Render source fixture at 390×900, English, supplied light appearance, keyboard hidden.",
+        "Compare region to screenshot and exported geometry."
+      ],
+      "expectedResults": [
+        "Region matches derived local box {'x': 0, 'y': 870, 'w': 390, 'h': 30}; exact source measurements are retained.",
+        "Copy equals []; styles/resources match component specification.",
+        "No clipping or unintended overlap; system status time is fixture data rather than a runtime clock requirement."
+      ],
+      "componentIds": [
+        "email-login.home"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "EL-UI-interaction",
+      "title": "Unknown affordance outcomes",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Identify and activate each of nine interactive affordances independently in a future instrumented build.",
+        "Record focus/state/navigation effects and decision references."
+      ],
+      "expectedResults": [
+        "Static controls match source; every effect is compared to its eventual sourced contract.",
+        "Current evidence establishes no destination, API result or keyboard behavior; unresolved runtime expectations are not passed."
+      ],
+      "componentIds": [
+        "email-login.back",
+        "email-login.email-tab",
+        "email-login.phone-tab",
+        "email-login.email",
+        "email-login.password",
+        "email-login.visibility",
+        "email-login.forgot",
+        "email-login.login",
+        "email-login.account"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "EL-UI-negative",
+      "title": "Proposed negative hit regions",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Tap hero center, brand, trust text, balancing spacer and 2px outside primary button.",
+        "Tap muted New to the farm? prefix separately from Create an account."
+      ],
+      "expectedResults": [
+        "Recommended pending hit-region approval: decorative regions and button exterior produce zero actions.",
+        "Prefix hit behavior remains unknown until approved; suffix produces one approved action, never two."
+      ],
+      "componentIds": [
+        "email-login.hero",
+        "email-login.brand",
+        "email-login.trust",
+        "email-login.balance",
+        "email-login.account",
+        "email-login.login"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-UI-a11y",
+      "title": "Proposed accessibility",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "Enable VoiceOver and traverse controls in visual order.",
+        "Focus and activate each control once.",
+        "Inspect compact back/eye/tab/link hit frames."
+      ],
+      "expectedResults": [
+        "Recommended pending approval: meaningful labels, selected Email state, secure Password state and visibility action/state are announced.",
+        "Decorative icons are not separate stops; secure value is never spoken.",
+        "Each activation causes one approved action; proposed minimum 44×44pt targets do not overlap."
+      ],
+      "componentIds": [
+        "email-login.back",
+        "email-login.email-tab",
+        "email-login.phone-tab",
+        "email-login.email",
+        "email-login.password",
+        "email-login.visibility",
+        "email-login.forgot",
+        "email-login.login",
+        "email-login.account",
+        "email-login.hero",
+        "email-login.trust"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-UI-responsive",
+      "title": "Proposed keyboard and text-size layout",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "At 320×568 and 430×932 viewports enable largest supported text size.",
+        "Focus each field to show keyboard and scroll to login/account actions."
+      ],
+      "expectedResults": [
+        "Recommended pending device policy: fields and actions remain reachable, copy does not clip and focus is visible.",
+        "No content intersects OS gesture area; source alone approves only 390×900 layout."
+      ],
+      "componentIds": [
+        "email-login.content",
+        "email-login.email",
+        "email-login.password",
+        "email-login.login",
+        "email-login.account",
+        "email-login.home"
+      ],
+      "categories": [
+        "responsive",
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "EL-UI-submit",
+      "title": "Proposed loading/error/retry UI",
+      "preconditions": "Draft specification; run only after implementation and indicated product decisions are approved.",
+      "steps": [
+        "With approved valid fixtures submit against deferred stub and tap login ten times.",
+        "Return error then retry against success stub."
+      ],
+      "expectedResults": [
+        "Recommended pending contract: loading indicated and one request during initial pending state.",
+        "Failure retains editable values and visible error, no success navigation; retry adds one request and one chosen route.",
+        "Error/loading visuals and success destination remain unresolved."
+      ],
+      "componentIds": [
+        "email-login.email",
+        "email-login.password",
+        "email-login.login"
+      ],
+      "categories": [
+        "errors",
+        "rapid-tap",
+        "navigation"
+      ],
+      "behaviorSource": "proposed"
+    }
+  ],
+  "sourceEvidence": {
+    "evaluations/tasks/email-login/design.json": "a3602c71be6d421ea49255fe53716dc3e93844342e4db7404d30445dbcf3ca56",
+    "evaluations/tasks/email-login/design.png": "1e3c00b80c95a44b526b057c5c03e14661ac3aae6ddfbb5d0e744efe86f15751"
+  },
+  "limits": [
+    "Offline supplied node tree and screenshot inspected via view_image; no live Figma/prototype connection read.",
+    "Assets are references only; binaries not supplied in task directory.",
+    "No app capture, simulator/Xcode execution, visual comparison metrics or Jira access/write performed. All cases are unexecuted specifications.",
+    "No workflow run/context provided; blind task scope prevents inspecting unrelated workflow state or prior evaluation results.",
+    "Draft only; no documentation approval, API or route decisions supplied."
+  ],
+  "visualNotes": [
+    "Screenshot confirms cream canvas, harvest photo, centered green sprout wordmark, selected Email segment, masked password and compact eye-off icon.",
+    "Account prompt appears mixed muted/green weights; exported font run details are absent.",
+    "No gradient/overlay observed on hero. Hero crop mode is not exported.",
+    "Source content y=50..870; home area y=870..900. Local hero y=113, intro y=279, selector y=373, email input y=466, password input y=559, login y=668."
+  ]
+}

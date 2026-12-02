@@ -1,0 +1,38 @@
+{
+  "version": "0.5.0-rc.16",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "checks": [
+    {
+      "check": "plugin-regressions",
+      "status": "passed",
+      "testCount": 385
+    },
+    {
+      "check": "actual-host-widget-cases",
+      "status": "passed",
+      "testCount": 26
+    },
+    {
+      "check": "actual-native-integration-scenarios",
+      "status": "passed",
+      "testCount": 3,
+      "note": "Setup and teardown excluded"
+    },
+    {
+      "check": "imported-layout-inventory",
+      "status": "passed",
+      "screenCount": 8,
+      "note": "Structural coverage only"
+    },
+    {
+      "check": "full-feature-and-visual-acceptance",
+      "status": "pending"
+    },
+    {
+      "check": "Android",
+      "status": "deferred-by-user"
+    }
+  ],
+  "previousValidation": "LOCAL_VALIDATION_RC15.json"
+}

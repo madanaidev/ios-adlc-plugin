@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ios-adlc/
+*.zip
+.DS_Store

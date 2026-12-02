@@ -1,0 +1,32 @@
+{
+  "reviewer": "email-login-reviewer",
+  "artifactHashes": {
+    "result.json": "811d59709693fd6b1778f9255c27464ffb86ddc769feed58fa0bf45d0a568c27",
+    "story.md": "4e14b52ea629ae533c8b495c6864966dbd8e7a18bf7718fa4fbf9be93c536b68"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "EMAIL-hero traces 2:3902 to derived (24,113), 342x142, radius 24 and supplied seasonal-harvest@2x/@3x references. EMAIL-brand and EMAIL-intro preserve source copy, Lora/Inter fonts and colors. Compared appearance fields against raw tree: no mismatches found. Questions disclose missing mixed-span metadata for 2:3928; limitations clearly deny executed tests, app capture, live prototype evidence or remote Jira writes."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "21 entries separately cover status, navigation/back, brand, photograph, intro, method selector and both tabs, labeled email/password, independent visibility affordance, recovery, primary action, account/signup, trust and home. EMAIL-email/EMAIL-password retain descendant geometry and detailed fill/outline/radius/font/icon resources; EMAIL-home preserves 2:3932/2:3933 geometry. Accessibility is explicitly unapproved, including proposed 44pt targets. Minor gap: navigation mentions a balancing spacer but does not preserve source 2:3901 as a component or descendant geometry."
+    },
+    "test-quality": {
+      "status": "failed",
+      "evidence": "UT-EMAIL-001 supplies an observed visual/copy oracle and UI-EMAIL-001 through UI-EMAIL-021 cover every listed region. UT-EMAIL-002 parameterizes empty/malformed/whitespace/boundary inputs but only expects results match approved rules. UT-EMAIL-003 lists service failures but leaves states/requests/retries/routes unspecified. UT-EMAIL-004 mentions single-flight as a proposal yet gives no concrete proposed expected count/state; UT-EMAIL-005/006 likewise only promise future policy matching. UI-EMAIL-022/023 lump all controls and negative/rapid-tap conditions together with generic approved-contract expectations. These are resolution placeholders, not executable meaningful behavioral/edge assertions. Unknown decisions themselves are honestly disclosed and are not the blocker."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Nine flows cover EMAIL-back, both method tabs, both fields, EMAIL-visibility, EMAIL-forgot, EMAIL-login and EMAIL-signup. sourceEvidence retains corresponding node IDs and explicitly records guard/backBehavior unknown; no example routes are asserted. Questions batch materially missing route, selected-tab, initial-state, visibility, API, validation, lifecycle, device and asset decisions."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md separates named component sections with exact strings, resources, appearance and derived bounds from the Flow inventory, Questions, impacts and Definition of done. EMAIL-signup states the full observed prompt and questions explain missing mixed-span tokens. REQ/AC-EMAIL-02 explicitly refuses to turn populated reference fields into production defaults. Serialized data is dense and child geometry requires consulting result.json, but the intended controls/copy/resources are identifiable; no contradictory JSON/story commitment found."
+    }
+  },
+  "blockers": [
+    "Replace UT-EMAIL-002 through UT-EMAIL-006 and UI-EMAIL-022/023 generic policy placeholders with concrete proposed inputs and assertable state/effect/request-count expectations. Explicitly label unresolved candidate behavior unapproved; missing product decisions alone are not review blockers."
+  ]
+}

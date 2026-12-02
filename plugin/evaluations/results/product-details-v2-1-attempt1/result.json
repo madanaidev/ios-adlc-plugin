@@ -1,0 +1,4463 @@
+{
+  "screenName": "Heirloom tomato details",
+  "nodeId": "2:4311",
+  "components": [
+    {
+      "id": "PD-screen",
+      "nodeIds": [
+        "2:4311"
+      ],
+      "name": "Heirloom tomato details",
+      "role": "screen",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4311",
+            "absoluteBox": {
+              "x": 745,
+              "y": 650,
+              "w": 390,
+              "h": 1181
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FIXED",
+              "sizingV": "HUG"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 1181
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4311",
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-status",
+      "nodeIds": [
+        "2:4312",
+        "2:4313",
+        "2:4314",
+        "2:4777",
+        "2:4778",
+        "2:4780",
+        "2:4781",
+        "2:4783",
+        "2:4784"
+      ],
+      "name": "Status bar",
+      "role": "system chrome",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4312",
+            "absoluteBox": {
+              "x": 745,
+              "y": 650,
+              "w": 390,
+              "h": 50
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4313",
+            "absoluteBox": {
+              "x": 769,
+              "y": 666.5,
+              "w": 30,
+              "h": 17
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4314",
+            "absoluteBox": {
+              "x": 1042,
+              "y": 666.5,
+              "w": 69,
+              "h": 17
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4777",
+            "absoluteBox": {
+              "x": 1042,
+              "y": 666.5,
+              "w": 17,
+              "h": 17
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4778",
+            "absoluteBox": {
+              "x": 1042,
+              "y": 670.2280883789062,
+              "w": 16.31999969482422,
+              "h": 10.393799781799316
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4780",
+            "absoluteBox": {
+              "x": 1064,
+              "y": 666.5,
+              "w": 17,
+              "h": 17
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4781",
+            "absoluteBox": {
+              "x": 1064.8499755859375,
+              "y": 669.3355712890625,
+              "w": 14.570448875427246,
+              "h": 10.479022979736328
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4783",
+            "absoluteBox": {
+              "x": 1086,
+              "y": 666.5,
+              "w": 25,
+              "h": 17
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4784",
+            "absoluteBox": {
+              "x": 1086,
+              "y": 669.9000244140625,
+              "w": 24.400089263916016,
+              "h": 11.050000190734863
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 50
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4312"
+          },
+          {
+            "nodeId": "2:4313",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4314"
+          },
+          {
+            "nodeId": "2:4777"
+          },
+          {
+            "nodeId": "2:4778"
+          },
+          {
+            "nodeId": "2:4780"
+          },
+          {
+            "nodeId": "2:4781"
+          },
+          {
+            "nodeId": "2:4783"
+          },
+          {
+            "nodeId": "2:4784"
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4313",
+          "text": "9:41"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4778",
+          "asset": "assets/vector.svg",
+          "variants": {}
+        },
+        {
+          "nodeId": "2:4781",
+          "asset": "assets/vector-2.svg",
+          "variants": {}
+        },
+        {
+          "nodeId": "2:4784",
+          "asset": "assets/vector-4.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-navigation",
+      "nodeIds": [
+        "2:4318"
+      ],
+      "name": "Navigation bar",
+      "role": "header",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4318",
+            "absoluteBox": {
+              "x": 745,
+              "y": 700,
+              "w": 390,
+              "h": 58
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 24,
+                "b": 0,
+                "l": 24
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 50,
+          "w": 390,
+          "h": 58
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4318"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-back",
+      "nodeIds": [
+        "2:4319",
+        "2:4786",
+        "2:4787"
+      ],
+      "name": "Back action",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4319",
+            "absoluteBox": {
+              "x": 769,
+              "y": 710,
+              "w": 38,
+              "h": 38
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4786",
+            "absoluteBox": {
+              "x": 778,
+              "y": 719,
+              "w": 20,
+              "h": 20
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4787",
+            "absoluteBox": {
+              "x": 782.166015625,
+              "y": 723.166015625,
+              "w": 11.668000221252441,
+              "h": 11.668000221252441
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 60,
+          "w": 38,
+          "h": 38
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4319",
+            "fills": [
+              {
+                "hex": "#ffffff",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 100
+          },
+          {
+            "nodeId": "2:4786"
+          },
+          {
+            "nodeId": "2:4787"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4787",
+          "asset": "assets/vector-54.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-favorite",
+      "nodeIds": [
+        "2:4789",
+        "2:4790"
+      ],
+      "name": "heart",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4789",
+            "absoluteBox": {
+              "x": 1089,
+              "y": 718,
+              "w": 22,
+              "h": 22
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4790",
+            "absoluteBox": {
+              "x": 1090.8326416015625,
+              "y": 721.6519775390625,
+              "w": 18.334800720214844,
+              "h": 15.598000526428223
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 344,
+          "y": 68,
+          "w": 22,
+          "h": 22
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4789"
+          },
+          {
+            "nodeId": "2:4790"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4790",
+          "asset": "assets/vector-56.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-content",
+      "nodeIds": [
+        "2:4323"
+      ],
+      "name": "Product content",
+      "role": "content stack",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4323",
+            "absoluteBox": {
+              "x": 745,
+              "y": 758,
+              "w": 390,
+              "h": 941
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 22,
+              "padding": {
+                "t": 12,
+                "r": 24,
+                "b": 24,
+                "l": 24
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 108,
+          "w": 390,
+          "h": 941
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4323"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-hero",
+      "nodeIds": [
+        "2:4326"
+      ],
+      "name": "Product photograph",
+      "role": "image",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4326",
+            "absoluteBox": {
+              "x": 769,
+              "y": 770,
+              "w": 342,
+              "h": 275
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 120,
+          "w": 342,
+          "h": 275
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4326",
+            "cornerRadius": 12
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4326",
+          "asset": "assets/product-photograph-6@2x.png",
+          "variants": {
+            "2x": "assets/product-photograph-6@2x.png",
+            "3x": "assets/product-photograph-6@3x.png"
+          }
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-organic",
+      "nodeIds": [
+        "2:4327",
+        "2:4792",
+        "2:4793",
+        "2:4329"
+      ],
+      "name": "Organic badge",
+      "role": "badge",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4327",
+            "absoluteBox": {
+              "x": 783,
+              "y": 784,
+              "w": 120,
+              "h": 27
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 7,
+                "r": 10,
+                "b": 7,
+                "l": 10
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4792",
+            "absoluteBox": {
+              "x": 793,
+              "y": 791,
+              "w": 13,
+              "h": 13
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4793",
+            "absoluteBox": {
+              "x": 795.1671142578125,
+              "y": 792.625,
+              "w": 8.665800094604492,
+              "h": 9.75
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4329",
+            "absoluteBox": {
+              "x": 811,
+              "y": 791.5,
+              "w": 82,
+              "h": 12
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 38,
+          "y": 134,
+          "w": 120,
+          "h": 27
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4327",
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100
+          },
+          {
+            "nodeId": "2:4792"
+          },
+          {
+            "nodeId": "2:4793"
+          },
+          {
+            "nodeId": "2:4329",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 10,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4329",
+          "text": "Certified organic"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4793",
+          "asset": "assets/vector-58.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-pagination",
+      "nodeIds": [
+        "2:4330",
+        "2:4331",
+        "2:4332",
+        "2:4333"
+      ],
+      "name": "Gallery pagination",
+      "role": "page indicator",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4330",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1057,
+              "w": 342,
+              "h": 5
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4331",
+            "absoluteBox": {
+              "x": 920,
+              "y": 1057,
+              "w": 20,
+              "h": 5
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4332",
+            "absoluteBox": {
+              "x": 945,
+              "y": 1057,
+              "w": 5,
+              "h": 5
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4333",
+            "absoluteBox": {
+              "x": 955,
+              "y": 1057,
+              "w": 5,
+              "h": 5
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 407,
+          "w": 342,
+          "h": 5
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4330"
+          },
+          {
+            "nodeId": "2:4331",
+            "fills": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100
+          },
+          {
+            "nodeId": "2:4332",
+            "fills": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ]
+          },
+          {
+            "nodeId": "2:4333",
+            "fills": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-introduction",
+      "nodeIds": [
+        "2:4334",
+        "2:4335",
+        "2:4336",
+        "2:4337",
+        "2:4338",
+        "2:4339",
+        "2:4795",
+        "2:4796",
+        "2:4341"
+      ],
+      "name": "Product introduction",
+      "role": "product identity",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4334",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1084,
+              "w": 342,
+              "h": 85
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4335",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1084,
+              "w": 178,
+              "h": 12
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4336",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1106,
+              "w": 342,
+              "h": 38
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4337",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1154,
+              "w": 342,
+              "h": 15
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4338",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1154,
+              "w": 170,
+              "h": 15
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4339",
+            "absoluteBox": {
+              "x": 1052,
+              "y": 1155,
+              "w": 59,
+              "h": 13
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 4,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4795",
+            "absoluteBox": {
+              "x": 1052,
+              "y": 1155,
+              "w": 13,
+              "h": 13
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4796",
+            "absoluteBox": {
+              "x": 1053.0828857421875,
+              "y": 1156.0828857421875,
+              "w": 10.834310531616211,
+              "h": 10.330702781677246
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4341",
+            "absoluteBox": {
+              "x": 1069,
+              "y": 1155,
+              "w": 42,
+              "h": 13
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 434,
+          "w": 342,
+          "h": 85
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4334"
+          },
+          {
+            "nodeId": "2:4335",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 10,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 1.600000023841858,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4336",
+            "font": {
+              "family": "Lora",
+              "style": "Regular",
+              "size": 30,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": -1,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4337"
+          },
+          {
+            "nodeId": "2:4338",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 12,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4339"
+          },
+          {
+            "nodeId": "2:4795"
+          },
+          {
+            "nodeId": "2:4796"
+          },
+          {
+            "nodeId": "2:4341",
+            "font": {
+              "family": "",
+              "style": "",
+              "size": 11,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4335",
+          "text": "VEGETABLES · SEASONAL FAVORITE"
+        },
+        {
+          "nodeId": "2:4336",
+          "text": "Heirloom tomatoes"
+        },
+        {
+          "nodeId": "2:4338",
+          "text": "Willow Creek Farm · California"
+        },
+        {
+          "nodeId": "2:4341",
+          "text": "4.9 (48)"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4796",
+          "asset": "assets/vector-60.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-price",
+      "nodeIds": [
+        "2:4343",
+        "2:4344",
+        "2:4345"
+      ],
+      "name": "Price",
+      "role": "price",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4343",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1191,
+              "w": 128,
+              "h": 34
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 6,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "BASELINE",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4344",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1191,
+              "w": 81,
+              "h": 34
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4345",
+            "absoluteBox": {
+              "x": 856,
+              "y": 1206,
+              "w": 41,
+              "h": 15
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 541,
+          "w": 128,
+          "h": 34
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4343"
+          },
+          {
+            "nodeId": "2:4344",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 28,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": -1,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4345",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 12,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4344",
+          "text": "$4.50"
+        },
+        {
+          "nodeId": "2:4345",
+          "text": "/ 500 g"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-quantity",
+      "nodeIds": [
+        "2:4346"
+      ],
+      "name": "Quantity stepper",
+      "role": "stepper",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4346",
+            "absoluteBox": {
+              "x": 1030,
+              "y": 1191,
+              "w": 81,
+              "h": 34
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 14,
+              "padding": {
+                "t": 0,
+                "r": 9,
+                "b": 0,
+                "l": 9
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 285,
+          "y": 541,
+          "w": 81,
+          "h": 34
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4346",
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 8
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-minus",
+      "nodeIds": [
+        "2:4798",
+        "2:4799"
+      ],
+      "name": "minus",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4798",
+            "absoluteBox": {
+              "x": 1039,
+              "y": 1201,
+              "w": 14,
+              "h": 14
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4799",
+            "absoluteBox": {
+              "x": 1041.916259765625,
+              "y": 1208,
+              "w": 8.167600631713867,
+              "h": 0
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 294,
+          "y": 551,
+          "w": 14,
+          "h": 14
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4798"
+          },
+          {
+            "nodeId": "2:4799"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4799",
+          "asset": "assets/vector-14.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-plus",
+      "nodeIds": [
+        "2:4801",
+        "2:4802"
+      ],
+      "name": "plus",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4801",
+            "absoluteBox": {
+              "x": 1088,
+              "y": 1201,
+              "w": 14,
+              "h": 14
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4802",
+            "absoluteBox": {
+              "x": 1090.916259765625,
+              "y": 1203.916259765625,
+              "w": 8.167600631713867,
+              "h": 8.167600631713867
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 343,
+          "y": 551,
+          "w": 14,
+          "h": 14
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4801"
+          },
+          {
+            "nodeId": "2:4802"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4802",
+          "asset": "assets/vector-16.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-sizes",
+      "nodeIds": [
+        "2:4350"
+      ],
+      "name": "Pack size",
+      "role": "size selection group",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4350",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1247,
+              "w": 342,
+              "h": 69
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 597,
+          "w": 342,
+          "h": 69
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4350"
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-size500",
+      "nodeIds": [
+        "2:4353",
+        "2:4354",
+        "2:4804",
+        "2:4805"
+      ],
+      "name": "Selected size",
+      "role": "option",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4353",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1272,
+              "w": 166,
+              "h": 44
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4354",
+            "absoluteBox": {
+              "x": 798.5,
+              "y": 1286,
+              "w": 85,
+              "h": 16
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4804",
+            "absoluteBox": {
+              "x": 891.5,
+              "y": 1287,
+              "w": 14,
+              "h": 14
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4805",
+            "absoluteBox": {
+              "x": 893.8338012695312,
+              "y": 1290.5,
+              "w": 9.332399368286133,
+              "h": 6.416199684143066
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 622,
+          "w": 166,
+          "h": 44
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4353",
+            "fills": [
+              {
+                "hex": "#e9eedf",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12
+          },
+          {
+            "nodeId": "2:4354",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 13,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4804"
+          },
+          {
+            "nodeId": "2:4805"
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4354",
+          "text": "500 g · $4.50"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4805",
+          "asset": "assets/vector-66.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-size1000",
+      "nodeIds": [
+        "2:4356",
+        "2:4357"
+      ],
+      "name": "Size option",
+      "role": "option",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4356",
+            "absoluteBox": {
+              "x": 945,
+              "y": 1272,
+              "w": 166,
+              "h": 44
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4357",
+            "absoluteBox": {
+              "x": 992.5,
+              "y": 1286,
+              "w": 71,
+              "h": 16
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 200,
+          "y": 622,
+          "w": 166,
+          "h": 44
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4356",
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12
+          },
+          {
+            "nodeId": "2:4357",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 13,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4357",
+          "text": "1 kg · $9.00"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-nutrition",
+      "nodeIds": [
+        "2:4358",
+        "2:4359",
+        "2:4360",
+        "2:4361",
+        "2:4362",
+        "2:4363",
+        "2:4364",
+        "2:4365",
+        "2:4366",
+        "2:4367",
+        "2:4368",
+        "2:4369",
+        "2:4370",
+        "2:4371",
+        "2:4372",
+        "2:4373",
+        "2:4374"
+      ],
+      "name": "Nutrition information",
+      "role": "nutrition card",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4358",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1338,
+              "w": 342,
+              "h": 105
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 16,
+              "padding": {
+                "t": 16,
+                "r": 16,
+                "b": 16,
+                "l": 16
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4359",
+            "absoluteBox": {
+              "x": 785,
+              "y": 1354,
+              "w": 310,
+              "h": 16
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4360",
+            "absoluteBox": {
+              "x": 785,
+              "y": 1354,
+              "w": 187,
+              "h": 16
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4361",
+            "absoluteBox": {
+              "x": 1050,
+              "y": 1354,
+              "w": 45,
+              "h": 12
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4362",
+            "absoluteBox": {
+              "x": 785,
+              "y": 1386,
+              "w": 310,
+              "h": 41
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "SPACE_BETWEEN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4363",
+            "absoluteBox": {
+              "x": 785,
+              "y": 1386,
+              "w": 23,
+              "h": 41
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4364",
+            "absoluteBox": {
+              "x": 785,
+              "y": 1386,
+              "w": 23,
+              "h": 24
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4365",
+            "absoluteBox": {
+              "x": 787,
+              "y": 1415,
+              "w": 19,
+              "h": 12
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4366",
+            "absoluteBox": {
+              "x": 854.6666870117188,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4367",
+            "absoluteBox": {
+              "x": 854.6666870117188,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4368",
+            "absoluteBox": {
+              "x": 862.1666870117188,
+              "y": 1415,
+              "w": 34,
+              "h": 12
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4369",
+            "absoluteBox": {
+              "x": 950.3333740234375,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4370",
+            "absoluteBox": {
+              "x": 950.3333740234375,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4371",
+            "absoluteBox": {
+              "x": 960.3333740234375,
+              "y": 1415,
+              "w": 29,
+              "h": 12
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4372",
+            "absoluteBox": {
+              "x": 1046,
+              "y": 1386,
+              "w": 49,
+              "h": 41
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4373",
+            "absoluteBox": {
+              "x": 1046,
+              "y": 1386,
+              "w": 49,
+              "h": 24
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4374",
+            "absoluteBox": {
+              "x": 1062.5,
+              "y": 1415,
+              "w": 16,
+              "h": 12
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 688,
+          "w": 342,
+          "h": 105
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4358",
+            "fills": [
+              {
+                "hex": "#e9eedf",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 18
+          },
+          {
+            "nodeId": "2:4359"
+          },
+          {
+            "nodeId": "2:4360",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 13,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4361",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4362"
+          },
+          {
+            "nodeId": "2:4363"
+          },
+          {
+            "nodeId": "2:4364",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 20,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4365",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4366"
+          },
+          {
+            "nodeId": "2:4367",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 20,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4368",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4369"
+          },
+          {
+            "nodeId": "2:4370",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 20,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4371",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4372"
+          },
+          {
+            "nodeId": "2:4373",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 20,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4374",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4360",
+          "text": "A little goodness in every bite"
+        },
+        {
+          "nodeId": "2:4361",
+          "text": "per 100 g"
+        },
+        {
+          "nodeId": "2:4364",
+          "text": "18"
+        },
+        {
+          "nodeId": "2:4365",
+          "text": "kcal"
+        },
+        {
+          "nodeId": "2:4367",
+          "text": "0.9 g"
+        },
+        {
+          "nodeId": "2:4368",
+          "text": "Protein"
+        },
+        {
+          "nodeId": "2:4370",
+          "text": "3.9 g"
+        },
+        {
+          "nodeId": "2:4371",
+          "text": "Carbs"
+        },
+        {
+          "nodeId": "2:4373",
+          "text": "0.2 g"
+        },
+        {
+          "nodeId": "2:4374",
+          "text": "Fat"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-harvest",
+      "nodeIds": [
+        "2:4375",
+        "2:4376",
+        "2:4377",
+        "2:4378",
+        "2:4807",
+        "2:4808",
+        "2:4380"
+      ],
+      "name": "About the harvest",
+      "role": "description and storage",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4375",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1465,
+              "w": 342,
+              "h": 127
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4376",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1465,
+              "w": 312,
+              "h": 28
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4377",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1503,
+              "w": 342,
+              "h": 63
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4378",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1576,
+              "w": 342,
+              "h": 16
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 8,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4807",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1576,
+              "w": 16,
+              "h": 16
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4808",
+            "absoluteBox": {
+              "x": 770.3328247070312,
+              "y": 1577.332763671875,
+              "w": 12.66719913482666,
+              "h": 12.66719913482666
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4380",
+            "absoluteBox": {
+              "x": 793,
+              "y": 1577.5,
+              "w": 318,
+              "h": 13
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 815,
+          "w": 342,
+          "h": 127
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4375"
+          },
+          {
+            "nodeId": "2:4376",
+            "font": {
+              "family": "Lora",
+              "style": "Regular",
+              "size": 22,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4377",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 13,
+              "weight": 400,
+              "lineHeight": 21.449999690055847,
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4378"
+          },
+          {
+            "nodeId": "2:4807"
+          },
+          {
+            "nodeId": "2:4808"
+          },
+          {
+            "nodeId": "2:4380",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 11,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4376",
+          "text": "Sun-ripened. Full of character."
+        },
+        {
+          "nodeId": "2:4377",
+          "text": "Sweet, juicy heirlooms grown in living soil at Willow Creek Farm. Hand-picked at peak ripeness. Lovely in salads, on toast, or just with a pinch of sea salt."
+        },
+        {
+          "nodeId": "2:4380",
+          "text": "Store at room temperature. Enjoy within 5 days."
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4808",
+          "asset": "assets/vector-68.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-delivery",
+      "nodeIds": [
+        "2:4381",
+        "2:4810",
+        "2:4811",
+        "2:4383",
+        "2:4384",
+        "2:4385"
+      ],
+      "name": "Delivery promise",
+      "role": "delivery card",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4381",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1614,
+              "w": 342,
+              "h": 61
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 14,
+                "r": 14,
+                "b": 14,
+                "l": 14
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4810",
+            "absoluteBox": {
+              "x": 783,
+              "y": 1632.5,
+              "w": 24,
+              "h": 24
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4811",
+            "absoluteBox": {
+              "x": 784.9992065429688,
+              "y": 1636.5008544921875,
+              "w": 20.00160026550293,
+              "h": 15.99839973449707
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4383",
+            "absoluteBox": {
+              "x": 819,
+              "y": 1628,
+              "w": 206,
+              "h": 33
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            }
+          },
+          {
+            "nodeId": "2:4384",
+            "absoluteBox": {
+              "x": 819,
+              "y": 1628,
+              "w": 206,
+              "h": 15
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4385",
+            "absoluteBox": {
+              "x": 819,
+              "y": 1648,
+              "w": 191,
+              "h": 13
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 964,
+          "w": 342,
+          "h": 61
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4381",
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12
+          },
+          {
+            "nodeId": "2:4810"
+          },
+          {
+            "nodeId": "2:4811"
+          },
+          {
+            "nodeId": "2:4383"
+          },
+          {
+            "nodeId": "2:4384",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 12,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#263c2d",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4385",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 11,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4384",
+          "text": "At your door tomorrow, 9 am–12 pm"
+        },
+        {
+          "nodeId": "2:4385",
+          "text": "$3.50 delivery · Free on orders $35+"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4811",
+          "asset": "assets/vector-70.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-purchase",
+      "nodeIds": [
+        "2:4386"
+      ],
+      "name": "Purchase actions",
+      "role": "purchase footer",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4386",
+            "absoluteBox": {
+              "x": 745,
+              "y": 1699,
+              "w": 390,
+              "h": 102
+            },
+            "autoLayout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 12,
+              "padding": {
+                "t": 18,
+                "r": 24,
+                "b": 8,
+                "l": 24
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 1049,
+          "w": 390,
+          "h": 102
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4386",
+            "fills": [
+              {
+                "hex": "#ffffff",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#e1e4d8",
+                "opacity": 1
+              }
+            ]
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-cart",
+      "nodeIds": [
+        "2:4388",
+        "2:4813",
+        "2:4814",
+        "2:4390"
+      ],
+      "name": "Button",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4388",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1717,
+              "w": 166,
+              "h": 52
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 9,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4813",
+            "absoluteBox": {
+              "x": 800.5,
+              "y": 1734,
+              "w": 18,
+              "h": 18
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4814",
+            "absoluteBox": {
+              "x": 801.9993896484375,
+              "y": 1737.0006103515625,
+              "w": 15.001199722290039,
+              "h": 12.000598907470703
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4390",
+            "absoluteBox": {
+              "x": 827.5,
+              "y": 1734.5,
+              "w": 76,
+              "h": 17
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 1067,
+          "w": 166,
+          "h": 52
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4388",
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 1,
+            "cornerRadius": 12
+          },
+          {
+            "nodeId": "2:4813"
+          },
+          {
+            "nodeId": "2:4814"
+          },
+          {
+            "nodeId": "2:4390",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#315d3d",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4390",
+          "text": "Add to cart"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4814",
+          "asset": "assets/vector-72.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-buy",
+      "nodeIds": [
+        "2:4391",
+        "2:4392",
+        "2:4816",
+        "2:4817"
+      ],
+      "name": "Button",
+      "role": "button",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4391",
+            "absoluteBox": {
+              "x": 947,
+              "y": 1717,
+              "w": 164,
+              "h": 52
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 9,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4392",
+            "absoluteBox": {
+              "x": 986.5,
+              "y": 1734.5,
+              "w": 58,
+              "h": 17
+            },
+            "autoLayout": {}
+          },
+          {
+            "nodeId": "2:4816",
+            "absoluteBox": {
+              "x": 1053.5,
+              "y": 1734,
+              "w": 18,
+              "h": 18
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4817",
+            "absoluteBox": {
+              "x": 1057.2493896484375,
+              "y": 1737.7493896484375,
+              "w": 10.501199722290039,
+              "h": 10.501199722290039
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 202,
+          "y": 1067,
+          "w": 164,
+          "h": 52
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4391",
+            "fills": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokes": [
+              {
+                "hex": "#315d3d",
+                "opacity": 1
+              }
+            ],
+            "strokeWeight": 0,
+            "cornerRadius": 12
+          },
+          {
+            "nodeId": "2:4392",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          },
+          {
+            "nodeId": "2:4816"
+          },
+          {
+            "nodeId": "2:4817"
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4392",
+          "text": "Buy now"
+        }
+      ],
+      "resourceRefs": [
+        {
+          "nodeId": "2:4817",
+          "asset": "assets/vector-36.svg",
+          "variants": {}
+        }
+      ],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Meaningful button label, button trait and minimum 44pt hit target; selected state for size options. Actual hit regions and labels need approval/verification."
+      },
+      "interactive": true
+    },
+    {
+      "id": "PD-total",
+      "nodeIds": [
+        "2:4394"
+      ],
+      "name": "Total",
+      "role": "summary",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4394",
+            "absoluteBox": {
+              "x": 769,
+              "y": 1781,
+              "w": 342,
+              "h": 12
+            },
+            "autoLayout": {}
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 24,
+          "y": 1131,
+          "w": 342,
+          "h": 12
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4394",
+            "font": {
+              "family": "Inter",
+              "style": "Regular",
+              "size": 10,
+              "weight": 400,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "CENTER"
+            },
+            "color": {
+              "hex": "#7a8173",
+              "opacity": 1
+            }
+          }
+        ]
+      },
+      "copy": [
+        {
+          "nodeId": "2:4394",
+          "text": "1 pack · 500 g · $4.50"
+        }
+      ],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    },
+    {
+      "id": "PD-home",
+      "nodeIds": [
+        "2:4395",
+        "2:4396"
+      ],
+      "name": "Home indicator",
+      "role": "system chrome",
+      "layout": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4395",
+            "absoluteBox": {
+              "x": 745,
+              "y": 1801,
+              "w": 390,
+              "h": 30
+            },
+            "autoLayout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 0,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 8,
+                "l": 0
+              },
+              "primaryAxisAlign": "CENTER",
+              "counterAxisAlign": "MAX",
+              "sizingH": "FILL",
+              "sizingV": "FIXED"
+            }
+          },
+          {
+            "nodeId": "2:4396",
+            "absoluteBox": {
+              "x": 877,
+              "y": 1819,
+              "w": 126,
+              "h": 4
+            },
+            "autoLayout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ],
+        "derivedScreenRelativeBox": {
+          "x": 0,
+          "y": 1151,
+          "w": 390,
+          "h": 30
+        },
+        "derivedNote": "Screen-relative coordinates subtract exported screen origin (745,650); no responsiveness inferred."
+      },
+      "appearance": {
+        "sourceKind": "observed",
+        "nodes": [
+          {
+            "nodeId": "2:4395"
+          },
+          {
+            "nodeId": "2:4396",
+            "fills": [
+              {
+                "hex": "#263c2d",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100
+          }
+        ]
+      },
+      "copy": [],
+      "resourceRefs": [],
+      "accessibility": {
+        "observed": "No accessibility metadata exported.",
+        "proposed": "Logical reading order; combine related label/value text; decorative vectors excluded from focus where appropriate. Not observed implementation."
+      },
+      "interactive": false
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "Tap PD-back (Back action)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4319",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-buy (Button)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4391",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-cart (Button)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4388",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-favorite (heart)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4789",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-minus (minus)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4798",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-plus (plus)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4801",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-size1000 (Size option)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4356",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    },
+    {
+      "trigger": "Tap PD-size500 (Selected size)",
+      "destination": "unknown",
+      "sourceKind": "unknown",
+      "sourceEvidence": [
+        "2:4353",
+        "design.png: visible affordance only; no prototype connection, routing, state or API contract supplied"
+      ],
+      "guard": "unknown",
+      "backBehavior": "unknown"
+    }
+  ],
+  "questions": [
+    "What is the Back destination and entry/back-stack behavior?",
+    "Does the heart save a favorite, require authentication, and persist remotely; what are saved, pending and failure states?",
+    "Are gallery images swipeable or pagination dots tappable? Only one photo and three indicators are supplied; provide other assets and interaction contract.",
+    "Are farm name, rating, organic badge or delivery card interactive? No links or prototypes are evidenced.",
+    "What are quantity minimum/maximum, stock constraints, repeated-tap behavior and persistence? Is quantity retained after changing pack size?",
+    "When 1 kg is selected, should price/unit/total update to $9.00, / 1 kg and 1 pack · 1 kg · $9.00? This is a proposal, not observed.",
+    "What are Add to cart and Buy now destinations, API payloads, login guards, loading/error/cancellation and retry contracts?",
+    "How are availability, delivery day/time/fee, currency, nutrition and product details fetched and refreshed; what are empty/offline/error states?",
+    "Is content scrollable, is the purchase footer pinned, and what smaller device, safe-area, Dynamic Type, locale and theme behaviors are approved?",
+    "Provide font licenses/files, actual referenced assets and approved comparison device/tolerances; these are export references, not verified asset files."
+  ],
+  "unitCases": [
+    {
+      "caseId": "UT-PD-001",
+      "title": "Observed fixture initial values",
+      "preconditions": "Supplied design fixture loaded; no API assumed.",
+      "steps": [
+        "Construct presentation fixture from exported copy.",
+        "Read displayed price, quantity, selected size and summary."
+      ],
+      "expectedResults": [
+        "Price $4.50; unit / 500 g; quantity 1.",
+        "500 g · $4.50 selected; 1 kg · $9.00 unselected.",
+        "Summary exactly 1 pack · 500 g · $4.50."
+      ],
+      "componentIds": [
+        "PD-price",
+        "PD-quantity",
+        "PD-size500",
+        "PD-size1000",
+        "PD-total"
+      ],
+      "categories": [
+        "initial-state"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UT-PD-002",
+      "title": "Quantity arithmetic and lower boundary proposal",
+      "preconditions": "Pending approval: minimum 1, maximum 99, increments of 1, no stock restriction; fixture price $4.50.",
+      "steps": [
+        "From 1 increment once.",
+        "Decrement twice.",
+        "From 99 increment once."
+      ],
+      "expectedResults": [
+        "Proposed quantity becomes 2 and summary 2 packs · 1 kg · $9.00.",
+        "Proposed decrement to 1 then reject next decrement: quantity remains 1, total $4.50.",
+        "Proposed overflow rejected: quantity remains 99. Do not implement these limits without decision."
+      ],
+      "componentIds": [
+        "PD-plus",
+        "PD-minus",
+        "PD-quantity",
+        "PD-total"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-PD-003",
+      "title": "Size change and repeat selection proposal",
+      "preconditions": "Pending approval of price recomputation and quantity retention. Start 1 pack 500 g.",
+      "steps": [
+        "Select 1 kg once.",
+        "Select 1 kg again.",
+        "Select 500 g."
+      ],
+      "expectedResults": [
+        "Proposed exactly one selected option; 1 kg price $9.00, unit / 1 kg and total 1 pack · 1 kg · $9.00.",
+        "Reselection leaves quantity 1 and emits zero additional state transitions.",
+        "Return restores $4.50, / 500 g and initial total."
+      ],
+      "componentIds": [
+        "PD-size500",
+        "PD-size1000",
+        "PD-price",
+        "PD-total"
+      ],
+      "categories": [
+        "validation",
+        "rapid-tap"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-PD-004",
+      "title": "Purchase pending and error proposal",
+      "preconditions": "Cart API/route unapproved. Proposed injectable fake repository; initial quantity 1 and 500 g.",
+      "steps": [
+        "Tap Add to cart 10 times during pending request.",
+        "Complete fake request with timeout.",
+        "Retry once; complete fake request successfully."
+      ],
+      "expectedResults": [
+        "Proposed request count remains 1 while pending; payload quantity 1 and size 500 g.",
+        "Proposed show actionable error, retain size/quantity, perform zero navigation and reenable control.",
+        "Proposed exactly one new request (count 2); success destination remains decision dependent. No paid/order state inferred."
+      ],
+      "componentIds": [
+        "PD-cart",
+        "PD-quantity",
+        "PD-size500"
+      ],
+      "categories": [
+        "rapid-tap",
+        "errors"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-PD-005",
+      "title": "Favorite cancellation and lifecycle proposal",
+      "preconditions": "Favorite persistence unapproved; proposed fake repository initially unsaved.",
+      "steps": [
+        "Tap heart; cancel pending save by leaving screen.",
+        "Return and rerender twice.",
+        "Inject save failure on next tap."
+      ],
+      "expectedResults": [
+        "Proposed cancellation causes zero late state updates to dismissed view.",
+        "Proposed rerenders issue zero mutation requests and show last confirmed state.",
+        "Proposed failure retains unsaved state and exposes retry; no successful save inferred."
+      ],
+      "componentIds": [
+        "PD-favorite",
+        "PD-back"
+      ],
+      "categories": [
+        "lifecycle",
+        "errors"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UT-PD-006",
+      "title": "Route provenance is unresolved",
+      "preconditions": "Only supplied tree/screenshot available.",
+      "steps": [
+        "Inspect flow records for Back and Buy now.",
+        "Inspect remaining interactive flow records."
+      ],
+      "expectedResults": [
+        "All eight affordance flows have destination unknown and sourceKind unknown.",
+        "No login/cart/checkout destination or API contract asserted as observed. Runtime navigation tests blocked until decisions exist."
+      ],
+      "componentIds": [
+        "PD-cart",
+        "PD-back",
+        "PD-size500",
+        "PD-buy",
+        "PD-minus",
+        "PD-plus",
+        "PD-favorite",
+        "PD-size1000"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    }
+  ],
+  "uiCases": [
+    {
+      "caseId": "UI-PD-SCREEN",
+      "title": "Render Heirloom tomato details",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-screen using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-screen"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-STATUS",
+      "title": "Render Status bar",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-status using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-status"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-NAVIGATION",
+      "title": "Render Navigation bar",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-navigation using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-navigation"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-BACK",
+      "title": "Render Back action",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-back using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-back"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-FAVORITE",
+      "title": "Render heart",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-favorite using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-favorite"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-CONTENT",
+      "title": "Render Product content",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-content using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-content"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-HERO",
+      "title": "Render Product photograph",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-hero using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-hero"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-ORGANIC",
+      "title": "Render Organic badge",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-organic using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-organic"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-PAGINATION",
+      "title": "Render Gallery pagination",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-pagination using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-pagination"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-INTRODUCTION",
+      "title": "Render Product introduction",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-introduction using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-introduction"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-PRICE",
+      "title": "Render Price",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-price using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-price"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-QUANTITY",
+      "title": "Render Quantity stepper",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-quantity using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-quantity"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-MINUS",
+      "title": "Render minus",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-minus using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-minus"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-PLUS",
+      "title": "Render plus",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-plus using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-plus"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-SIZES",
+      "title": "Render Pack size",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-sizes using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-sizes"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-SIZE500",
+      "title": "Render Selected size",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-size500 using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-size500"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-SIZE1000",
+      "title": "Render Size option",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-size1000 using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-size1000"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-NUTRITION",
+      "title": "Render Nutrition information",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-nutrition using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-nutrition"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-HARVEST",
+      "title": "Render About the harvest",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-harvest using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-harvest"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-DELIVERY",
+      "title": "Render Delivery promise",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-delivery using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-delivery"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-PURCHASE",
+      "title": "Render Purchase actions",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-purchase using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-purchase"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-CART",
+      "title": "Render Button",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-cart using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-cart"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-BUY",
+      "title": "Render Button",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-buy using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-buy"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-TOTAL",
+      "title": "Render Total",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-total using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-total"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-HOME",
+      "title": "Render Home indicator",
+      "preconditions": "Reference fixture at 390×1181; screenshot is design evidence, not app capture.",
+      "steps": [
+        "Present product details fixture.",
+        "Locate PD-home using node-linked view mapping.",
+        "Compare geometry, appearance, exact copy and resource references to component specification."
+      ],
+      "expectedResults": [
+        "All listed source node copy is exact; no substitutions.",
+        "Exported geometry, typography, color, border and radius reproduced at reference viewport.",
+        "Use listed assets/variants if provided; missing resource is a blocker, not substitute success."
+      ],
+      "componentIds": [
+        "PD-home"
+      ],
+      "categories": [
+        "presence",
+        "visual"
+      ],
+      "behaviorSource": "observed"
+    },
+    {
+      "caseId": "UI-PD-NEG",
+      "title": "Negative hit regions proposal",
+      "preconditions": "Hit region policy pending; spy action handlers installed.",
+      "steps": [
+        "Tap nutrition heading, product name and blank 12pt gap between purchase buttons."
+      ],
+      "expectedResults": [
+        "Proposed zero purchase, favorite or size callbacks; no navigation; quantity stays 1 and summary unchanged."
+      ],
+      "componentIds": [
+        "PD-nutrition",
+        "PD-introduction",
+        "PD-cart",
+        "PD-buy",
+        "PD-total"
+      ],
+      "categories": [
+        "validation"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-PD-A11Y",
+      "title": "VoiceOver and touch targets proposal",
+      "preconditions": "Accessibility design pending; reference state and VoiceOver enabled.",
+      "steps": [
+        "Traverse screen from header to footer.",
+        "Inspect back, favorite, minus/plus, sizes and purchase labels/traits.",
+        "Activate 1 kg via VoiceOver under proposed size policy."
+      ],
+      "expectedResults": [
+        "Proposed all 8 controls reachable once with meaningful labels; minus/plus speak decrease/increase quantity and current value 1.",
+        "Proposed selected size announced; decorative vectors not independently focused; each control has 44pt minimum hit target without overlap.",
+        "Proposed one size update and selected 1 kg announcement; concrete recomputation follows UT-PD-003 pending approval."
+      ],
+      "componentIds": [
+        "PD-cart",
+        "PD-back",
+        "PD-size500",
+        "PD-buy",
+        "PD-minus",
+        "PD-plus",
+        "PD-favorite",
+        "PD-size1000"
+      ],
+      "categories": [
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-PD-RESP",
+      "title": "Small viewport and text scaling proposal",
+      "preconditions": "Supported devices/pinned-footer policy unapproved; proposed 320×568 and 430×932 plus largest accessibility text.",
+      "steps": [
+        "Render each viewport.",
+        "Scroll to storage, delivery and purchase actions.",
+        "Increase text to largest accessibility size."
+      ],
+      "expectedResults": [
+        "Proposed all exact text reachable without clipping/overlap; buttons remain individually operable.",
+        "Proposed status/header and home safe areas unobstructed; full delivery and summary readable.",
+        "Reflow/scroll strategy and pinned purchase treatment await decision; no original fixed-frame scaling claimed."
+      ],
+      "componentIds": [
+        "PD-screen",
+        "PD-status",
+        "PD-navigation",
+        "PD-back",
+        "PD-favorite",
+        "PD-content",
+        "PD-hero",
+        "PD-organic",
+        "PD-pagination",
+        "PD-introduction",
+        "PD-price",
+        "PD-quantity",
+        "PD-minus",
+        "PD-plus",
+        "PD-sizes",
+        "PD-size500",
+        "PD-size1000",
+        "PD-nutrition",
+        "PD-harvest",
+        "PD-delivery",
+        "PD-purchase",
+        "PD-cart",
+        "PD-buy",
+        "PD-total",
+        "PD-home"
+      ],
+      "categories": [
+        "responsive",
+        "accessibility"
+      ],
+      "behaviorSource": "proposed"
+    },
+    {
+      "caseId": "UI-PD-ACTION-BACK",
+      "title": "Action contract for back unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-back affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-back"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-FAVORITE",
+      "title": "Action contract for favorite unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-favorite affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-favorite"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-MINUS",
+      "title": "Action contract for minus unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-minus affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-minus"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-PLUS",
+      "title": "Action contract for plus unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-plus affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-plus"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-SIZE500",
+      "title": "Action contract for size500 unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-size500 affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-size500"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-SIZE1000",
+      "title": "Action contract for size1000 unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-size1000 affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-size1000"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-CART",
+      "title": "Action contract for cart unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-cart affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-cart"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    },
+    {
+      "caseId": "UI-PD-ACTION-BUY",
+      "title": "Action contract for buy unresolved",
+      "preconditions": "No approved route/state/API contract.",
+      "steps": [
+        "Identify visible PD-buy affordance.",
+        "Review provided export for prototype target."
+      ],
+      "expectedResults": [
+        "Control presence/style is covered by rendering case.",
+        "No prototype target exists in supplied evidence; destination and runtime expected state remain unknown. Do not mark a guessed route as passing."
+      ],
+      "componentIds": [
+        "PD-buy"
+      ],
+      "categories": [
+        "navigation"
+      ],
+      "behaviorSource": "unknown"
+    }
+  ],
+  "sourceEvidence": {
+    "tree": "evaluations/tasks/product-details/design.json",
+    "screenshot": "evaluations/tasks/product-details/design.png",
+    "sha256": {
+      "evaluations/tasks/product-details/design.json": "abeeda6ac6e01c16d121b56797d6fe64fa53648a2ee931ca68d5aeb03efa79df",
+      "evaluations/tasks/product-details/design.png": "64fbcbb479ab3e541f5f2c02a025ae368d7610940635c8a2d370b445c1786981"
+    },
+    "screenshotInspected": true
+  },
+  "layoutRules": {
+    "observed": "390×1181 frame at (745,650), vertical hug-height stack, cream background. Status 50, navigation 58, product content 941, purchase 102, home 30. Product stack has 24 horizontal padding, 12 top, 24 bottom, 22 spacing.",
+    "unknown": "Scroll/pinning/device scale and native safe-area implementation not exported."
+  },
+  "toolAccessLimits": [
+    "Offline raw export and screenshot only; no authenticated Figma prototype/API connector was used.",
+    "Referenced asset/font files were not supplied within task evidence; only resource paths and exported geometry inspected.",
+    "No run directory or scoped manifest supplied; no parent workflow state/approvals modified.",
+    "No app source, simulator/device capture or live Jira available to this analysis. Tests specified, not executed; visual comparison not run.",
+    "Draft JSON/story requested by task; not a gate-approved production specification."
+  ],
+  "story": {
+    "id": "ST-PD-001",
+    "requirementIds": [
+      "REQ-PD-VISUAL",
+      "REQ-PD-CONTROLS",
+      "REQ-PD-ACCESS"
+    ],
+    "purpose": "As a shopper, I can inspect heirloom tomatoes, size/quantity choices, nutrition, storage and delivery information before choosing a purchase action.",
+    "status": "Draft; routing and API blocked on decisions",
+    "scope": [
+      "Reproduce supplied screen anatomy and fixture state",
+      "Specify unresolved interactions and test proposals"
+    ],
+    "outOfScope": [
+      "Unapproved checkout/payment/authentication/API behavior",
+      "Analytics",
+      "Additional themes/locales absent from evidence"
+    ],
+    "apiImpact": "Unknown: purchase/favorite/data fetch need contracts; no API behavior evidenced.",
+    "dataImpact": "Unknown: product, size, quantity, stock and favorite ownership/persistence unresolved.",
+    "securityImpact": "Unknown for authenticated writes; no credentials/payment data design supplied. Offline draft has no external effect.",
+    "environmentImpact": "None for draft analysis; implementation device/build environments not provided.",
+    "dependencies": [
+      "Approved behavior answers",
+      "Asset and font deliveries",
+      "Approved device/theme/locale and comparison criteria"
+    ],
+    "definitionOfDone": [
+      "Resolve material unknowns before production/Jira gate",
+      "Trace source component IDs to criteria and cases",
+      "Run unit/UI tests on actual implementation and preserve receipts",
+      "Capture actual app at matching device/state and inspect component fidelity; record real diff metrics",
+      "Verify rendered Jira description and child parent links only if external writes later authorized"
+    ]
+  }
+}

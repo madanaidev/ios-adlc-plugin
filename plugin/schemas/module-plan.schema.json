@@ -1,0 +1,104 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "modules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outOfScope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decisionSource": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirementIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "screenIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "flows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "trigger": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "destination": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sourceEvidence": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sourceKind": {
+                  "enum": [
+                    "observed",
+                    "approved"
+                  ]
+                }
+              },
+              "required": [
+                "trigger",
+                "destination",
+                "sourceEvidence",
+                "sourceKind"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "purpose",
+          "scope",
+          "outOfScope",
+          "decisionSource",
+          "requirementIds",
+          "screenIds",
+          "flows"
+        ]
+      }
+    }
+  },
+  "required": [
+    "modules"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

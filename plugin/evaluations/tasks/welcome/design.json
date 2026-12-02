@@ -1,0 +1,770 @@
+{
+  "nodeId": "2:3859",
+  "page": "Page 1",
+  "tree": {
+    "id": "2:3859",
+    "name": "Splash",
+    "type": "FRAME",
+    "box": {
+      "x": -195,
+      "y": -450,
+      "w": 390,
+      "h": 900
+    },
+    "fills": [
+      {
+        "hex": "#203b2a",
+        "opacity": 1
+      }
+    ],
+    "layout": {
+      "mode": "VERTICAL",
+      "itemSpacing": 0,
+      "padding": {
+        "t": 0,
+        "r": 0,
+        "b": 0,
+        "l": 0
+      },
+      "primaryAxisAlign": "MIN",
+      "counterAxisAlign": "MIN",
+      "sizingH": "FIXED",
+      "sizingV": "FIXED"
+    },
+    "children": [
+      {
+        "id": "2:3860",
+        "name": "Farm harvest",
+        "type": "RECTANGLE",
+        "box": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "asset": "assets/farm-harvest@2x.png",
+        "assets": {
+          "2x": "assets/farm-harvest@2x.png",
+          "3x": "assets/farm-harvest@3x.png"
+        },
+        "layout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        }
+      },
+      {
+        "id": "2:3861",
+        "name": "Photo scrim",
+        "type": "RECTANGLE",
+        "box": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 900
+        },
+        "layout": {
+          "mode": "NONE",
+          "sizingH": "FIXED",
+          "sizingV": "FIXED"
+        }
+      },
+      {
+        "id": "2:3862",
+        "name": "Status bar",
+        "type": "FRAME",
+        "box": {
+          "x": -195,
+          "y": -450,
+          "w": 390,
+          "h": 50
+        },
+        "layout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 24,
+            "b": 0,
+            "l": 24
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "CENTER",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "children": [
+          {
+            "id": "2:3863",
+            "name": "Time",
+            "type": "TEXT",
+            "box": {
+              "x": -171,
+              "y": -433.5,
+              "w": 30,
+              "h": 17
+            },
+            "text": "9:41",
+            "font": {
+              "family": "Inter",
+              "style": "Semi Bold",
+              "size": 14,
+              "weight": 600,
+              "lineHeight": "auto",
+              "letterSpacing": 0,
+              "textCase": "ORIGINAL",
+              "textDecoration": "NONE",
+              "align": "LEFT"
+            },
+            "color": {
+              "hex": "#faf8f1",
+              "opacity": 1
+            }
+          },
+          {
+            "id": "2:3864",
+            "name": "Device status",
+            "type": "FRAME",
+            "box": {
+              "x": 102,
+              "y": -433.5,
+              "w": 69,
+              "h": 17
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "itemSpacing": 5,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "HUG",
+              "sizingV": "HUG"
+            },
+            "children": [
+              {
+                "id": "2:4516",
+                "name": "ios-signal",
+                "type": "FRAME",
+                "box": {
+                  "x": 102,
+                  "y": -433.5,
+                  "w": 17,
+                  "h": 17
+                },
+                "layout": {
+                  "mode": "NONE",
+                  "sizingH": "FIXED",
+                  "sizingV": "FIXED"
+                },
+                "children": [
+                  {
+                    "id": "2:4517",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "box": {
+                      "x": 102,
+                      "y": -429.77191162109375,
+                      "w": 16.31999969482422,
+                      "h": 10.393799781799316
+                    },
+                    "asset": "assets/vector-238.svg"
+                  }
+                ]
+              },
+              {
+                "id": "2:4519",
+                "name": "ios-wifi-signal",
+                "type": "FRAME",
+                "box": {
+                  "x": 124,
+                  "y": -433.5,
+                  "w": 17,
+                  "h": 17
+                },
+                "layout": {
+                  "mode": "NONE",
+                  "sizingH": "FIXED",
+                  "sizingV": "FIXED"
+                },
+                "children": [
+                  {
+                    "id": "2:4520",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "box": {
+                      "x": 124.8499984741211,
+                      "y": -430.6643981933594,
+                      "w": 14.570448875427246,
+                      "h": 10.479022979736328
+                    },
+                    "asset": "assets/vector-240.svg"
+                  }
+                ]
+              },
+              {
+                "id": "2:4522",
+                "name": "ios-battery-full",
+                "type": "FRAME",
+                "box": {
+                  "x": 146,
+                  "y": -433.5,
+                  "w": 25,
+                  "h": 17
+                },
+                "layout": {
+                  "mode": "NONE",
+                  "sizingH": "FIXED",
+                  "sizingV": "FIXED"
+                },
+                "children": [
+                  {
+                    "id": "2:4523",
+                    "name": "Vector",
+                    "type": "VECTOR",
+                    "box": {
+                      "x": 146,
+                      "y": -430.1000061035156,
+                      "w": 24.400089263916016,
+                      "h": 11.050000190734863
+                    },
+                    "asset": "assets/vector-242.svg"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2:3868",
+        "name": "Welcome",
+        "type": "FRAME",
+        "box": {
+          "x": -195,
+          "y": -400,
+          "w": 390,
+          "h": 820
+        },
+        "layout": {
+          "mode": "VERTICAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 26,
+            "r": 28,
+            "b": 14,
+            "l": 28
+          },
+          "primaryAxisAlign": "SPACE_BETWEEN",
+          "counterAxisAlign": "MIN",
+          "sizingH": "FILL",
+          "sizingV": "FILL"
+        },
+        "children": [
+          {
+            "id": "2:3869",
+            "name": "Brand lockup",
+            "type": "FRAME",
+            "box": {
+              "x": -167,
+              "y": -374,
+              "w": 334,
+              "h": 57
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 10,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "CENTER",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            },
+            "children": [
+              {
+                "id": "2:3870",
+                "name": "Brand",
+                "type": "FRAME",
+                "box": {
+                  "x": -90,
+                  "y": -374,
+                  "w": 180,
+                  "h": 35
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "itemSpacing": 8,
+                  "padding": {
+                    "t": 0,
+                    "r": 0,
+                    "b": 0,
+                    "l": 0
+                  },
+                  "primaryAxisAlign": "MIN",
+                  "counterAxisAlign": "CENTER",
+                  "sizingH": "HUG",
+                  "sizingV": "HUG"
+                },
+                "children": [
+                  {
+                    "id": "2:4525",
+                    "name": "sprout",
+                    "type": "FRAME",
+                    "box": {
+                      "x": -90,
+                      "y": -373.5,
+                      "w": 34,
+                      "h": 34
+                    },
+                    "layout": {
+                      "mode": "NONE",
+                      "sizingH": "FIXED",
+                      "sizingV": "FIXED"
+                    },
+                    "children": [
+                      {
+                        "id": "2:4526",
+                        "name": "Vector",
+                        "type": "VECTOR",
+                        "box": {
+                          "x": -84.33219909667969,
+                          "y": -369.25,
+                          "w": 22.664400100708008,
+                          "h": 25.5
+                        },
+                        "asset": "assets/vector-244.svg"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2:3872",
+                    "name": "Wordmark",
+                    "type": "TEXT",
+                    "box": {
+                      "x": -48,
+                      "y": -374,
+                      "w": 138,
+                      "h": 35
+                    },
+                    "text": "field & folk",
+                    "font": {
+                      "family": "Lora",
+                      "style": "SemiBold",
+                      "size": 27,
+                      "weight": 600,
+                      "lineHeight": "auto",
+                      "letterSpacing": -0.699999988079071,
+                      "textCase": "ORIGINAL",
+                      "textDecoration": "NONE",
+                      "align": "LEFT"
+                    },
+                    "color": {
+                      "hex": "#faf8f1",
+                      "opacity": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:3873",
+                "name": "Brand promise",
+                "type": "TEXT",
+                "box": {
+                  "x": -83,
+                  "y": -329,
+                  "w": 166,
+                  "h": 12
+                },
+                "text": "GOOD FOOD. ROOTED IN NATURE.",
+                "font": {
+                  "family": "Inter",
+                  "style": "Medium",
+                  "size": 10,
+                  "weight": 500,
+                  "lineHeight": "auto",
+                  "letterSpacing": 2.5,
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "align": "LEFT"
+                },
+                "color": {
+                  "hex": "#faf8f1",
+                  "opacity": 1
+                }
+              }
+            ]
+          },
+          {
+            "id": "2:3874",
+            "name": "Welcome message",
+            "type": "FRAME",
+            "box": {
+              "x": -167,
+              "y": 61,
+              "w": 334,
+              "h": 345
+            },
+            "layout": {
+              "mode": "VERTICAL",
+              "itemSpacing": 22,
+              "padding": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+              },
+              "primaryAxisAlign": "MIN",
+              "counterAxisAlign": "MIN",
+              "sizingH": "FILL",
+              "sizingV": "HUG"
+            },
+            "children": [
+              {
+                "id": "2:3875",
+                "name": "Harvest badge",
+                "type": "FRAME",
+                "box": {
+                  "x": -167,
+                  "y": 61,
+                  "w": 211,
+                  "h": 16
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "itemSpacing": 7,
+                  "padding": {
+                    "t": 0,
+                    "r": 0,
+                    "b": 0,
+                    "l": 0
+                  },
+                  "primaryAxisAlign": "MIN",
+                  "counterAxisAlign": "CENTER",
+                  "sizingH": "HUG",
+                  "sizingV": "HUG"
+                },
+                "children": [
+                  {
+                    "id": "2:4528",
+                    "name": "sprout",
+                    "type": "FRAME",
+                    "box": {
+                      "x": -167,
+                      "y": 61,
+                      "w": 16,
+                      "h": 16
+                    },
+                    "layout": {
+                      "mode": "NONE",
+                      "sizingH": "FIXED",
+                      "sizingV": "FIXED"
+                    },
+                    "children": [
+                      {
+                        "id": "2:4529",
+                        "name": "Vector",
+                        "type": "VECTOR",
+                        "box": {
+                          "x": -164.33279418945312,
+                          "y": 63,
+                          "w": 10.665599822998047,
+                          "h": 12
+                        },
+                        "asset": "assets/vector-246.svg"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "2:3877",
+                    "name": "Overline",
+                    "type": "TEXT",
+                    "box": {
+                      "x": -144,
+                      "y": 62.5,
+                      "w": 188,
+                      "h": 13
+                    },
+                    "text": "FROM OUR FARMS TO YOUR TABLE",
+                    "font": {
+                      "family": "Inter",
+                      "style": "Semi Bold",
+                      "size": 11,
+                      "weight": 600,
+                      "lineHeight": "auto",
+                      "letterSpacing": 1.5,
+                      "textCase": "ORIGINAL",
+                      "textDecoration": "NONE",
+                      "align": "LEFT"
+                    },
+                    "color": {
+                      "hex": "#e2e9dc",
+                      "opacity": 1
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "2:3878",
+                "name": "Headline",
+                "type": "TEXT",
+                "box": {
+                  "x": -167,
+                  "y": 99,
+                  "w": 334,
+                  "h": 94
+                },
+                "text": "A little closer\nto the earth.",
+                "font": {
+                  "family": "Lora",
+                  "style": "Regular",
+                  "size": 43,
+                  "weight": 400,
+                  "lineHeight": 47.30000102519989,
+                  "letterSpacing": -1.2999999523162842,
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "align": "LEFT"
+                },
+                "color": {
+                  "hex": "#faf8f1",
+                  "opacity": 1
+                }
+              },
+              {
+                "id": "2:3879",
+                "name": "Description",
+                "type": "TEXT",
+                "box": {
+                  "x": -167,
+                  "y": 215,
+                  "w": 334,
+                  "h": 44
+                },
+                "text": "Seasonal produce, honest growers, and a fresh start for your everyday.",
+                "font": {
+                  "family": "Inter",
+                  "style": "Regular",
+                  "size": 14,
+                  "weight": 400,
+                  "lineHeight": 22.40000033378601,
+                  "letterSpacing": 0,
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "align": "LEFT"
+                },
+                "color": {
+                  "hex": "#e2e9dc",
+                  "opacity": 1
+                }
+              },
+              {
+                "id": "2:3880",
+                "name": "Get started",
+                "type": "FRAME",
+                "box": {
+                  "x": -167,
+                  "y": 281,
+                  "w": 334,
+                  "h": 54
+                },
+                "fills": [
+                  {
+                    "hex": "#faf8f1",
+                    "opacity": 1
+                  }
+                ],
+                "cornerRadius": 12,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "itemSpacing": 14,
+                  "padding": {
+                    "t": 0,
+                    "r": 0,
+                    "b": 0,
+                    "l": 0
+                  },
+                  "primaryAxisAlign": "CENTER",
+                  "counterAxisAlign": "CENTER",
+                  "sizingH": "FILL",
+                  "sizingV": "FIXED"
+                },
+                "children": [
+                  {
+                    "id": "2:3881",
+                    "name": "Label",
+                    "type": "TEXT",
+                    "box": {
+                      "x": -108,
+                      "y": 299.5,
+                      "w": 183,
+                      "h": 17
+                    },
+                    "text": "Let’s grow something good",
+                    "font": {
+                      "family": "Inter",
+                      "style": "Semi Bold",
+                      "size": 14,
+                      "weight": 600,
+                      "lineHeight": "auto",
+                      "letterSpacing": 0,
+                      "textCase": "ORIGINAL",
+                      "textDecoration": "NONE",
+                      "align": "LEFT"
+                    },
+                    "color": {
+                      "hex": "#315d3d",
+                      "opacity": 1
+                    }
+                  },
+                  {
+                    "id": "2:4531",
+                    "name": "arrow-right",
+                    "type": "FRAME",
+                    "box": {
+                      "x": 89,
+                      "y": 298.5,
+                      "w": 19,
+                      "h": 19
+                    },
+                    "layout": {
+                      "mode": "NONE",
+                      "sizingH": "FIXED",
+                      "sizingV": "FIXED"
+                    },
+                    "children": [
+                      {
+                        "id": "2:4532",
+                        "name": "Vector",
+                        "type": "VECTOR",
+                        "box": {
+                          "x": 92.95770263671875,
+                          "y": 302.45770263671875,
+                          "w": 11.084600448608398,
+                          "h": 11.084600448608398
+                        },
+                        "asset": "assets/vector-248.svg"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "2:3883",
+                "name": "Login prompt",
+                "type": "TEXT",
+                "box": {
+                  "x": -167,
+                  "y": 357,
+                  "w": 334,
+                  "h": 15
+                },
+                "text": "Already part of the family?  Log in",
+                "font": {
+                  "family": "Inter",
+                  "style": "Regular",
+                  "size": 12,
+                  "weight": 400,
+                  "lineHeight": "auto",
+                  "letterSpacing": 0,
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "align": "CENTER"
+                },
+                "color": {
+                  "hex": "#e2e9dc",
+                  "opacity": 1
+                }
+              },
+              {
+                "id": "2:3884",
+                "name": "Organic assurance",
+                "type": "TEXT",
+                "box": {
+                  "x": -167,
+                  "y": 394,
+                  "w": 334,
+                  "h": 12
+                },
+                "text": "100% ORGANIC  ·  ALWAYS SEASONAL",
+                "font": {
+                  "family": "Inter",
+                  "style": "Regular",
+                  "size": 10,
+                  "weight": 400,
+                  "lineHeight": "auto",
+                  "letterSpacing": 1,
+                  "textCase": "ORIGINAL",
+                  "textDecoration": "NONE",
+                  "align": "CENTER"
+                },
+                "color": {
+                  "hex": "#e2e9dc",
+                  "opacity": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "2:3885",
+        "name": "Home indicator",
+        "type": "FRAME",
+        "box": {
+          "x": -195,
+          "y": 420,
+          "w": 390,
+          "h": 30
+        },
+        "layout": {
+          "mode": "HORIZONTAL",
+          "itemSpacing": 0,
+          "padding": {
+            "t": 0,
+            "r": 0,
+            "b": 8,
+            "l": 0
+          },
+          "primaryAxisAlign": "CENTER",
+          "counterAxisAlign": "MAX",
+          "sizingH": "FILL",
+          "sizingV": "FIXED"
+        },
+        "children": [
+          {
+            "id": "2:3886",
+            "name": "Gesture handle",
+            "type": "RECTANGLE",
+            "box": {
+              "x": -63,
+              "y": 438,
+              "w": 126,
+              "h": 4
+            },
+            "fills": [
+              {
+                "hex": "#faf8f1",
+                "opacity": 1
+              }
+            ],
+            "cornerRadius": 100,
+            "layout": {
+              "mode": "NONE",
+              "sizingH": "FIXED",
+              "sizingV": "FIXED"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": "0.5.0-rc.26",
+  "productionReady": false,
+  "flutterWorkflowEnabled": false,
+  "scope": "plugin-only process, export import and runtime release qualification hardening",
+  "pythonRegressionTests": 606,
+  "newRegressionTests": 30,
+  "newActualFlutterHostCases": 2,
+  "newNativeExecutions": 0,
+  "newProductAcceptance": false,
+  "referenceSourceFilesPreserved": 19,
+  "historicalRequirementsAndSrsPreserved": true,
+  "previousValidation": "LOCAL_VALIDATION_RC25.json",
+  "remainingInternalWork": [
+    "Versioned Flutter lifecycle/source/test/build/QA/story integration",
+    "Authored current criterion/case/source/effect mappings",
+    "Current product execution, viewport/state references and independent semantic/visual reviews",
+    "Cross-design and per-host qualification"
+  ],
+  "remainingExternalRequirements": [
+    "Install/authenticate Atlassian, GitHub and Figma integrations",
+    "Select Jira sandbox project and GitHub test repository",
+    "Execute real provider/CI lifecycle with preserved receipts"
+  ],
+  "executionCleanupBoundary": "Owned POSIX process group on timeout/interruption; detached processes, simulator apps and external build services excluded; Windows tree cleanup unqualified"
+}

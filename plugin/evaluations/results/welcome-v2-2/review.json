@@ -1,0 +1,30 @@
+{
+  "reviewer": "welcome-repair-reviewer",
+  "artifactHashes": {
+    "result.json": "32c603ef2d54d6dc46c08a42af11d0ef6b745b4e0c2128431752ba651a4646d5",
+    "story.md": "ee9be0bea877a45495193d4ae56dc09796dddbfd4bd30449081f1918fe16bf3c"
+  },
+  "criteria": {
+    "design-grounding": {
+      "status": "passed",
+      "evidence": "Independently inspected evaluations/tasks/welcome/design.png and design.json root 2:3859. All exported nodes are represented; mechanically compared every nodeGeometry sourceBox/sourceLayout and derivedLocalBox, every component copy/style/resource reference, with no mismatch. Source evidence hashes match the supplied files. welcome.hero and welcome.scrim distinguish screenshot-visible crop/darkening from absent fit/gradient contracts. Exact primary copy is Let’s grow something good (2:3881), not its frame name Get started. No routing/API approvals or executed app tests claimed."
+    },
+    "component-detail": {
+      "status": "passed",
+      "evidence": "Fourteen components cover canvas, photo, scrim, status, Welcome and message containers, brand, badge, headline, description, primary, login, footer and home areas. Nested geometry is faithful: brand row 2:3870 (105,76,180,35), sprout 2:4525 (105,76.5,34,34) and vector 2:4526 differ from badge sprout 2:4528 (28,511,16,16) and vector 2:4529. Status 2:3863/2:3864 and all six glyph frame/vector IDs have individual boxes; CTA 2:3881/2:4531/2:4532 and handle 2:3886 retain descendants, gaps and alignment. Exported typography/styles and unapproved accessibility proposals are explicit."
+    },
+    "test-quality": {
+      "status": "passed",
+      "evidence": "UI-WEL-01 references full anatomy plus exact status descendant boxes and gap5; UI-WEL-02 asserts brand row/sprout/wordmark/promise, badge container/sprout, CTA label/arrow/vector and all descendant geometry, expressly failing a 16×16 brand sprout replacement. UT-WEL-01 preserves exact copy/style/resource IDs; UT-WEL-02 and UI-WEL-03 assert unknown-route provenance. Proposed UT-WEL-03/04 and UI-WEL-04/05/06/07 supply counted dispatch, cancellation/failure/retry, negative hit-region, accessibility, compact/large viewport and return assertions with approval dependencies. These are test specifications, not executed results. Exact pixel tolerance, app harness and approved adaptive/runtime contracts remain needed before execution; no numeric gradient fidelity is claimed."
+    },
+    "flow-honesty": {
+      "status": "passed",
+      "evidence": "Separate flows for primary 2:3880 and login 2:3883 retain destination, guard and back behavior unknown. Login substring versus full-sentence hit area is explicitly unresolved in welcome.login and the second question. The first question batches destination/presentation/guard/back decisions for both controls; remaining questions concern material absent launch, assets, scrim, device/accessibility/API/safe-area contracts. No example route or unsupported prototype evidence is adopted."
+    },
+    "usability": {
+      "status": "passed",
+      "evidence": "story.md reproduces all fourteen component detail JSON blocks exactly from result.json and presents identical case IDs, oracles, flows and open decisions. Developer/QA can identify exact strings, source assets and descendant coordinates without reconstructing grouped geometry. Acceptance criteria AC-WEL-01/02/03 separate observed composition and unknown routing from Proposed AC-WEL-04; dependencies and Definition of done clearly require approved contracts, execution receipts and tolerances. Story is verbose and mostly structured JSON, but usable as a draft; missing scrim/assets/harness/approval information is explicitly a dependency, not a fabricated implementation commitment."
+    }
+  },
+  "blockers": []
+}

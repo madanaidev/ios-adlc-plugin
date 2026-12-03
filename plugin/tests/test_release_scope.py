@@ -17,10 +17,10 @@ class ReleaseScopeTests(unittest.TestCase):
 
     def test_default_covers_every_advertised_runtime(self):
         report=self.report()
-        self.assertEqual(report['runtimeScope'],['native-ios','flutter'])
+        self.assertEqual(report['runtimeScope'],['native-ios','flutter','android','react-native'])
         check=next(c for c in report['checks'] if c['check']=='release-runtime-workflow-support')
         self.assertEqual(check['status'],'blocked')
-        self.assertEqual(check['evidence']['workflowsUnavailable'],['flutter'])
+        self.assertEqual(check['evidence']['workflowsUnavailable'],['flutter','android','react-native'])
         self.assertFalse(report['productionReady'])
 
     def test_native_scope_still_requires_live_execution(self):

@@ -1,4 +1,4 @@
-# Production acceptance status — 0.5.0-rc.28
+# Production acceptance status — 0.5.0-rc.29
 
 The package is a locally tested candidate. Production acceptance is blocked. Full Flutter story workflow is disabled because its build/source/consumer/story gates are not yet integrated into a versioned platform-neutral lifecycle. Native gates must not be reused to claim Flutter acceptance. See LOCAL_VALIDATION.json for this revision's checks, and RUNTIME_ADAPTER_CONTRACT.md for the implementation boundary.
 
@@ -12,9 +12,11 @@ The package is a locally tested candidate. Production acceptance is blocked. Ful
 | Flutter host execution | Dart source/layer/identity checks, exact source-manifest/host-execution binding, locked explicit tests, JSON event parser, source-bound receipts and portable evidence | Adequate actual product tests and independent assertion review |
 | Flutter iOS execution | Explicit booted simulator, actual framework case results, capture plans and hash checks | Current source run, cold relaunch, effects/permissions, all requirement mappings and independent review |
 | Flutter visuals | Registered capture/source-node diagnostics and scroll reference planning | Reviewed viewport/state references; actual layout repair and review; thresholds do not grant approval |
-| Android | Declared target and environment preflight | Build/device execution and lifecycle integration; tooling was deferred |
+| Android (Flutter target) | Declared target and environment preflight | Build/device execution and lifecycle integration |
+| Native Android runtime | Preflight, Gradle unit/instrumented test runner with fresh JUnit XML audit, source-bound receipts (offline-tested with simulated Gradle) | Real Gradle/emulator trials, capture registration, visual comparison and story-lifecycle integration |
+| React Native runtime | Preflight, Jest JSON test runner, external JUnit (Detox/Maestro) consistency audit (offline-tested with simulated Jest) | Real Jest/device trials, capture registration, visual comparison and story-lifecycle integration |
 | Sequential delivery | Existing native story state/effect journal and local Flutter story previews | Flutter story gates and real Jira/search/reconcile/branch/commit/draft-PR/CI qualification |
-| Hosts | Shared CLI/artifact contracts, experimental manual Codex entry point, Antigravity package metadata | Actual installation/invocation and authenticated connector mapping for each supported host; Claude/other hosts are contracts, not certified deployments |
+| Hosts | Shared CLI/artifact contracts, Antigravity package metadata, generated adapters for Antigravity, Claude Code, Codex, Cursor, Gemini CLI, OpenCode and Windsurf (`install_hosts.py`) | Actual installation/invocation and authenticated connector mapping for each supported host; Claude/other hosts are contracts, not certified deployments |
 | Packaging | Reproducible ZIP; explicit runtime-scoped fail-closed production checks | Every selected runtime must have an enabled workflow and matching real lifecycle evidence |
 
 Historical actual Mac trials include generic Flutter simulator cases and an eight-screen reference trial (43 host cases, four native scenarios, 18 captures). They do not certify the current checkout: a temporary source tree used by the older reference trial is absent. Portable archival now preserves exact receipt sources for future trials. Read the per-trial reports for provenance rather than converting old numbers into current coverage.

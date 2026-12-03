@@ -41,6 +41,8 @@ class Runtime:
 RUNTIMES = {
     'native-ios': Runtime('native-ios', ('ios',), True, 'existing-candidate', 'xcode-receipt.json'),
     'flutter': Runtime('flutter', ('android', 'ios'), False, 'experimental-host-and-ios-simulator-tests', 'flutter-host-test-receipt.json'),
+    'android': Runtime('android', ('android',), False, 'experimental-gradle-host-tests', 'mobile-host-test-receipt.json'),
+    'react-native': Runtime('react-native', ('android', 'ios'), False, 'experimental-jest-host-tests', 'mobile-host-test-receipt.json'),
 }
 
 

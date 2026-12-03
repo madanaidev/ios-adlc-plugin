@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Host-neutral runtime discovery/preflight and experimental Flutter host tests."""
+"""Host-neutral runtime discovery/preflight and experimental Flutter, Android and React Native host tests."""
 import argparse
 import json
 from adlc import atomic
@@ -27,6 +27,23 @@ def main():
     p.add_argument('--target', action='append', choices=('android', 'ios'))
     p.add_argument('--flutter', default='flutter')
     p.add_argument('--out')
+    p = sub.add_parser('android-host-tests', help='Run one Gradle test task and audit its JUnit XML (experimental)')
+    p.add_argument('--repository', required=True)
+    p.add_argument('--output', required=True)
+    p.add_argument('--expected', required=True, help='JSON array of <fully.qualified.Class>::<testMethod> identifiers')
+    p.add_argument('--task', default='testDebugUnitTest', help='testDebugUnitTest (JVM) or connectedDebugAndroidTest (device)')
+    p.add_argument('--module', default='app')
+    p.add_argument('--timeout', type=int, default=1200)
+    p = sub.add_parser('react-native-host-tests', help='Run explicit Jest files and audit the JSON report (experimental)')
+    p.add_argument('--repository', required=True)
+    p.add_argument('--output', required=True)
+    p.add_argument('--test', action='append', required=True)
+    p.add_argument('--expected', required=True, help='JSON array of <relative/test/file>::<full test name> identifiers')
+    p.add_argument('--timeout', type=int, default=900)
+    p = sub.add_parser('junit-audit', help='Re-read JUnit XML from Detox/Maestro/Espresso/other runners against expected IDs')
+    p.add_argument('--report', action='append', required=True)
+    p.add_argument('--expected', required=True)
+    p.add_argument('--out', required=True)
     p = sub.add_parser('flutter-host-tests')
     p.add_argument('--repository', required=True)
     p.add_argument('--output', required=True)
@@ -173,11 +190,28 @@ def main():
             atomic(args.out, report)
         elif args.command == 'preflight':
             resolve(args.runtime)
-            if args.runtime != 'flutter':
+            if args.runtime == 'native-ios':
                 raise ValueError('Use existing native setup-report/Xcode preflight for native-ios')
-            from flutter_adapter import preflight
-            report = preflight(args.repository, args.target or ('android', 'ios'), args.flutter)
+            if args.runtime == 'flutter':
+                from flutter_adapter import preflight
+                report = preflight(args.repository, args.target or ('android', 'ios'), args.flutter)
+            else:
+                from mobile_adapters import preflight
+                report = preflight(args.runtime, args.repository, args.target)
             if args.out:
+                atomic(args.out, report)
+        elif args.command in ('android-host-tests', 'react-native-host-tests', 'junit-audit'):
+            import mobile_adapters
+            from validate_artifacts import load
+            expected = load(args.expected)
+            if not isinstance(expected, list):
+                raise ValueError('Expected identifiers must be a JSON array')
+            if args.command == 'android-host-tests':
+                report = mobile_adapters.run_android_tests(args.repository, args.output, expected, args.task, args.module, args.timeout)
+            elif args.command == 'react-native-host-tests':
+                report = mobile_adapters.run_react_native_tests(args.repository, args.output, args.test, expected, args.timeout)
+            else:
+                report = mobile_adapters.audit_junit(args.report, expected)
                 atomic(args.out, report)
         else:
             from flutter_adapter import run_host_tests

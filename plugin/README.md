@@ -1,12 +1,14 @@
-# iOS ADLC Plugin — 0.5.0-rc.28
+# ADLC Plugin — 0.5.0-rc.29
 
-Build or update a native iOS app from a Figma design using an AI coding agent:
+Build or update a mobile app from a Figma design using an AI coding agent:
 
-**design → requirements/SRS → Jira → Swift/SwiftUI → XCTest/XCUITest → Xcode → draft PR**
+**design → requirements/SRS → Jira → implementation → unit/UI tests → simulator/emulator → draft PR**
 
-This folder is the installable plugin root. For installation in Antigravity and other AI tools, see the [repository README](../README.md).
+Native iOS (Swift/SwiftUI) has the full lifecycle. Android (Kotlin/Compose), Flutter and React Native are experimental runtimes. See [platform support](docs/PLATFORM_SUPPORT.md).
 
-> **Release candidate, not production-certified.** The engine, validators and regression tests pass locally. Live host, connector and Mac/Xcode acceptance remain release blockers. The full Flutter lifecycle is disabled; Flutter support is limited to experimental trial operations. See [readiness](docs/READINESS.md) and the [changelog](CHANGELOG.md).
+This folder is the installable plugin root. To install it for Antigravity, Claude Code, Codex, Cursor, Gemini CLI, OpenCode or Windsurf, run `../install.sh` (or `python3 scripts/install_hosts.py`). See the [repository README](../README.md).
+
+> **Release candidate, not production-certified.** The engine, validators and regression tests pass locally. Live host, connector and device acceptance remain release blockers. The full Flutter, Android and React Native lifecycles are disabled; those runtimes are limited to experimental preflight and test operations. See [readiness](docs/READINESS.md) and the [changelog](CHANGELOG.md).
 
 ## How it works
 
@@ -27,20 +29,22 @@ agy plugin install <absolute-path-to-this-plugin-folder>
 Connect Jira and GitHub (and Figma, for URL input) in the host's MCP manager, then start with either design input:
 
 ```text
-/ios-adlc https://www.figma.com/design/<file-key>/<design-name>   # paid Figma plan, Dev/Full seat
-/ios-adlc /absolute/path/to/my-design-export.zip                  # free plan: offline export
+/mobile-adlc https://www.figma.com/design/<file-key>/<design-name>   # paid Figma plan, Dev/Full seat
+/mobile-adlc /absolute/path/to/my-design-export.zip                  # free plan: offline export
+/ios-adlc    https://www.figma.com/design/<file-key>/<design-name>   # native iOS directly
 ```
 
 Figma's remote MCP allows only 20 calls a month on Starter plans and View/Collab seats, which isn't enough for a full design analysis. On those accounts, export the design with a Figma export plugin and use the ZIP. See [design input options](../README.md#choose-your-design-input) and [offline import](docs/OFFLINE_FIGMA_IMPORT.md).
 
-Xcode phases need macOS, Xcode 16+, an installed simulator and real app/test targets. See [host workflow](docs/HOST_WORKFLOW.md).
+Xcode phases need macOS, Xcode 16+, an installed simulator and real app/test targets; Android needs a JDK, the Android SDK and the project's Gradle wrapper. See [host workflow](docs/HOST_WORKFLOW.md).
 
 ## Main commands
 
 | Command | Purpose |
 | --- | --- |
 | `scripts/workflow.py` | Initialize, resume and advance the SQLite-backed phase graph (`next`, `begin`, `finish`, `approve-modules`, `effect-*`, …) |
-| `scripts/adlc_runtime.py` | Runtime capabilities, preflight, design readiness and experimental Flutter operations (`list` shows all) |
+| `scripts/install_hosts.py` | Generate skills/commands/agents/rules for Antigravity, Claude Code, Codex, Cursor, Gemini CLI, OpenCode and Windsurf |
+| `scripts/adlc_runtime.py` | Runtime capabilities, preflight, design readiness, experimental Flutter operations, `android-host-tests`, `react-native-host-tests` and `junit-audit` (`list` shows all) |
 | `scripts/import_figma_export.py` | Import a structured design-export ZIP into a new evidence directory |
 | `scripts/prepare_srs.py` / `render_srs.py` | Compile and render the engineering SRS |
 | `scripts/render_jira_stories.py` | Preview Jira story/subtask payloads before approval |
@@ -91,7 +95,8 @@ Without real, successful lifecycle receipts the release check exits 2 and produc
 | Interaction contracts | [INTERACTION_CONTRACTS.md](docs/INTERACTION_CONTRACTS.md) |
 | Supported design inputs | [DESIGN_INPUT_SUPPORT.md](docs/DESIGN_INPUT_SUPPORT.md), [OFFLINE_FIGMA_IMPORT.md](docs/OFFLINE_FIGMA_IMPORT.md) |
 | Agent output evaluations | [AGENT_EVALUATIONS.md](docs/AGENT_EVALUATIONS.md) |
-| Runtime adapters (native iOS / Flutter) | [RUNTIME_ADAPTER_CONTRACT.md](docs/RUNTIME_ADAPTER_CONTRACT.md) |
+| Platform support (iOS / Android / Flutter / React Native) | [PLATFORM_SUPPORT.md](docs/PLATFORM_SUPPORT.md) |
+| Runtime adapter contract | [RUNTIME_ADAPTER_CONTRACT.md](docs/RUNTIME_ADAPTER_CONTRACT.md) |
 | Flutter source gates (experimental) | [FLUTTER_SOURCE_QUALITY.md](docs/FLUTTER_SOURCE_QUALITY.md) |
 | Fresh project prompt | [FRESH_START_PROMPT.md](docs/FRESH_START_PROMPT.md) |
 | Codex CLI entry point | [hosts/codex/README.md](hosts/codex/README.md) |

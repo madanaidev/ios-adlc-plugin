@@ -1,3 +1,10 @@
+# 0.5.0-rc.29 — multi-platform runtimes and multi-tool installer
+
+- Add experimental `android` (Gradle/Kotlin) and `react-native` (Jest) runtimes: `preflight`, `android-host-tests`, `react-native-host-tests` and `junit-audit` (Detox/Maestro/Espresso reports). Receipts follow `schemas/mobile-host-test-receipt.schema.json`, reject failed/skipped/missing cases, stale reports and source changes during execution, and never claim lifecycle or production acceptance.
+- Add `mobile-adlc` platform router, `android-compose-implementation` and `react-native-implementation` skills, and `android-coding-agent` / `react-native-coding-agent`.
+- Add `scripts/install_hosts.py` and root `install.sh`: render the plugin's skills, commands, agents and rules for Antigravity, Claude Code, Codex, Cursor, Gemini CLI, OpenCode and Windsurf (project or global). Never overwrites files it did not generate without `--force`; preserves existing AGENTS.md/GEMINI.md content.
+- Document design input options (Figma URL with a paid Dev/Full seat vs offline export on a free plan) and platform support. Release scope now covers four advertised runtimes; only native iOS has an enabled workflow.
+
 # 0.5.0-rc.28 — strict host receipts and password state adapter
 
 - Re-read the complete host receipt schema, nonblank SDK identity, selected command arguments and exact contained log layout. Reject relabelled commands, flags, malformed metadata and linked evidence.
